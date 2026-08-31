@@ -1,0 +1,8865 @@
+North, 0, Moved
+North, 1, Moved
+North, 2, Moved
+North, 3, Moved
+North, 4, HitWall
+East, 4, HitWall
+West, 4, Moved
+North, 5, HitWall
+South, 5, HitWall
+West, 5, Moved
+North, 6, Moved
+North, 7, Moved
+North, 8, HitWall
+East, 8, HitWall
+West, 8, Moved
+North, 9, HitWall
+South, 9, HitWall
+West, 9, Moved
+North, 10, HitWall
+South, 10, Moved
+South, 11, Moved
+South, 12, Moved
+South, 13, Moved
+South, 14, HitWall
+East, 14, HitWall
+West, 14, Moved
+North, 15, HitWall
+South, 15, HitWall
+West, 15, Moved
+North, 16, HitWall
+South, 16, HitWall
+West, 16, Moved
+North, 17, HitWall
+South, 17, HitWall
+West, 17, Moved
+North, 18, HitWall
+South, 18, Moved
+South, 19, Moved
+South, 20, HitWall
+East, 20, Moved
+North, 21, HitWall
+South, 21, HitWall
+East, 21, Moved
+North, 22, HitWall
+South, 22, HitWall
+East, 22, Moved
+North, 23, HitWall
+South, 23, HitWall
+East, 23, Moved
+North, 24, HitWall
+South, 24, HitWall
+East, 24, Moved
+North, 25, HitWall
+South, 25, HitWall
+East, 25, Moved
+North, 26, Moved
+North, 27, Moved
+North, 28, HitWall
+East, 28, HitWall
+West, 28, HitWall
+backtrack 27 North -> South
+East, 27, HitWall
+West, 27, HitWall
+backtrack 26 North -> South
+South, 26, Moved
+South, 27, Moved
+South, 28, HitWall
+East, 28, HitWall
+West, 28, Moved
+North, 29, HitWall
+South, 29, HitWall
+West, 29, Moved
+North, 30, HitWall
+South, 30, HitWall
+West, 30, Moved
+North, 31, HitWall
+South, 31, HitWall
+West, 31, Moved
+North, 32, HitWall
+South, 32, Moved
+South, 33, Moved
+South, 34, Moved
+South, 35, Moved
+South, 36, Moved
+South, 37, Moved
+South, 38, HitWall
+East, 38, HitWall
+West, 38, Moved
+North, 39, HitWall
+South, 39, HitWall
+West, 39, Moved
+North, 40, HitWall
+South, 40, Moved
+South, 41, Moved
+South, 42, HitWall
+East, 42, Moved
+North, 43, HitWall
+South, 43, HitWall
+East, 43, Moved
+North, 44, HitWall
+South, 44, Moved
+South, 45, Moved
+South, 46, HitWall
+East, 46, HitWall
+West, 46, Moved
+North, 47, HitWall
+South, 47, HitWall
+West, 47, Moved
+North, 48, HitWall
+South, 48, Moved
+South, 49, Moved
+South, 50, HitWall
+East, 50, Moved
+North, 51, HitWall
+South, 51, HitWall
+East, 51, Moved
+North, 52, HitWall
+South, 52, Moved
+South, 53, Moved
+South, 54, Moved
+South, 55, Moved
+South, 56, HitWall
+East, 56, Moved
+North, 57, HitWall
+South, 57, HitWall
+East, 57, Moved
+North, 58, Moved
+North, 59, Moved
+North, 60, HitWall
+East, 60, Moved
+North, 61, HitWall
+South, 61, HitWall
+East, 61, Moved
+North, 62, Moved
+North, 63, Moved
+North, 64, HitWall
+East, 64, HitWall
+West, 64, Moved
+North, 65, HitWall
+South, 65, HitWall
+West, 65, Moved
+North, 66, Moved
+North, 67, Moved
+North, 68, Moved
+North, 69, Moved
+North, 70, HitWall
+East, 70, Moved
+North, 71, HitWall
+South, 71, HitWall
+East, 71, Moved
+North, 72, Moved
+North, 73, Moved
+North, 74, HitWall
+East, 74, Moved
+North, 75, HitWall
+South, 75, HitWall
+East, 75, Moved
+North, 76, Moved
+North, 77, Moved
+North, 78, Moved
+North, 79, Moved
+North, 80, Moved
+North, 81, Moved
+North, 82, HitWall
+East, 82, Moved
+North, 83, HitWall
+South, 83, HitWall
+East, 83, Moved
+North, 84, Moved
+North, 85, Moved
+North, 86, HitWall
+East, 86, Moved
+North, 87, HitWall
+South, 87, HitWall
+East, 87, Moved
+North, 88, Moved
+North, 89, Moved
+North, 90, HitWall
+East, 90, HitWall
+West, 90, Moved
+North, 91, HitWall
+South, 91, HitWall
+West, 91, Moved
+North, 92, Moved
+North, 93, Moved
+North, 94, Moved
+North, 95, Moved
+North, 96, HitWall
+East, 96, Moved
+North, 97, HitWall
+South, 97, HitWall
+East, 97, Moved
+North, 98, HitWall
+South, 98, Moved
+South, 99, Moved
+South, 100, HitWall
+East, 100, Moved
+North, 101, HitWall
+South, 101, HitWall
+East, 101, Moved
+North, 102, HitWall
+South, 102, HitWall
+East, 102, Moved
+North, 103, HitWall
+South, 103, HitWall
+East, 103, Moved
+North, 104, Moved
+North, 105, Moved
+North, 106, Moved
+North, 107, Moved
+North, 108, Moved
+North, 109, Moved
+North, 110, HitWall
+East, 110, HitWall
+West, 110, Moved
+North, 111, HitWall
+South, 111, HitWall
+West, 111, Moved
+North, 112, HitWall
+South, 112, HitWall
+West, 112, Moved
+North, 113, HitWall
+South, 113, HitWall
+West, 113, Moved
+North, 114, HitWall
+South, 114, Moved
+South, 115, Moved
+South, 116, HitWall
+East, 116, Moved
+North, 117, HitWall
+South, 117, HitWall
+East, 117, Moved
+North, 118, HitWall
+South, 118, Moved
+South, 119, Moved
+South, 120, HitWall
+East, 120, HitWall
+West, 120, HitWall
+backtrack 119 South -> North
+East, 119, HitWall
+West, 119, HitWall
+backtrack 118 South -> North
+East, 118, HitWall
+backtrack 117 East -> West
+backtrack 116 East -> West
+West, 116, Moved
+North, 117, HitWall
+South, 117, HitWall
+West, 117, Moved
+North, 118, Moved
+North, 119, Moved
+North, 120, HitWall
+East, 120, HitWall
+West, 120, Moved
+North, 121, HitWall
+South, 121, HitWall
+West, 121, Moved
+North, 122, HitWall
+South, 122, Moved
+South, 123, Moved
+South, 124, Moved
+South, 125, Moved
+South, 126, HitWall
+East, 126, HitWall
+West, 126, HitWall
+backtrack 125 South -> North
+East, 125, HitWall
+West, 125, HitWall
+backtrack 124 South -> North
+East, 124, HitWall
+West, 124, Moved
+North, 125, HitWall
+South, 125, HitWall
+West, 125, Moved
+North, 126, HitWall
+South, 126, HitWall
+West, 126, Moved
+North, 127, HitWall
+South, 127, HitWall
+West, 127, Moved
+North, 128, Moved
+North, 129, Moved
+North, 130, HitWall
+East, 130, Moved
+North, 131, HitWall
+South, 131, HitWall
+East, 131, Moved
+North, 132, Moved
+North, 133, Moved
+North, 134, HitWall
+East, 134, HitWall
+West, 134, Moved
+North, 135, HitWall
+South, 135, HitWall
+West, 135, Moved
+North, 136, HitWall
+South, 136, HitWall
+West, 136, Moved
+North, 137, HitWall
+South, 137, HitWall
+West, 137, Moved
+North, 138, Moved
+North, 139, Moved
+North, 140, HitWall
+East, 140, HitWall
+West, 140, Moved
+North, 141, HitWall
+South, 141, HitWall
+West, 141, Moved
+North, 142, HitWall
+South, 142, Moved
+South, 143, Moved
+South, 144, HitWall
+East, 144, HitWall
+West, 144, Moved
+North, 145, HitWall
+South, 145, HitWall
+West, 145, Moved
+North, 146, Moved
+North, 147, Moved
+North, 148, HitWall
+East, 148, HitWall
+West, 148, Moved
+North, 149, HitWall
+South, 149, HitWall
+West, 149, Moved
+North, 150, Moved
+North, 151, Moved
+North, 152, HitWall
+East, 152, Moved
+North, 153, HitWall
+South, 153, HitWall
+East, 153, Moved
+North, 154, Moved
+North, 155, Moved
+North, 156, HitWall
+East, 156, Moved
+North, 157, HitWall
+South, 157, HitWall
+East, 157, Moved
+North, 158, Moved
+North, 159, Moved
+North, 160, HitWall
+East, 160, Moved
+North, 161, HitWall
+South, 161, HitWall
+East, 161, Moved
+North, 162, HitWall
+South, 162, Moved
+South, 163, Moved
+South, 164, HitWall
+East, 164, Moved
+North, 165, HitWall
+South, 165, HitWall
+East, 165, Moved
+North, 166, HitWall
+South, 166, HitWall
+East, 166, Moved
+North, 167, HitWall
+South, 167, HitWall
+East, 167, Moved
+North, 168, Moved
+North, 169, Moved
+North, 170, HitWall
+East, 170, Moved
+North, 171, HitWall
+South, 171, HitWall
+East, 171, Moved
+North, 172, HitWall
+South, 172, HitWall
+East, 172, Moved
+North, 173, HitWall
+South, 173, HitWall
+East, 173, Moved
+North, 174, HitWall
+South, 174, Moved
+South, 175, Moved
+South, 176, Moved
+South, 177, Moved
+South, 178, Moved
+South, 179, Moved
+South, 180, HitWall
+East, 180, HitWall
+West, 180, Moved
+North, 181, HitWall
+South, 181, HitWall
+West, 181, Moved
+North, 182, Moved
+North, 183, Moved
+North, 184, Moved
+North, 185, Moved
+North, 186, HitWall
+East, 186, HitWall
+West, 186, HitWall
+backtrack 185 North -> South
+East, 185, HitWall
+West, 185, HitWall
+backtrack 184 North -> South
+East, 184, HitWall
+West, 184, Moved
+North, 185, HitWall
+South, 185, HitWall
+West, 185, Moved
+North, 186, HitWall
+South, 186, HitWall
+West, 186, Moved
+North, 187, HitWall
+South, 187, HitWall
+West, 187, Moved
+North, 188, HitWall
+South, 188, Moved
+South, 189, Moved
+South, 190, HitWall
+East, 190, Moved
+North, 191, HitWall
+South, 191, HitWall
+East, 191, Moved
+North, 192, HitWall
+South, 192, HitWall
+East, 192, HitWall
+backtrack 191 East -> West
+backtrack 190 East -> West
+West, 190, HitWall
+backtrack 189 South -> North
+East, 189, HitWall
+West, 189, HitWall
+backtrack 188 South -> North
+West, 188, Moved
+North, 189, HitWall
+South, 189, HitWall
+West, 189, Moved
+North, 190, HitWall
+South, 190, HitWall
+West, 190, Moved
+North, 191, HitWall
+South, 191, HitWall
+West, 191, Moved
+North, 192, HitWall
+South, 192, HitWall
+West, 192, HitWall
+backtrack 191 West -> East
+backtrack 190 West -> East
+backtrack 189 West -> East
+backtrack 188 West -> East
+backtrack 187 West -> East
+backtrack 186 West -> East
+backtrack 185 West -> East
+backtrack 184 West -> East
+backtrack 183 North -> South
+East, 183, HitWall
+West, 183, HitWall
+backtrack 182 North -> South
+South, 182, Moved
+South, 183, Moved
+South, 184, HitWall
+East, 184, Moved
+North, 185, HitWall
+South, 185, HitWall
+East, 185, Moved
+North, 186, HitWall
+South, 186, HitWall
+East, 186, Moved
+North, 187, HitWall
+South, 187, HitWall
+East, 187, Moved
+North, 188, HitWall
+South, 188, HitWall
+East, 188, Moved
+North, 189, HitWall
+South, 189, HitWall
+East, 189, Moved
+North, 190, HitWall
+South, 190, HitWall
+East, 190, Moved
+North, 191, HitWall
+South, 191, HitWall
+East, 191, Moved
+North, 192, Moved
+North, 193, Moved
+North, 194, HitWall
+East, 194, HitWall
+West, 194, Moved
+North, 195, HitWall
+South, 195, HitWall
+West, 195, Moved
+North, 196, Moved
+North, 197, Moved
+North, 198, HitWall
+East, 198, HitWall
+West, 198, Moved
+North, 199, HitWall
+South, 199, HitWall
+West, 199, Moved
+North, 200, Moved
+North, 201, Moved
+North, 202, HitWall
+East, 202, Moved
+North, 203, HitWall
+South, 203, HitWall
+East, 203, Moved
+North, 204, HitWall
+South, 204, HitWall
+East, 204, Moved
+North, 205, HitWall
+South, 205, HitWall
+East, 205, Moved
+North, 206, HitWall
+South, 206, HitWall
+East, 206, Moved
+North, 207, HitWall
+South, 207, HitWall
+East, 207, Moved
+North, 208, HitWall
+South, 208, HitWall
+East, 208, Moved
+North, 209, HitWall
+South, 209, HitWall
+East, 209, Moved
+North, 210, HitWall
+South, 210, Moved
+South, 211, Moved
+South, 212, HitWall
+East, 212, Moved
+North, 213, HitWall
+South, 213, HitWall
+East, 213, Moved
+North, 214, HitWall
+South, 214, Moved
+South, 215, Moved
+South, 216, Moved
+South, 217, Moved
+South, 218, Moved
+South, 219, Moved
+South, 220, HitWall
+East, 220, HitWall
+West, 220, Moved
+North, 221, HitWall
+South, 221, HitWall
+West, 221, Moved
+North, 222, HitWall
+South, 222, HitWall
+West, 222, Moved
+North, 223, HitWall
+South, 223, HitWall
+West, 223, Moved
+North, 224, Moved
+North, 225, Moved
+North, 226, Moved
+North, 227, Moved
+North, 228, Moved
+North, 229, Moved
+North, 230, HitWall
+East, 230, HitWall
+West, 230, Moved
+North, 231, HitWall
+South, 231, HitWall
+West, 231, Moved
+North, 232, HitWall
+South, 232, HitWall
+West, 232, HitWall
+backtrack 231 West -> East
+backtrack 230 West -> East
+backtrack 229 North -> South
+East, 229, HitWall
+West, 229, HitWall
+backtrack 228 North -> South
+East, 228, Moved
+North, 229, HitWall
+South, 229, HitWall
+East, 229, Moved
+North, 230, HitWall
+South, 230, Moved
+South, 231, Moved
+South, 232, HitWall
+East, 232, HitWall
+West, 232, HitWall
+backtrack 231 South -> North
+East, 231, HitWall
+West, 231, HitWall
+backtrack 230 South -> North
+East, 230, HitWall
+backtrack 229 East -> West
+backtrack 228 East -> West
+West, 228, HitWall
+backtrack 227 North -> South
+East, 227, HitWall
+West, 227, HitWall
+backtrack 226 North -> South
+East, 226, HitWall
+West, 226, HitWall
+backtrack 225 North -> South
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 North -> South
+South, 224, Moved
+South, 225, Moved
+South, 226, Moved
+South, 227, Moved
+South, 228, HitWall
+East, 228, Moved
+North, 229, HitWall
+South, 229, HitWall
+East, 229, Moved
+North, 230, Moved
+North, 231, Moved
+North, 232, HitWall
+East, 232, Moved
+North, 233, HitWall
+South, 233, HitWall
+East, 233, Moved
+North, 234, HitWall
+South, 234, HitWall
+East, 234, Moved
+North, 235, HitWall
+South, 235, HitWall
+East, 235, Moved
+North, 236, Moved
+North, 237, Moved
+North, 238, HitWall
+East, 238, Moved
+North, 239, HitWall
+South, 239, HitWall
+East, 239, Moved
+North, 240, Moved
+North, 241, Moved
+North, 242, HitWall
+East, 242, Moved
+North, 243, HitWall
+South, 243, HitWall
+East, 243, Moved
+North, 244, Moved
+North, 245, Moved
+North, 246, HitWall
+East, 246, HitWall
+West, 246, Moved
+North, 247, HitWall
+South, 247, HitWall
+West, 247, Moved
+North, 248, HitWall
+South, 248, HitWall
+West, 248, Moved
+North, 249, HitWall
+South, 249, HitWall
+West, 249, Moved
+North, 250, Moved
+North, 251, Moved
+North, 252, HitWall
+East, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+East, 253, Moved
+North, 254, Moved
+North, 255, Moved
+North, 256, HitWall
+East, 256, Moved
+North, 257, HitWall
+South, 257, HitWall
+East, 257, Moved
+North, 258, Moved
+North, 259, Moved
+North, 260, HitWall
+East, 260, HitWall
+West, 260, Moved
+North, 261, HitWall
+South, 261, HitWall
+West, 261, Moved
+North, 262, HitWall
+South, 262, HitWall
+West, 262, Moved
+North, 263, HitWall
+South, 263, HitWall
+West, 263, Moved
+North, 264, HitWall
+South, 264, HitWall
+West, 264, Moved
+North, 265, HitWall
+South, 265, HitWall
+West, 265, Moved
+North, 266, HitWall
+South, 266, Moved
+South, 267, Moved
+South, 268, HitWall
+East, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+East, 269, Moved
+North, 270, HitWall
+South, 270, HitWall
+East, 270, HitWall
+backtrack 269 East -> West
+backtrack 268 East -> West
+West, 268, HitWall
+backtrack 267 South -> North
+East, 267, HitWall
+West, 267, HitWall
+backtrack 266 South -> North
+West, 266, Moved
+North, 267, HitWall
+South, 267, HitWall
+West, 267, Moved
+North, 268, HitWall
+South, 268, HitWall
+West, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+West, 269, Moved
+North, 270, HitWall
+South, 270, HitWall
+West, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+West, 271, Moved
+North, 272, HitWall
+South, 272, HitWall
+West, 272, Moved
+North, 273, HitWall
+South, 273, HitWall
+West, 273, Moved
+North, 274, HitWall
+South, 274, HitWall
+West, 274, Moved
+North, 275, HitWall
+South, 275, HitWall
+West, 275, Moved
+North, 276, HitWall
+South, 276, HitWall
+West, 276, HitWall
+backtrack 275 West -> East
+backtrack 274 West -> East
+backtrack 273 West -> East
+backtrack 272 West -> East
+backtrack 271 West -> East
+backtrack 270 West -> East
+backtrack 269 West -> East
+backtrack 268 West -> East
+backtrack 267 West -> East
+backtrack 266 West -> East
+backtrack 265 West -> East
+backtrack 264 West -> East
+backtrack 263 West -> East
+backtrack 262 West -> East
+backtrack 261 West -> East
+backtrack 260 West -> East
+backtrack 259 North -> South
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 North -> South
+South, 258, Moved
+South, 259, Moved
+South, 260, HitWall
+East, 260, HitWall
+West, 260, HitWall
+backtrack 259 South -> North
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 South -> North
+East, 258, HitWall
+backtrack 257 East -> West
+backtrack 256 East -> West
+West, 256, HitWall
+backtrack 255 North -> South
+East, 255, HitWall
+West, 255, HitWall
+backtrack 254 North -> South
+South, 254, HitWall
+East, 254, HitWall
+backtrack 253 East -> West
+backtrack 252 East -> West
+West, 252, HitWall
+backtrack 251 North -> South
+East, 251, HitWall
+West, 251, HitWall
+backtrack 250 North -> South
+South, 250, Moved
+South, 251, Moved
+South, 252, HitWall
+East, 252, HitWall
+West, 252, HitWall
+backtrack 251 South -> North
+East, 251, HitWall
+West, 251, HitWall
+backtrack 250 South -> North
+West, 250, HitWall
+backtrack 249 West -> East
+backtrack 248 West -> East
+backtrack 247 West -> East
+backtrack 246 West -> East
+backtrack 245 North -> South
+East, 245, HitWall
+West, 245, HitWall
+backtrack 244 North -> South
+South, 244, Moved
+South, 245, Moved
+South, 246, Moved
+South, 247, Moved
+South, 248, HitWall
+East, 248, HitWall
+West, 248, Moved
+North, 249, HitWall
+South, 249, HitWall
+West, 249, Moved
+North, 250, HitWall
+South, 250, Moved
+South, 251, Moved
+South, 252, HitWall
+East, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+East, 253, Moved
+North, 254, HitWall
+South, 254, Moved
+South, 255, Moved
+South, 256, Moved
+South, 257, Moved
+South, 258, HitWall
+East, 258, HitWall
+West, 258, Moved
+North, 259, HitWall
+South, 259, HitWall
+West, 259, Moved
+North, 260, HitWall
+South, 260, Moved
+South, 261, Moved
+South, 262, HitWall
+East, 262, Moved
+North, 263, HitWall
+South, 263, HitWall
+East, 263, Moved
+North, 264, HitWall
+South, 264, Moved
+South, 265, Moved
+South, 266, HitWall
+East, 266, HitWall
+West, 266, Moved
+North, 267, HitWall
+South, 267, HitWall
+West, 267, Moved
+North, 268, HitWall
+South, 268, HitWall
+West, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+West, 269, Moved
+North, 270, Moved
+North, 271, Moved
+North, 272, HitWall
+East, 272, HitWall
+West, 272, Moved
+North, 273, HitWall
+South, 273, HitWall
+West, 273, Moved
+North, 274, Moved
+North, 275, Moved
+North, 276, HitWall
+East, 276, Moved
+North, 277, HitWall
+South, 277, HitWall
+East, 277, Moved
+North, 278, Moved
+North, 279, Moved
+North, 280, Moved
+North, 281, Moved
+North, 282, HitWall
+East, 282, HitWall
+West, 282, Moved
+North, 283, HitWall
+South, 283, HitWall
+West, 283, Moved
+North, 284, HitWall
+South, 284, Moved
+South, 285, Moved
+South, 286, HitWall
+East, 286, HitWall
+West, 286, Moved
+North, 287, HitWall
+South, 287, HitWall
+West, 287, Moved
+North, 288, HitWall
+South, 288, Moved
+South, 289, Moved
+South, 290, Moved
+South, 291, Moved
+South, 292, HitWall
+East, 292, HitWall
+West, 292, Moved
+North, 293, HitWall
+South, 293, HitWall
+West, 293, Moved
+North, 294, HitWall
+South, 294, HitWall
+West, 294, Moved
+North, 295, HitWall
+South, 295, HitWall
+West, 295, Moved
+North, 296, HitWall
+South, 296, HitWall
+West, 296, Moved
+North, 297, HitWall
+South, 297, HitWall
+West, 297, Moved
+North, 298, Moved
+North, 299, Moved
+North, 300, HitWall
+East, 300, Moved
+North, 301, HitWall
+South, 301, HitWall
+East, 301, Moved
+North, 302, HitWall
+South, 302, HitWall
+East, 302, Moved
+North, 303, HitWall
+South, 303, HitWall
+East, 303, Moved
+North, 304, Moved
+North, 305, Moved
+North, 306, HitWall
+East, 306, HitWall
+West, 306, HitWall
+backtrack 305 North -> South
+East, 305, HitWall
+West, 305, HitWall
+backtrack 304 North -> South
+South, 304, HitWall
+East, 304, HitWall
+backtrack 303 East -> West
+backtrack 302 East -> West
+backtrack 301 East -> West
+backtrack 300 East -> West
+West, 300, HitWall
+backtrack 299 North -> South
+East, 299, HitWall
+West, 299, HitWall
+backtrack 298 North -> South
+South, 298, Moved
+South, 299, Moved
+South, 300, HitWall
+East, 300, Moved
+North, 301, HitWall
+South, 301, HitWall
+East, 301, Moved
+North, 302, HitWall
+South, 302, HitWall
+East, 302, Moved
+North, 303, HitWall
+South, 303, HitWall
+East, 303, Moved
+North, 304, HitWall
+South, 304, Moved
+South, 305, Moved
+South, 306, HitWall
+East, 306, HitWall
+West, 306, Moved
+North, 307, HitWall
+South, 307, HitWall
+West, 307, Moved
+North, 308, HitWall
+South, 308, HitWall
+West, 308, Moved
+North, 309, HitWall
+South, 309, HitWall
+West, 309, Moved
+North, 310, HitWall
+South, 310, HitWall
+West, 310, Moved
+North, 311, HitWall
+South, 311, HitWall
+West, 311, Moved
+North, 312, Moved
+North, 313, Moved
+North, 314, HitWall
+East, 314, HitWall
+West, 314, HitWall
+backtrack 313 North -> South
+East, 313, HitWall
+West, 313, HitWall
+backtrack 312 North -> South
+South, 312, Moved
+South, 313, Moved
+South, 314, Moved
+South, 315, Moved
+South, 316, HitWall
+East, 316, Moved
+North, 317, HitWall
+South, 317, HitWall
+East, 317, Moved
+North, 318, HitWall
+South, 318, Moved
+South, 319, Moved
+South, 320, HitWall
+East, 320, HitWall
+West, 320, Moved
+North, 321, HitWall
+South, 321, HitWall
+West, 321, Moved
+North, 322, HitWall
+South, 322, HitWall
+West, 322, Moved
+North, 323, HitWall
+South, 323, HitWall
+West, 323, Moved
+North, 324, Moved
+North, 325, Moved
+North, 326, Moved
+North, 327, Moved
+North, 328, Moved
+North, 329, Moved
+North, 330, HitWall
+East, 330, HitWall
+West, 330, HitWall
+backtrack 329 North -> South
+East, 329, HitWall
+West, 329, HitWall
+backtrack 328 North -> South
+East, 328, HitWall
+West, 328, HitWall
+backtrack 327 North -> South
+East, 327, HitWall
+West, 327, HitWall
+backtrack 326 North -> South
+East, 326, HitWall
+West, 326, HitWall
+backtrack 325 North -> South
+East, 325, HitWall
+West, 325, HitWall
+backtrack 324 North -> South
+South, 324, Moved
+South, 325, Moved
+South, 326, Moved
+South, 327, Moved
+South, 328, Moved
+South, 329, Moved
+South, 330, HitWall
+East, 330, Moved
+North, 331, HitWall
+South, 331, HitWall
+East, 331, Moved
+North, 332, HitWall
+South, 332, HitWall
+East, 332, Moved
+North, 333, HitWall
+South, 333, HitWall
+East, 333, Moved
+North, 334, HitWall
+South, 334, HitWall
+East, 334, Moved
+North, 335, HitWall
+South, 335, HitWall
+East, 335, Moved
+North, 336, Moved
+North, 337, Moved
+North, 338, HitWall
+East, 338, Moved
+North, 339, HitWall
+South, 339, HitWall
+East, 339, Moved
+North, 340, HitWall
+South, 340, Moved
+South, 341, Moved
+South, 342, HitWall
+East, 342, Moved
+North, 343, HitWall
+South, 343, HitWall
+East, 343, Moved
+North, 344, HitWall
+South, 344, Moved
+South, 345, Moved
+South, 346, HitWall
+East, 346, Moved
+North, 347, HitWall
+South, 347, HitWall
+East, 347, Moved
+North, 348, Moved
+North, 349, Moved
+North, 350, HitWall
+East, 350, Moved
+North, 351, HitWall
+South, 351, HitWall
+East, 351, Moved
+North, 352, Moved
+North, 353, Moved
+North, 354, HitWall
+East, 354, HitWall
+West, 354, Moved
+North, 355, HitWall
+South, 355, HitWall
+West, 355, Moved
+North, 356, Moved
+North, 357, Moved
+North, 358, HitWall
+East, 358, Moved
+North, 359, HitWall
+South, 359, HitWall
+East, 359, Moved
+North, 360, Moved
+North, 361, Moved
+North, 362, HitWall
+East, 362, HitWall
+West, 362, Moved
+North, 363, HitWall
+South, 363, HitWall
+West, 363, Moved
+North, 364, HitWall
+South, 364, HitWall
+West, 364, Moved
+North, 365, HitWall
+South, 365, HitWall
+West, 365, Moved
+North, 366, HitWall
+South, 366, HitWall
+West, 366, Moved
+North, 367, HitWall
+South, 367, HitWall
+West, 367, Moved
+North, 368, HitWall
+South, 368, HitWall
+West, 368, Moved
+North, 369, HitWall
+South, 369, HitWall
+West, 369, Moved
+North, 370, Moved
+North, 371, Moved
+North, 372, Moved
+North, 373, Moved
+North, 374, HitWall
+East, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+East, 375, Moved
+North, 376, HitWall
+South, 376, Moved
+South, 377, Moved
+South, 378, HitWall
+East, 378, Moved
+North, 379, HitWall
+South, 379, HitWall
+East, 379, Moved
+North, 380, Moved
+North, 381, Moved
+North, 382, HitWall
+East, 382, Moved
+North, 383, HitWall
+South, 383, HitWall
+East, 383, Moved
+North, 384, Moved
+North, 385, Moved
+North, 386, Moved
+North, 387, Moved
+North, 388, HitWall
+East, 388, HitWall
+West, 388, Moved
+North, 389, HitWall
+South, 389, HitWall
+West, 389, Moved
+North, 390, HitWall
+South, 390, Moved
+South, 391, Moved
+South, 392, HitWall
+East, 392, HitWall
+West, 392, HitWall
+backtrack 391 South -> North
+East, 391, HitWall
+West, 391, HitWall
+backtrack 390 South -> North
+West, 390, HitWall
+backtrack 389 West -> East
+backtrack 388 West -> East
+backtrack 387 North -> South
+East, 387, HitWall
+West, 387, HitWall
+backtrack 386 North -> South
+East, 386, Moved
+North, 387, HitWall
+South, 387, HitWall
+East, 387, Moved
+North, 388, HitWall
+South, 388, HitWall
+East, 388, Moved
+North, 389, HitWall
+South, 389, HitWall
+East, 389, Moved
+North, 390, HitWall
+South, 390, Moved
+South, 391, Moved
+South, 392, HitWall
+East, 392, Moved
+North, 393, HitWall
+South, 393, HitWall
+East, 393, Moved
+North, 394, Moved
+North, 395, Moved
+North, 396, HitWall
+East, 396, HitWall
+West, 396, HitWall
+backtrack 395 North -> South
+East, 395, HitWall
+West, 395, HitWall
+backtrack 394 North -> South
+South, 394, Moved
+South, 395, Moved
+South, 396, Moved
+South, 397, Moved
+South, 398, Moved
+South, 399, Moved
+South, 400, Moved
+South, 401, Moved
+South, 402, HitWall
+East, 402, HitWall
+West, 402, Moved
+North, 403, HitWall
+South, 403, HitWall
+West, 403, Moved
+North, 404, Moved
+North, 405, Moved
+North, 406, Moved
+North, 407, Moved
+North, 408, Moved
+North, 409, Moved
+North, 410, HitWall
+East, 410, HitWall
+West, 410, Moved
+North, 411, HitWall
+South, 411, HitWall
+West, 411, Moved
+North, 412, Moved
+North, 413, Moved
+North, 414, HitWall
+East, 414, HitWall
+West, 414, HitWall
+backtrack 413 North -> South
+East, 413, HitWall
+West, 413, HitWall
+backtrack 412 North -> South
+South, 412, HitWall
+West, 412, Moved
+North, 413, HitWall
+South, 413, HitWall
+West, 413, Moved
+North, 414, HitWall
+South, 414, HitWall
+West, 414, HitWall
+backtrack 413 West -> East
+backtrack 412 West -> East
+backtrack 411 West -> East
+backtrack 410 West -> East
+backtrack 409 North -> South
+East, 409, HitWall
+West, 409, HitWall
+backtrack 408 North -> South
+East, 408, HitWall
+West, 408, HitWall
+backtrack 407 North -> South
+East, 407, HitWall
+West, 407, HitWall
+backtrack 406 North -> South
+East, 406, HitWall
+West, 406, HitWall
+backtrack 405 North -> South
+East, 405, HitWall
+West, 405, HitWall
+backtrack 404 North -> South
+South, 404, Moved
+South, 405, Moved
+South, 406, HitWall
+East, 406, Moved
+North, 407, HitWall
+South, 407, HitWall
+East, 407, Moved
+North, 408, HitWall
+South, 408, Moved
+South, 409, Moved
+South, 410, HitWall
+East, 410, HitWall
+West, 410, Moved
+North, 411, HitWall
+South, 411, HitWall
+West, 411, Moved
+North, 412, HitWall
+South, 412, HitWall
+West, 412, Moved
+North, 413, HitWall
+South, 413, HitWall
+West, 413, Moved
+North, 414, HitWall
+South, 414, HitWall
+West, 414, HitWall
+backtrack 413 West -> East
+backtrack 412 West -> East
+backtrack 411 West -> East
+backtrack 410 West -> East
+backtrack 409 South -> North
+East, 409, HitWall
+West, 409, HitWall
+backtrack 408 South -> North
+East, 408, HitWall
+backtrack 407 East -> West
+backtrack 406 East -> West
+West, 406, HitWall
+backtrack 405 South -> North
+East, 405, HitWall
+West, 405, HitWall
+backtrack 404 South -> North
+West, 404, HitWall
+backtrack 403 West -> East
+backtrack 402 West -> East
+backtrack 401 South -> North
+East, 401, HitWall
+West, 401, HitWall
+backtrack 400 South -> North
+East, 400, HitWall
+West, 400, HitWall
+backtrack 399 South -> North
+East, 399, HitWall
+West, 399, HitWall
+backtrack 398 South -> North
+East, 398, HitWall
+West, 398, HitWall
+backtrack 397 South -> North
+East, 397, HitWall
+West, 397, HitWall
+backtrack 396 South -> North
+East, 396, HitWall
+West, 396, HitWall
+backtrack 395 South -> North
+East, 395, HitWall
+West, 395, HitWall
+backtrack 394 South -> North
+East, 394, HitWall
+backtrack 393 East -> West
+backtrack 392 East -> West
+West, 392, HitWall
+backtrack 391 South -> North
+East, 391, HitWall
+West, 391, HitWall
+backtrack 390 South -> North
+East, 390, HitWall
+backtrack 389 East -> West
+backtrack 388 East -> West
+backtrack 387 East -> West
+backtrack 386 East -> West
+West, 386, HitWall
+backtrack 385 North -> South
+East, 385, HitWall
+West, 385, HitWall
+backtrack 384 North -> South
+South, 384, HitWall
+East, 384, HitWall
+backtrack 383 East -> West
+backtrack 382 East -> West
+West, 382, HitWall
+backtrack 381 North -> South
+East, 381, HitWall
+West, 381, HitWall
+backtrack 380 North -> South
+South, 380, HitWall
+East, 380, HitWall
+backtrack 379 East -> West
+backtrack 378 East -> West
+West, 378, HitWall
+backtrack 377 South -> North
+East, 377, HitWall
+West, 377, HitWall
+backtrack 376 South -> North
+East, 376, HitWall
+backtrack 375 East -> West
+backtrack 374 East -> West
+West, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+West, 375, Moved
+North, 376, HitWall
+South, 376, HitWall
+West, 376, HitWall
+backtrack 375 West -> East
+backtrack 374 West -> East
+backtrack 373 North -> South
+East, 373, HitWall
+West, 373, HitWall
+backtrack 372 North -> South
+East, 372, HitWall
+West, 372, HitWall
+backtrack 371 North -> South
+East, 371, HitWall
+West, 371, HitWall
+backtrack 370 North -> South
+South, 370, Moved
+South, 371, Moved
+South, 372, HitWall
+East, 372, Moved
+North, 373, HitWall
+South, 373, HitWall
+East, 373, Moved
+North, 374, HitWall
+South, 374, HitWall
+East, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+East, 375, Moved
+North, 376, HitWall
+South, 376, Moved
+South, 377, Moved
+South, 378, HitWall
+East, 378, HitWall
+West, 378, HitWall
+backtrack 377 South -> North
+East, 377, HitWall
+West, 377, HitWall
+backtrack 376 South -> North
+East, 376, HitWall
+backtrack 375 East -> West
+backtrack 374 East -> West
+backtrack 373 East -> West
+backtrack 372 East -> West
+West, 372, Moved
+North, 373, HitWall
+South, 373, HitWall
+West, 373, Moved
+North, 374, HitWall
+South, 374, HitWall
+West, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+West, 375, Moved
+North, 376, HitWall
+South, 376, Moved
+South, 377, Moved
+South, 378, HitWall
+East, 378, Moved
+North, 379, HitWall
+South, 379, HitWall
+East, 379, Moved
+North, 380, HitWall
+South, 380, HitWall
+East, 380, HitWall
+backtrack 379 East -> West
+backtrack 378 East -> West
+West, 378, HitWall
+backtrack 377 South -> North
+East, 377, HitWall
+West, 377, HitWall
+backtrack 376 South -> North
+West, 376, HitWall
+backtrack 375 West -> East
+backtrack 374 West -> East
+backtrack 373 West -> East
+backtrack 372 West -> East
+backtrack 371 South -> North
+East, 371, HitWall
+West, 371, HitWall
+backtrack 370 South -> North
+West, 370, HitWall
+backtrack 369 West -> East
+backtrack 368 West -> East
+backtrack 367 West -> East
+backtrack 366 West -> East
+backtrack 365 West -> East
+backtrack 364 West -> East
+backtrack 363 West -> East
+backtrack 362 West -> East
+backtrack 361 North -> South
+East, 361, HitWall
+West, 361, HitWall
+backtrack 360 North -> South
+South, 360, HitWall
+East, 360, HitWall
+backtrack 359 East -> West
+backtrack 358 East -> West
+West, 358, HitWall
+backtrack 357 North -> South
+East, 357, HitWall
+West, 357, HitWall
+backtrack 356 North -> South
+South, 356, HitWall
+West, 356, HitWall
+backtrack 355 West -> East
+backtrack 354 West -> East
+backtrack 353 North -> South
+East, 353, HitWall
+West, 353, HitWall
+backtrack 352 North -> South
+South, 352, HitWall
+East, 352, HitWall
+backtrack 351 East -> West
+backtrack 350 East -> West
+West, 350, HitWall
+backtrack 349 North -> South
+East, 349, HitWall
+West, 349, HitWall
+backtrack 348 North -> South
+South, 348, HitWall
+East, 348, HitWall
+backtrack 347 East -> West
+backtrack 346 East -> West
+West, 346, Moved
+North, 347, HitWall
+South, 347, HitWall
+West, 347, Moved
+North, 348, HitWall
+South, 348, HitWall
+West, 348, Moved
+North, 349, HitWall
+South, 349, HitWall
+West, 349, Moved
+North, 350, HitWall
+South, 350, HitWall
+West, 350, Moved
+North, 351, HitWall
+South, 351, HitWall
+West, 351, Moved
+North, 352, HitWall
+South, 352, HitWall
+West, 352, Moved
+North, 353, HitWall
+South, 353, HitWall
+West, 353, Moved
+North, 354, HitWall
+South, 354, HitWall
+West, 354, Moved
+North, 355, HitWall
+South, 355, HitWall
+West, 355, Moved
+North, 356, HitWall
+South, 356, HitWall
+West, 356, Moved
+North, 357, HitWall
+South, 357, HitWall
+West, 357, Moved
+North, 358, Moved
+North, 359, Moved
+North, 360, Moved
+North, 361, Moved
+North, 362, Moved
+North, 363, Moved
+North, 364, Moved
+North, 365, Moved
+North, 366, HitWall
+East, 366, HitWall
+West, 366, HitWall
+backtrack 365 North -> South
+East, 365, HitWall
+West, 365, HitWall
+backtrack 364 North -> South
+East, 364, HitWall
+West, 364, Moved
+North, 365, HitWall
+South, 365, HitWall
+West, 365, Moved
+North, 366, HitWall
+South, 366, HitWall
+West, 366, HitWall
+backtrack 365 West -> East
+backtrack 364 West -> East
+backtrack 363 North -> South
+East, 363, HitWall
+West, 363, HitWall
+backtrack 362 North -> South
+East, 362, HitWall
+West, 362, HitWall
+backtrack 361 North -> South
+East, 361, HitWall
+West, 361, HitWall
+backtrack 360 North -> South
+East, 360, HitWall
+West, 360, HitWall
+backtrack 359 North -> South
+East, 359, HitWall
+West, 359, HitWall
+backtrack 358 North -> South
+South, 358, HitWall
+West, 358, Moved
+North, 359, HitWall
+South, 359, HitWall
+West, 359, Moved
+North, 360, HitWall
+South, 360, HitWall
+West, 360, HitWall
+backtrack 359 West -> East
+backtrack 358 West -> East
+backtrack 357 West -> East
+backtrack 356 West -> East
+backtrack 355 West -> East
+backtrack 354 West -> East
+backtrack 353 West -> East
+backtrack 352 West -> East
+backtrack 351 West -> East
+backtrack 350 West -> East
+backtrack 349 West -> East
+backtrack 348 West -> East
+backtrack 347 West -> East
+backtrack 346 West -> East
+backtrack 345 South -> North
+East, 345, HitWall
+West, 345, HitWall
+backtrack 344 South -> North
+East, 344, HitWall
+backtrack 343 East -> West
+backtrack 342 East -> West
+West, 342, HitWall
+backtrack 341 South -> North
+East, 341, HitWall
+West, 341, HitWall
+backtrack 340 South -> North
+East, 340, HitWall
+backtrack 339 East -> West
+backtrack 338 East -> West
+West, 338, HitWall
+backtrack 337 North -> South
+East, 337, HitWall
+West, 337, HitWall
+backtrack 336 North -> South
+South, 336, HitWall
+East, 336, HitWall
+backtrack 335 East -> West
+backtrack 334 East -> West
+backtrack 333 East -> West
+backtrack 332 East -> West
+backtrack 331 East -> West
+backtrack 330 East -> West
+West, 330, HitWall
+backtrack 329 South -> North
+East, 329, HitWall
+West, 329, HitWall
+backtrack 328 South -> North
+East, 328, HitWall
+West, 328, HitWall
+backtrack 327 South -> North
+East, 327, HitWall
+West, 327, HitWall
+backtrack 326 South -> North
+East, 326, HitWall
+West, 326, HitWall
+backtrack 325 South -> North
+East, 325, HitWall
+West, 325, HitWall
+backtrack 324 South -> North
+West, 324, HitWall
+backtrack 323 West -> East
+backtrack 322 West -> East
+backtrack 321 West -> East
+backtrack 320 West -> East
+backtrack 319 South -> North
+East, 319, HitWall
+West, 319, HitWall
+backtrack 318 South -> North
+East, 318, HitWall
+backtrack 317 East -> West
+backtrack 316 East -> West
+West, 316, HitWall
+backtrack 315 South -> North
+East, 315, HitWall
+West, 315, HitWall
+backtrack 314 South -> North
+East, 314, HitWall
+West, 314, HitWall
+backtrack 313 South -> North
+East, 313, HitWall
+West, 313, HitWall
+backtrack 312 South -> North
+West, 312, HitWall
+backtrack 311 West -> East
+backtrack 310 West -> East
+backtrack 309 West -> East
+backtrack 308 West -> East
+backtrack 307 West -> East
+backtrack 306 West -> East
+backtrack 305 South -> North
+East, 305, HitWall
+West, 305, HitWall
+backtrack 304 South -> North
+East, 304, HitWall
+backtrack 303 East -> West
+backtrack 302 East -> West
+backtrack 301 East -> West
+backtrack 300 East -> West
+West, 300, HitWall
+backtrack 299 South -> North
+East, 299, HitWall
+West, 299, HitWall
+backtrack 298 South -> North
+West, 298, HitWall
+backtrack 297 West -> East
+backtrack 296 West -> East
+backtrack 295 West -> East
+backtrack 294 West -> East
+backtrack 293 West -> East
+backtrack 292 West -> East
+backtrack 291 South -> North
+East, 291, HitWall
+West, 291, HitWall
+backtrack 290 South -> North
+East, 290, HitWall
+West, 290, HitWall
+backtrack 289 South -> North
+East, 289, HitWall
+West, 289, HitWall
+backtrack 288 South -> North
+West, 288, HitWall
+backtrack 287 West -> East
+backtrack 286 West -> East
+backtrack 285 South -> North
+East, 285, HitWall
+West, 285, HitWall
+backtrack 284 South -> North
+West, 284, HitWall
+backtrack 283 West -> East
+backtrack 282 West -> East
+backtrack 281 North -> South
+East, 281, HitWall
+West, 281, HitWall
+backtrack 280 North -> South
+East, 280, Moved
+North, 281, HitWall
+South, 281, HitWall
+East, 281, Moved
+North, 282, HitWall
+South, 282, HitWall
+East, 282, HitWall
+backtrack 281 East -> West
+backtrack 280 East -> West
+West, 280, HitWall
+backtrack 279 North -> South
+East, 279, HitWall
+West, 279, HitWall
+backtrack 278 North -> South
+South, 278, HitWall
+East, 278, HitWall
+backtrack 277 East -> West
+backtrack 276 East -> West
+West, 276, HitWall
+backtrack 275 North -> South
+East, 275, HitWall
+West, 275, HitWall
+backtrack 274 North -> South
+South, 274, HitWall
+West, 274, HitWall
+backtrack 273 West -> East
+backtrack 272 West -> East
+backtrack 271 North -> South
+East, 271, HitWall
+West, 271, HitWall
+backtrack 270 North -> South
+South, 270, HitWall
+West, 270, HitWall
+backtrack 269 West -> East
+backtrack 268 West -> East
+backtrack 267 West -> East
+backtrack 266 West -> East
+backtrack 265 South -> North
+East, 265, HitWall
+West, 265, HitWall
+backtrack 264 South -> North
+East, 264, HitWall
+backtrack 263 East -> West
+backtrack 262 East -> West
+West, 262, HitWall
+backtrack 261 South -> North
+East, 261, HitWall
+West, 261, HitWall
+backtrack 260 South -> North
+West, 260, HitWall
+backtrack 259 West -> East
+backtrack 258 West -> East
+backtrack 257 South -> North
+East, 257, HitWall
+West, 257, HitWall
+backtrack 256 South -> North
+East, 256, HitWall
+West, 256, HitWall
+backtrack 255 South -> North
+East, 255, HitWall
+West, 255, HitWall
+backtrack 254 South -> North
+East, 254, HitWall
+backtrack 253 East -> West
+backtrack 252 East -> West
+West, 252, HitWall
+backtrack 251 South -> North
+East, 251, HitWall
+West, 251, HitWall
+backtrack 250 South -> North
+West, 250, HitWall
+backtrack 249 West -> East
+backtrack 248 West -> East
+backtrack 247 South -> North
+East, 247, HitWall
+West, 247, HitWall
+backtrack 246 South -> North
+East, 246, HitWall
+West, 246, HitWall
+backtrack 245 South -> North
+East, 245, HitWall
+West, 245, HitWall
+backtrack 244 South -> North
+East, 244, HitWall
+backtrack 243 East -> West
+backtrack 242 East -> West
+West, 242, HitWall
+backtrack 241 North -> South
+East, 241, HitWall
+West, 241, HitWall
+backtrack 240 North -> South
+South, 240, HitWall
+East, 240, HitWall
+backtrack 239 East -> West
+backtrack 238 East -> West
+West, 238, HitWall
+backtrack 237 North -> South
+East, 237, HitWall
+West, 237, HitWall
+backtrack 236 North -> South
+South, 236, HitWall
+East, 236, HitWall
+backtrack 235 East -> West
+backtrack 234 East -> West
+backtrack 233 East -> West
+backtrack 232 East -> West
+West, 232, HitWall
+backtrack 231 North -> South
+East, 231, HitWall
+West, 231, HitWall
+backtrack 230 North -> South
+South, 230, HitWall
+East, 230, HitWall
+backtrack 229 East -> West
+backtrack 228 East -> West
+West, 228, HitWall
+backtrack 227 South -> North
+East, 227, HitWall
+West, 227, HitWall
+backtrack 226 South -> North
+East, 226, HitWall
+West, 226, HitWall
+backtrack 225 South -> North
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 South -> North
+West, 224, HitWall
+backtrack 223 West -> East
+backtrack 222 West -> East
+backtrack 221 West -> East
+backtrack 220 West -> East
+backtrack 219 South -> North
+East, 219, HitWall
+West, 219, HitWall
+backtrack 218 South -> North
+East, 218, HitWall
+West, 218, HitWall
+backtrack 217 South -> North
+East, 217, HitWall
+West, 217, HitWall
+backtrack 216 South -> North
+East, 216, HitWall
+West, 216, HitWall
+backtrack 215 South -> North
+East, 215, HitWall
+West, 215, HitWall
+backtrack 214 South -> North
+East, 214, HitWall
+backtrack 213 East -> West
+backtrack 212 East -> West
+West, 212, HitWall
+backtrack 211 South -> North
+East, 211, HitWall
+West, 211, HitWall
+backtrack 210 South -> North
+East, 210, HitWall
+backtrack 209 East -> West
+backtrack 208 East -> West
+backtrack 207 East -> West
+backtrack 206 East -> West
+backtrack 205 East -> West
+backtrack 204 East -> West
+backtrack 203 East -> West
+backtrack 202 East -> West
+West, 202, HitWall
+backtrack 201 North -> South
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 North -> South
+South, 200, Moved
+South, 201, Moved
+South, 202, HitWall
+East, 202, HitWall
+West, 202, HitWall
+backtrack 201 South -> North
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 South -> North
+West, 200, HitWall
+backtrack 199 West -> East
+backtrack 198 West -> East
+backtrack 197 North -> South
+East, 197, HitWall
+West, 197, HitWall
+backtrack 196 North -> South
+South, 196, HitWall
+West, 196, HitWall
+backtrack 195 West -> East
+backtrack 194 West -> East
+backtrack 193 North -> South
+East, 193, HitWall
+West, 193, HitWall
+backtrack 192 North -> South
+South, 192, HitWall
+East, 192, HitWall
+backtrack 191 East -> West
+backtrack 190 East -> West
+backtrack 189 East -> West
+backtrack 188 East -> West
+backtrack 187 East -> West
+backtrack 186 East -> West
+backtrack 185 East -> West
+backtrack 184 East -> West
+West, 184, HitWall
+backtrack 183 South -> North
+East, 183, HitWall
+West, 183, HitWall
+backtrack 182 South -> North
+West, 182, HitWall
+backtrack 181 West -> East
+backtrack 180 West -> East
+backtrack 179 South -> North
+East, 179, HitWall
+West, 179, HitWall
+backtrack 178 South -> North
+East, 178, HitWall
+West, 178, HitWall
+backtrack 177 South -> North
+East, 177, HitWall
+West, 177, HitWall
+backtrack 176 South -> North
+East, 176, HitWall
+West, 176, HitWall
+backtrack 175 South -> North
+East, 175, HitWall
+West, 175, HitWall
+backtrack 174 South -> North
+East, 174, HitWall
+backtrack 173 East -> West
+backtrack 172 East -> West
+backtrack 171 East -> West
+backtrack 170 East -> West
+West, 170, Moved
+North, 171, HitWall
+South, 171, HitWall
+West, 171, Moved
+North, 172, HitWall
+South, 172, HitWall
+West, 172, HitWall
+backtrack 171 West -> East
+backtrack 170 West -> East
+backtrack 169 North -> South
+East, 169, HitWall
+West, 169, HitWall
+backtrack 168 North -> South
+South, 168, HitWall
+East, 168, HitWall
+backtrack 167 East -> West
+backtrack 166 East -> West
+backtrack 165 East -> West
+backtrack 164 East -> West
+West, 164, HitWall
+backtrack 163 South -> North
+East, 163, HitWall
+West, 163, HitWall
+backtrack 162 South -> North
+East, 162, HitWall
+backtrack 161 East -> West
+backtrack 160 East -> West
+West, 160, Moved
+North, 161, HitWall
+South, 161, HitWall
+West, 161, Moved
+North, 162, HitWall
+South, 162, HitWall
+West, 162, Moved
+North, 163, HitWall
+South, 163, HitWall
+West, 163, Moved
+North, 164, HitWall
+South, 164, HitWall
+West, 164, Moved
+North, 165, HitWall
+South, 165, HitWall
+West, 165, Moved
+North, 166, HitWall
+South, 166, HitWall
+West, 166, Moved
+North, 167, HitWall
+South, 167, HitWall
+West, 167, Moved
+North, 168, HitWall
+South, 168, HitWall
+West, 168, Moved
+North, 169, HitWall
+South, 169, HitWall
+West, 169, Moved
+North, 170, HitWall
+South, 170, Moved
+South, 171, Moved
+South, 172, Moved
+South, 173, Moved
+South, 174, HitWall
+East, 174, Moved
+North, 175, HitWall
+South, 175, HitWall
+East, 175, Moved
+North, 176, Moved
+North, 177, Moved
+North, 178, HitWall
+East, 178, Moved
+North, 179, HitWall
+South, 179, HitWall
+East, 179, Moved
+North, 180, HitWall
+South, 180, Moved
+South, 181, Moved
+South, 182, Moved
+South, 183, Moved
+South, 184, Moved
+South, 185, Moved
+South, 186, Moved
+South, 187, Moved
+South, 188, HitWall
+East, 188, Moved
+North, 189, HitWall
+South, 189, HitWall
+East, 189, Moved
+North, 190, Moved
+North, 191, Moved
+North, 192, HitWall
+East, 192, HitWall
+West, 192, HitWall
+backtrack 191 North -> South
+East, 191, HitWall
+West, 191, HitWall
+backtrack 190 North -> South
+South, 190, Moved
+South, 191, Moved
+South, 192, HitWall
+East, 192, HitWall
+West, 192, Moved
+North, 193, HitWall
+South, 193, HitWall
+West, 193, Moved
+North, 194, HitWall
+South, 194, HitWall
+West, 194, Moved
+North, 195, HitWall
+South, 195, HitWall
+West, 195, Moved
+North, 196, HitWall
+South, 196, HitWall
+West, 196, Moved
+North, 197, HitWall
+South, 197, HitWall
+West, 197, Moved
+North, 198, Moved
+North, 199, Moved
+North, 200, Moved
+North, 201, Moved
+North, 202, Moved
+North, 203, Moved
+North, 204, HitWall
+East, 204, Moved
+North, 205, HitWall
+South, 205, HitWall
+East, 205, Moved
+North, 206, HitWall
+South, 206, Moved
+South, 207, Moved
+South, 208, Moved
+South, 209, Moved
+South, 210, HitWall
+East, 210, HitWall
+West, 210, HitWall
+backtrack 209 South -> North
+East, 209, HitWall
+West, 209, HitWall
+backtrack 208 South -> North
+East, 208, HitWall
+West, 208, HitWall
+backtrack 207 South -> North
+East, 207, HitWall
+West, 207, HitWall
+backtrack 206 South -> North
+East, 206, HitWall
+backtrack 205 East -> West
+backtrack 204 East -> West
+West, 204, HitWall
+backtrack 203 North -> South
+East, 203, HitWall
+West, 203, HitWall
+backtrack 202 North -> South
+East, 202, HitWall
+West, 202, HitWall
+backtrack 201 North -> South
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 North -> South
+East, 200, HitWall
+West, 200, HitWall
+backtrack 199 North -> South
+East, 199, HitWall
+West, 199, HitWall
+backtrack 198 North -> South
+South, 198, Moved
+South, 199, Moved
+South, 200, HitWall
+East, 200, Moved
+North, 201, HitWall
+South, 201, HitWall
+East, 201, Moved
+North, 202, HitWall
+South, 202, HitWall
+East, 202, Moved
+North, 203, HitWall
+South, 203, HitWall
+East, 203, Moved
+North, 204, HitWall
+South, 204, HitWall
+East, 204, Moved
+North, 205, HitWall
+South, 205, HitWall
+East, 205, Moved
+North, 206, HitWall
+South, 206, Moved
+South, 207, Moved
+South, 208, HitWall
+East, 208, Moved
+North, 209, HitWall
+South, 209, HitWall
+East, 209, Moved
+North, 210, HitWall
+South, 210, Moved
+South, 211, Moved
+South, 212, HitWall
+East, 212, HitWall
+West, 212, Moved
+North, 213, HitWall
+South, 213, HitWall
+West, 213, Moved
+North, 214, HitWall
+South, 214, Moved
+South, 215, Moved
+South, 216, Moved
+South, 217, Moved
+South, 218, HitWall
+East, 218, Moved
+North, 219, HitWall
+South, 219, HitWall
+East, 219, Moved
+North, 220, Moved
+North, 221, Moved
+North, 222, HitWall
+East, 222, HitWall
+West, 222, HitWall
+backtrack 221 North -> South
+East, 221, HitWall
+West, 221, HitWall
+backtrack 220 North -> South
+South, 220, HitWall
+East, 220, Moved
+North, 221, HitWall
+South, 221, HitWall
+East, 221, Moved
+North, 222, HitWall
+South, 222, Moved
+South, 223, Moved
+South, 224, HitWall
+East, 224, HitWall
+West, 224, Moved
+North, 225, HitWall
+South, 225, HitWall
+West, 225, Moved
+North, 226, HitWall
+South, 226, HitWall
+West, 226, Moved
+North, 227, HitWall
+South, 227, HitWall
+West, 227, Moved
+North, 228, HitWall
+South, 228, HitWall
+West, 228, Moved
+North, 229, HitWall
+South, 229, HitWall
+West, 229, Moved
+North, 230, Moved
+North, 231, Moved
+North, 232, HitWall
+East, 232, HitWall
+West, 232, Moved
+North, 233, HitWall
+South, 233, HitWall
+West, 233, Moved
+North, 234, HitWall
+South, 234, Moved
+South, 235, Moved
+South, 236, HitWall
+East, 236, HitWall
+West, 236, Moved
+North, 237, HitWall
+South, 237, HitWall
+West, 237, Moved
+North, 238, Moved
+North, 239, Moved
+North, 240, Moved
+North, 241, Moved
+North, 242, Moved
+North, 243, Moved
+North, 244, HitWall
+East, 244, Moved
+North, 245, HitWall
+South, 245, HitWall
+East, 245, Moved
+North, 246, HitWall
+South, 246, HitWall
+East, 246, Moved
+North, 247, HitWall
+South, 247, HitWall
+East, 247, Moved
+North, 248, Moved
+North, 249, Moved
+North, 250, HitWall
+East, 250, HitWall
+West, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+West, 251, Moved
+North, 252, HitWall
+South, 252, HitWall
+West, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+West, 253, Moved
+North, 254, HitWall
+South, 254, HitWall
+West, 254, HitWall
+backtrack 253 West -> East
+backtrack 252 West -> East
+backtrack 251 West -> East
+backtrack 250 West -> East
+backtrack 249 North -> South
+East, 249, HitWall
+West, 249, HitWall
+backtrack 248 North -> South
+South, 248, Moved
+South, 249, Moved
+South, 250, HitWall
+East, 250, HitWall
+West, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+West, 251, Moved
+North, 252, HitWall
+South, 252, HitWall
+West, 252, HitWall
+backtrack 251 West -> East
+backtrack 250 West -> East
+backtrack 249 South -> North
+East, 249, HitWall
+West, 249, HitWall
+backtrack 248 South -> North
+East, 248, HitWall
+backtrack 247 East -> West
+backtrack 246 East -> West
+backtrack 245 East -> West
+backtrack 244 East -> West
+West, 244, HitWall
+backtrack 243 North -> South
+East, 243, HitWall
+West, 243, HitWall
+backtrack 242 North -> South
+East, 242, HitWall
+West, 242, HitWall
+backtrack 241 North -> South
+East, 241, HitWall
+West, 241, HitWall
+backtrack 240 North -> South
+East, 240, HitWall
+West, 240, HitWall
+backtrack 239 North -> South
+East, 239, HitWall
+West, 239, HitWall
+backtrack 238 North -> South
+South, 238, Moved
+South, 239, Moved
+South, 240, HitWall
+East, 240, Moved
+North, 241, HitWall
+South, 241, HitWall
+East, 241, Moved
+North, 242, HitWall
+South, 242, Moved
+South, 243, Moved
+South, 244, HitWall
+East, 244, HitWall
+West, 244, Moved
+North, 245, HitWall
+South, 245, HitWall
+West, 245, Moved
+North, 246, HitWall
+South, 246, Moved
+South, 247, Moved
+South, 248, HitWall
+East, 248, Moved
+North, 249, HitWall
+South, 249, HitWall
+East, 249, Moved
+North, 250, HitWall
+South, 250, HitWall
+East, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+East, 251, Moved
+North, 252, HitWall
+South, 252, HitWall
+East, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+East, 253, Moved
+North, 254, Moved
+North, 255, Moved
+North, 256, HitWall
+East, 256, Moved
+North, 257, HitWall
+South, 257, HitWall
+East, 257, Moved
+North, 258, Moved
+North, 259, Moved
+North, 260, HitWall
+East, 260, Moved
+North, 261, HitWall
+South, 261, HitWall
+East, 261, Moved
+North, 262, HitWall
+South, 262, HitWall
+East, 262, HitWall
+backtrack 261 East -> West
+backtrack 260 East -> West
+West, 260, Moved
+North, 261, HitWall
+South, 261, HitWall
+West, 261, Moved
+North, 262, HitWall
+South, 262, HitWall
+West, 262, Moved
+North, 263, HitWall
+South, 263, HitWall
+West, 263, Moved
+North, 264, HitWall
+South, 264, Moved
+South, 265, Moved
+South, 266, HitWall
+East, 266, HitWall
+West, 266, HitWall
+backtrack 265 South -> North
+East, 265, HitWall
+West, 265, HitWall
+backtrack 264 South -> North
+West, 264, HitWall
+backtrack 263 West -> East
+backtrack 262 West -> East
+backtrack 261 West -> East
+backtrack 260 West -> East
+backtrack 259 North -> South
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 North -> South
+South, 258, Moved
+South, 259, Moved
+South, 260, Moved
+South, 261, Moved
+South, 262, Moved
+South, 263, Moved
+South, 264, HitWall
+East, 264, HitWall
+West, 264, Moved
+North, 265, HitWall
+South, 265, HitWall
+West, 265, Moved
+North, 266, HitWall
+South, 266, Moved
+South, 267, Moved
+South, 268, Moved
+South, 269, Moved
+South, 270, HitWall
+East, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+East, 271, Moved
+North, 272, HitWall
+South, 272, HitWall
+East, 272, Moved
+North, 273, HitWall
+South, 273, HitWall
+East, 273, Moved
+North, 274, Moved
+North, 275, Moved
+North, 276, HitWall
+East, 276, HitWall
+West, 276, Moved
+North, 277, HitWall
+South, 277, HitWall
+West, 277, Moved
+North, 278, HitWall
+South, 278, HitWall
+West, 278, HitWall
+backtrack 277 West -> East
+backtrack 276 West -> East
+backtrack 275 North -> South
+East, 275, HitWall
+West, 275, HitWall
+backtrack 274 North -> South
+South, 274, HitWall
+East, 274, HitWall
+backtrack 273 East -> West
+backtrack 272 East -> West
+backtrack 271 East -> West
+backtrack 270 East -> West
+West, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+West, 271, Moved
+North, 272, Moved
+North, 273, Moved
+North, 274, Moved
+North, 275, Moved
+North, 276, Moved
+North, 277, Moved
+North, 278, HitWall
+East, 278, Moved
+North, 279, HitWall
+South, 279, HitWall
+East, 279, Moved
+North, 280, HitWall
+South, 280, HitWall
+East, 280, HitWall
+backtrack 279 East -> West
+backtrack 278 East -> West
+West, 278, Moved
+North, 279, HitWall
+South, 279, HitWall
+West, 279, Moved
+North, 280, HitWall
+South, 280, HitWall
+West, 280, Moved
+North, 281, HitWall
+South, 281, HitWall
+West, 281, Moved
+North, 282, HitWall
+South, 282, Moved
+South, 283, Moved
+South, 284, HitWall
+East, 284, Moved
+North, 285, HitWall
+South, 285, HitWall
+East, 285, Moved
+North, 286, HitWall
+South, 286, Moved
+South, 287, Moved
+South, 288, HitWall
+East, 288, HitWall
+West, 288, Moved
+North, 289, HitWall
+South, 289, HitWall
+West, 289, Moved
+North, 290, HitWall
+South, 290, Moved
+South, 291, Moved
+South, 292, HitWall
+East, 292, Moved
+North, 293, HitWall
+South, 293, HitWall
+East, 293, FoundOxygen
+backtrack 293 East -> West
+backtrack 292 East -> West
+West, 292, HitWall
+backtrack 291 South -> North
+East, 291, HitWall
+West, 291, HitWall
+backtrack 290 South -> North
+West, 290, HitWall
+backtrack 289 West -> East
+backtrack 288 West -> East
+backtrack 287 South -> North
+East, 287, HitWall
+West, 287, HitWall
+backtrack 286 South -> North
+East, 286, HitWall
+backtrack 285 East -> West
+backtrack 284 East -> West
+West, 284, HitWall
+backtrack 283 South -> North
+East, 283, HitWall
+West, 283, HitWall
+backtrack 282 South -> North
+West, 282, HitWall
+backtrack 281 West -> East
+backtrack 280 West -> East
+backtrack 279 West -> East
+backtrack 278 West -> East
+backtrack 277 North -> South
+East, 277, HitWall
+West, 277, HitWall
+backtrack 276 North -> South
+East, 276, HitWall
+West, 276, HitWall
+backtrack 275 North -> South
+East, 275, HitWall
+West, 275, HitWall
+backtrack 274 North -> South
+East, 274, HitWall
+West, 274, HitWall
+backtrack 273 North -> South
+East, 273, HitWall
+West, 273, HitWall
+backtrack 272 North -> South
+South, 272, HitWall
+West, 272, HitWall
+backtrack 271 West -> East
+backtrack 270 West -> East
+backtrack 269 South -> North
+East, 269, HitWall
+West, 269, HitWall
+backtrack 268 South -> North
+East, 268, HitWall
+West, 268, HitWall
+backtrack 267 South -> North
+East, 267, HitWall
+West, 267, HitWall
+backtrack 266 South -> North
+West, 266, HitWall
+backtrack 265 West -> East
+backtrack 264 West -> East
+backtrack 263 South -> North
+East, 263, HitWall
+West, 263, HitWall
+backtrack 262 South -> North
+East, 262, HitWall
+West, 262, HitWall
+backtrack 261 South -> North
+East, 261, HitWall
+West, 261, HitWall
+backtrack 260 South -> North
+East, 260, HitWall
+West, 260, HitWall
+backtrack 259 South -> North
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 South -> North
+East, 258, HitWall
+backtrack 257 East -> West
+backtrack 256 East -> West
+West, 256, HitWall
+backtrack 255 North -> South
+East, 255, HitWall
+West, 255, HitWall
+backtrack 254 North -> South
+South, 254, HitWall
+East, 254, HitWall
+backtrack 253 East -> West
+backtrack 252 East -> West
+backtrack 251 East -> West
+backtrack 250 East -> West
+backtrack 249 East -> West
+backtrack 248 East -> West
+West, 248, HitWall
+backtrack 247 South -> North
+East, 247, HitWall
+West, 247, HitWall
+backtrack 246 South -> North
+West, 246, HitWall
+backtrack 245 West -> East
+backtrack 244 West -> East
+backtrack 243 South -> North
+East, 243, HitWall
+West, 243, HitWall
+backtrack 242 South -> North
+East, 242, HitWall
+backtrack 241 East -> West
+backtrack 240 East -> West
+West, 240, HitWall
+backtrack 239 South -> North
+East, 239, HitWall
+West, 239, HitWall
+backtrack 238 South -> North
+West, 238, HitWall
+backtrack 237 West -> East
+backtrack 236 West -> East
+backtrack 235 South -> North
+East, 235, HitWall
+West, 235, HitWall
+backtrack 234 South -> North
+West, 234, HitWall
+backtrack 233 West -> East
+backtrack 232 West -> East
+backtrack 231 North -> South
+East, 231, HitWall
+West, 231, HitWall
+backtrack 230 North -> South
+South, 230, HitWall
+West, 230, HitWall
+backtrack 229 West -> East
+backtrack 228 West -> East
+backtrack 227 West -> East
+backtrack 226 West -> East
+backtrack 225 West -> East
+backtrack 224 West -> East
+backtrack 223 South -> North
+East, 223, HitWall
+West, 223, HitWall
+backtrack 222 South -> North
+East, 222, HitWall
+backtrack 221 East -> West
+backtrack 220 East -> West
+backtrack 219 East -> West
+backtrack 218 East -> West
+West, 218, HitWall
+backtrack 217 South -> North
+East, 217, HitWall
+West, 217, HitWall
+backtrack 216 South -> North
+East, 216, HitWall
+West, 216, HitWall
+backtrack 215 South -> North
+East, 215, HitWall
+West, 215, HitWall
+backtrack 214 South -> North
+West, 214, HitWall
+backtrack 213 West -> East
+backtrack 212 West -> East
+backtrack 211 South -> North
+East, 211, HitWall
+West, 211, HitWall
+backtrack 210 South -> North
+East, 210, Moved
+North, 211, HitWall
+South, 211, HitWall
+East, 211, Moved
+North, 212, HitWall
+South, 212, HitWall
+East, 212, Moved
+North, 213, HitWall
+South, 213, HitWall
+East, 213, Moved
+North, 214, Moved
+North, 215, Moved
+North, 216, HitWall
+East, 216, HitWall
+West, 216, Moved
+North, 217, HitWall
+South, 217, HitWall
+West, 217, Moved
+North, 218, HitWall
+South, 218, HitWall
+West, 218, Moved
+North, 219, HitWall
+South, 219, HitWall
+West, 219, Moved
+North, 220, Moved
+North, 221, Moved
+North, 222, HitWall
+East, 222, Moved
+North, 223, HitWall
+South, 223, HitWall
+East, 223, Moved
+North, 224, Moved
+North, 225, Moved
+North, 226, HitWall
+East, 226, Moved
+North, 227, HitWall
+South, 227, HitWall
+East, 227, Moved
+North, 228, HitWall
+South, 228, Moved
+South, 229, Moved
+South, 230, HitWall
+East, 230, HitWall
+West, 230, HitWall
+backtrack 229 South -> North
+East, 229, HitWall
+West, 229, HitWall
+backtrack 228 South -> North
+East, 228, HitWall
+backtrack 227 East -> West
+backtrack 226 East -> West
+West, 226, Moved
+North, 227, HitWall
+South, 227, HitWall
+West, 227, Moved
+North, 228, HitWall
+South, 228, HitWall
+West, 228, HitWall
+backtrack 227 West -> East
+backtrack 226 West -> East
+backtrack 225 North -> South
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 North -> South
+South, 224, HitWall
+East, 224, HitWall
+backtrack 223 East -> West
+backtrack 222 East -> West
+West, 222, HitWall
+backtrack 221 North -> South
+East, 221, HitWall
+West, 221, HitWall
+backtrack 220 North -> South
+South, 220, HitWall
+West, 220, HitWall
+backtrack 219 West -> East
+backtrack 218 West -> East
+backtrack 217 West -> East
+backtrack 216 West -> East
+backtrack 215 North -> South
+East, 215, HitWall
+West, 215, HitWall
+backtrack 214 North -> South
+South, 214, HitWall
+East, 214, HitWall
+backtrack 213 East -> West
+backtrack 212 East -> West
+backtrack 211 East -> West
+backtrack 210 East -> West
+backtrack 209 East -> West
+backtrack 208 East -> West
+West, 208, HitWall
+backtrack 207 South -> North
+East, 207, HitWall
+West, 207, HitWall
+backtrack 206 South -> North
+East, 206, HitWall
+backtrack 205 East -> West
+backtrack 204 East -> West
+backtrack 203 East -> West
+backtrack 202 East -> West
+backtrack 201 East -> West
+backtrack 200 East -> West
+West, 200, HitWall
+backtrack 199 South -> North
+East, 199, HitWall
+West, 199, HitWall
+backtrack 198 South -> North
+West, 198, HitWall
+backtrack 197 West -> East
+backtrack 196 West -> East
+backtrack 195 West -> East
+backtrack 194 West -> East
+backtrack 193 West -> East
+backtrack 192 West -> East
+backtrack 191 South -> North
+East, 191, HitWall
+West, 191, HitWall
+backtrack 190 South -> North
+East, 190, HitWall
+backtrack 189 East -> West
+backtrack 188 East -> West
+West, 188, HitWall
+backtrack 187 South -> North
+East, 187, HitWall
+West, 187, HitWall
+backtrack 186 South -> North
+East, 186, HitWall
+West, 186, HitWall
+backtrack 185 South -> North
+East, 185, HitWall
+West, 185, HitWall
+backtrack 184 South -> North
+East, 184, HitWall
+West, 184, HitWall
+backtrack 183 South -> North
+East, 183, HitWall
+West, 183, HitWall
+backtrack 182 South -> North
+East, 182, HitWall
+West, 182, HitWall
+backtrack 181 South -> North
+East, 181, HitWall
+West, 181, HitWall
+backtrack 180 South -> North
+East, 180, Moved
+North, 181, HitWall
+South, 181, HitWall
+East, 181, Moved
+North, 182, HitWall
+South, 182, HitWall
+East, 182, HitWall
+backtrack 181 East -> West
+backtrack 180 East -> West
+backtrack 179 East -> West
+backtrack 178 East -> West
+West, 178, HitWall
+backtrack 177 North -> South
+East, 177, HitWall
+West, 177, HitWall
+backtrack 176 North -> South
+South, 176, HitWall
+East, 176, HitWall
+backtrack 175 East -> West
+backtrack 174 East -> West
+West, 174, HitWall
+backtrack 173 South -> North
+East, 173, HitWall
+West, 173, HitWall
+backtrack 172 South -> North
+East, 172, HitWall
+West, 172, HitWall
+backtrack 171 South -> North
+East, 171, HitWall
+West, 171, HitWall
+backtrack 170 South -> North
+West, 170, HitWall
+backtrack 169 West -> East
+backtrack 168 West -> East
+backtrack 167 West -> East
+backtrack 166 West -> East
+backtrack 165 West -> East
+backtrack 164 West -> East
+backtrack 163 West -> East
+backtrack 162 West -> East
+backtrack 161 West -> East
+backtrack 160 West -> East
+backtrack 159 North -> South
+East, 159, HitWall
+West, 159, HitWall
+backtrack 158 North -> South
+South, 158, HitWall
+East, 158, HitWall
+backtrack 157 East -> West
+backtrack 156 East -> West
+West, 156, HitWall
+backtrack 155 North -> South
+East, 155, HitWall
+West, 155, HitWall
+backtrack 154 North -> South
+South, 154, HitWall
+East, 154, HitWall
+backtrack 153 East -> West
+backtrack 152 East -> West
+West, 152, HitWall
+backtrack 151 North -> South
+East, 151, HitWall
+West, 151, HitWall
+backtrack 150 North -> South
+South, 150, HitWall
+West, 150, HitWall
+backtrack 149 West -> East
+backtrack 148 West -> East
+backtrack 147 North -> South
+East, 147, HitWall
+West, 147, HitWall
+backtrack 146 North -> South
+South, 146, HitWall
+West, 146, HitWall
+backtrack 145 West -> East
+backtrack 144 West -> East
+backtrack 143 South -> North
+East, 143, HitWall
+West, 143, HitWall
+backtrack 142 South -> North
+West, 142, HitWall
+backtrack 141 West -> East
+backtrack 140 West -> East
+backtrack 139 North -> South
+East, 139, HitWall
+West, 139, HitWall
+backtrack 138 North -> South
+South, 138, HitWall
+West, 138, HitWall
+backtrack 137 West -> East
+backtrack 136 West -> East
+backtrack 135 West -> East
+backtrack 134 West -> East
+backtrack 133 North -> South
+East, 133, HitWall
+West, 133, HitWall
+backtrack 132 North -> South
+South, 132, HitWall
+East, 132, HitWall
+backtrack 131 East -> West
+backtrack 130 East -> West
+West, 130, HitWall
+backtrack 129 North -> South
+East, 129, HitWall
+West, 129, HitWall
+backtrack 128 North -> South
+South, 128, HitWall
+West, 128, HitWall
+backtrack 127 West -> East
+backtrack 126 West -> East
+backtrack 125 West -> East
+backtrack 124 West -> East
+backtrack 123 South -> North
+East, 123, HitWall
+West, 123, HitWall
+backtrack 122 South -> North
+West, 122, HitWall
+backtrack 121 West -> East
+backtrack 120 West -> East
+backtrack 119 North -> South
+East, 119, HitWall
+West, 119, HitWall
+backtrack 118 North -> South
+South, 118, HitWall
+West, 118, HitWall
+backtrack 117 West -> East
+backtrack 116 West -> East
+backtrack 115 South -> North
+East, 115, HitWall
+West, 115, HitWall
+backtrack 114 South -> North
+West, 114, HitWall
+backtrack 113 West -> East
+backtrack 112 West -> East
+backtrack 111 West -> East
+backtrack 110 West -> East
+backtrack 109 North -> South
+East, 109, HitWall
+West, 109, HitWall
+backtrack 108 North -> South
+East, 108, HitWall
+West, 108, HitWall
+backtrack 107 North -> South
+East, 107, HitWall
+West, 107, HitWall
+backtrack 106 North -> South
+East, 106, HitWall
+West, 106, HitWall
+backtrack 105 North -> South
+East, 105, HitWall
+West, 105, HitWall
+backtrack 104 North -> South
+South, 104, HitWall
+East, 104, HitWall
+backtrack 103 East -> West
+backtrack 102 East -> West
+backtrack 101 East -> West
+backtrack 100 East -> West
+West, 100, HitWall
+backtrack 99 South -> North
+East, 99, HitWall
+West, 99, HitWall
+backtrack 98 South -> North
+East, 98, HitWall
+backtrack 97 East -> West
+backtrack 96 East -> West
+West, 96, HitWall
+backtrack 95 North -> South
+East, 95, HitWall
+West, 95, HitWall
+backtrack 94 North -> South
+East, 94, HitWall
+West, 94, HitWall
+backtrack 93 North -> South
+East, 93, HitWall
+West, 93, HitWall
+backtrack 92 North -> South
+South, 92, HitWall
+West, 92, HitWall
+backtrack 91 West -> East
+backtrack 90 West -> East
+backtrack 89 North -> South
+East, 89, HitWall
+West, 89, HitWall
+backtrack 88 North -> South
+South, 88, HitWall
+East, 88, HitWall
+backtrack 87 East -> West
+backtrack 86 East -> West
+West, 86, HitWall
+backtrack 85 North -> South
+East, 85, HitWall
+West, 85, HitWall
+backtrack 84 North -> South
+South, 84, HitWall
+East, 84, HitWall
+backtrack 83 East -> West
+backtrack 82 East -> West
+West, 82, HitWall
+backtrack 81 North -> South
+East, 81, HitWall
+West, 81, HitWall
+backtrack 80 North -> South
+East, 80, HitWall
+West, 80, Moved
+North, 81, HitWall
+South, 81, HitWall
+West, 81, Moved
+North, 82, HitWall
+South, 82, HitWall
+West, 82, Moved
+North, 83, HitWall
+South, 83, HitWall
+West, 83, Moved
+North, 84, HitWall
+South, 84, Moved
+South, 85, Moved
+South, 86, Moved
+South, 87, Moved
+South, 88, HitWall
+East, 88, HitWall
+West, 88, HitWall
+backtrack 87 South -> North
+East, 87, HitWall
+West, 87, HitWall
+backtrack 86 South -> North
+East, 86, Moved
+North, 87, HitWall
+South, 87, HitWall
+East, 87, Moved
+North, 88, HitWall
+South, 88, HitWall
+East, 88, HitWall
+backtrack 87 East -> West
+backtrack 86 East -> West
+West, 86, HitWall
+backtrack 85 South -> North
+East, 85, HitWall
+West, 85, HitWall
+backtrack 84 South -> North
+West, 84, HitWall
+backtrack 83 West -> East
+backtrack 82 West -> East
+backtrack 81 West -> East
+backtrack 80 West -> East
+backtrack 79 North -> South
+East, 79, HitWall
+West, 79, HitWall
+backtrack 78 North -> South
+East, 78, HitWall
+West, 78, HitWall
+backtrack 77 North -> South
+East, 77, HitWall
+West, 77, HitWall
+backtrack 76 North -> South
+South, 76, HitWall
+East, 76, HitWall
+backtrack 75 East -> West
+backtrack 74 East -> West
+West, 74, HitWall
+backtrack 73 North -> South
+East, 73, HitWall
+West, 73, HitWall
+backtrack 72 North -> South
+South, 72, HitWall
+East, 72, HitWall
+backtrack 71 East -> West
+backtrack 70 East -> West
+West, 70, HitWall
+backtrack 69 North -> South
+East, 69, HitWall
+West, 69, HitWall
+backtrack 68 North -> South
+East, 68, HitWall
+West, 68, HitWall
+backtrack 67 North -> South
+East, 67, HitWall
+West, 67, HitWall
+backtrack 66 North -> South
+South, 66, HitWall
+West, 66, HitWall
+backtrack 65 West -> East
+backtrack 64 West -> East
+backtrack 63 North -> South
+East, 63, HitWall
+West, 63, HitWall
+backtrack 62 North -> South
+South, 62, HitWall
+East, 62, HitWall
+backtrack 61 East -> West
+backtrack 60 East -> West
+West, 60, HitWall
+backtrack 59 North -> South
+East, 59, HitWall
+West, 59, HitWall
+backtrack 58 North -> South
+South, 58, HitWall
+East, 58, HitWall
+backtrack 57 East -> West
+backtrack 56 East -> West
+West, 56, HitWall
+backtrack 55 South -> North
+East, 55, HitWall
+West, 55, HitWall
+backtrack 54 South -> North
+East, 54, HitWall
+West, 54, HitWall
+backtrack 53 South -> North
+East, 53, HitWall
+West, 53, HitWall
+backtrack 52 South -> North
+East, 52, HitWall
+backtrack 51 East -> West
+backtrack 50 East -> West
+West, 50, HitWall
+backtrack 49 South -> North
+East, 49, HitWall
+West, 49, HitWall
+backtrack 48 South -> North
+West, 48, HitWall
+backtrack 47 West -> East
+backtrack 46 West -> East
+backtrack 45 South -> North
+East, 45, HitWall
+West, 45, HitWall
+backtrack 44 South -> North
+East, 44, HitWall
+backtrack 43 East -> West
+backtrack 42 East -> West
+West, 42, HitWall
+backtrack 41 South -> North
+East, 41, HitWall
+West, 41, HitWall
+backtrack 40 South -> North
+West, 40, HitWall
+backtrack 39 West -> East
+backtrack 38 West -> East
+backtrack 37 South -> North
+East, 37, HitWall
+West, 37, HitWall
+backtrack 36 South -> North
+East, 36, HitWall
+West, 36, HitWall
+backtrack 35 South -> North
+East, 35, HitWall
+West, 35, HitWall
+backtrack 34 South -> North
+East, 34, HitWall
+West, 34, HitWall
+backtrack 33 South -> North
+East, 33, HitWall
+West, 33, HitWall
+backtrack 32 South -> North
+West, 32, HitWall
+backtrack 31 West -> East
+backtrack 30 West -> East
+backtrack 29 West -> East
+backtrack 28 West -> East
+backtrack 27 South -> North
+East, 27, HitWall
+West, 27, HitWall
+backtrack 26 South -> North
+East, 26, HitWall
+backtrack 25 East -> West
+backtrack 24 East -> West
+backtrack 23 East -> West
+backtrack 22 East -> West
+backtrack 21 East -> West
+backtrack 20 East -> West
+West, 20, HitWall
+backtrack 19 South -> North
+East, 19, HitWall
+West, 19, HitWall
+backtrack 18 South -> North
+West, 18, HitWall
+backtrack 17 West -> East
+backtrack 16 West -> East
+backtrack 15 West -> East
+backtrack 14 West -> East
+backtrack 13 South -> North
+East, 13, HitWall
+West, 13, HitWall
+backtrack 12 South -> North
+East, 12, HitWall
+West, 12, HitWall
+backtrack 11 South -> North
+East, 11, HitWall
+West, 11, HitWall
+backtrack 10 South -> North
+West, 10, HitWall
+backtrack 9 West -> East
+backtrack 8 West -> East
+backtrack 7 North -> South
+East, 7, HitWall
+West, 7, HitWall
+backtrack 6 North -> South
+South, 6, HitWall
+West, 6, HitWall
+backtrack 5 West -> East
+backtrack 4 West -> East
+backtrack 3 North -> South
+East, 3, HitWall
+West, 3, HitWall
+backtrack 2 North -> South
+East, 2, HitWall
+West, 2, HitWall
+backtrack 1 North -> South
+East, 1, HitWall
+West, 1, HitWall
+backtrack 0 North -> South
+South, 0, HitWall
+East, 0, HitWall
+West, 0, HitWall
+part 1: 294
+North, 0, Moved
+North, 1, Moved
+North, 2, Moved
+North, 3, Moved
+North, 4, HitWall
+East, 4, HitWall
+West, 4, Moved
+North, 5, HitWall
+South, 5, HitWall
+West, 5, Moved
+North, 6, Moved
+North, 7, Moved
+North, 8, HitWall
+East, 8, HitWall
+West, 8, Moved
+North, 9, HitWall
+South, 9, HitWall
+West, 9, Moved
+North, 10, HitWall
+South, 10, Moved
+South, 11, Moved
+South, 12, Moved
+South, 13, Moved
+South, 14, HitWall
+East, 14, HitWall
+West, 14, Moved
+North, 15, HitWall
+South, 15, HitWall
+West, 15, Moved
+North, 16, HitWall
+South, 16, HitWall
+West, 16, Moved
+North, 17, HitWall
+South, 17, HitWall
+West, 17, Moved
+North, 18, HitWall
+South, 18, Moved
+South, 19, Moved
+South, 20, HitWall
+East, 20, Moved
+North, 21, HitWall
+South, 21, HitWall
+East, 21, Moved
+North, 22, HitWall
+South, 22, HitWall
+East, 22, Moved
+North, 23, HitWall
+South, 23, HitWall
+East, 23, Moved
+North, 24, HitWall
+South, 24, HitWall
+East, 24, Moved
+North, 25, HitWall
+South, 25, HitWall
+East, 25, Moved
+North, 26, Moved
+North, 27, Moved
+North, 28, HitWall
+East, 28, HitWall
+West, 28, HitWall
+backtrack 27 North -> South
+East, 27, HitWall
+West, 27, HitWall
+backtrack 26 North -> South
+South, 26, Moved
+South, 27, Moved
+South, 28, HitWall
+East, 28, HitWall
+West, 28, Moved
+North, 29, HitWall
+South, 29, HitWall
+West, 29, Moved
+North, 30, HitWall
+South, 30, HitWall
+West, 30, Moved
+North, 31, HitWall
+South, 31, HitWall
+West, 31, Moved
+North, 32, HitWall
+South, 32, Moved
+South, 33, Moved
+South, 34, Moved
+South, 35, Moved
+South, 36, Moved
+South, 37, Moved
+South, 38, HitWall
+East, 38, HitWall
+West, 38, Moved
+North, 39, HitWall
+South, 39, HitWall
+West, 39, Moved
+North, 40, HitWall
+South, 40, Moved
+South, 41, Moved
+South, 42, HitWall
+East, 42, Moved
+North, 43, HitWall
+South, 43, HitWall
+East, 43, Moved
+North, 44, HitWall
+South, 44, Moved
+South, 45, Moved
+South, 46, HitWall
+East, 46, HitWall
+West, 46, Moved
+North, 47, HitWall
+South, 47, HitWall
+West, 47, Moved
+North, 48, HitWall
+South, 48, Moved
+South, 49, Moved
+South, 50, HitWall
+East, 50, Moved
+North, 51, HitWall
+South, 51, HitWall
+East, 51, Moved
+North, 52, HitWall
+South, 52, Moved
+South, 53, Moved
+South, 54, Moved
+South, 55, Moved
+South, 56, HitWall
+East, 56, Moved
+North, 57, HitWall
+South, 57, HitWall
+East, 57, Moved
+North, 58, Moved
+North, 59, Moved
+North, 60, HitWall
+East, 60, Moved
+North, 61, HitWall
+South, 61, HitWall
+East, 61, Moved
+North, 62, Moved
+North, 63, Moved
+North, 64, HitWall
+East, 64, HitWall
+West, 64, Moved
+North, 65, HitWall
+South, 65, HitWall
+West, 65, Moved
+North, 66, Moved
+North, 67, Moved
+North, 68, Moved
+North, 69, Moved
+North, 70, HitWall
+East, 70, Moved
+North, 71, HitWall
+South, 71, HitWall
+East, 71, Moved
+North, 72, Moved
+North, 73, Moved
+North, 74, HitWall
+East, 74, Moved
+North, 75, HitWall
+South, 75, HitWall
+East, 75, Moved
+North, 76, Moved
+North, 77, Moved
+North, 78, Moved
+North, 79, Moved
+North, 80, Moved
+North, 81, Moved
+North, 82, HitWall
+East, 82, Moved
+North, 83, HitWall
+South, 83, HitWall
+East, 83, Moved
+North, 84, Moved
+North, 85, Moved
+North, 86, HitWall
+East, 86, Moved
+North, 87, HitWall
+South, 87, HitWall
+East, 87, Moved
+North, 88, Moved
+North, 89, Moved
+North, 90, HitWall
+East, 90, HitWall
+West, 90, Moved
+North, 91, HitWall
+South, 91, HitWall
+West, 91, Moved
+North, 92, Moved
+North, 93, Moved
+North, 94, Moved
+North, 95, Moved
+North, 96, HitWall
+East, 96, Moved
+North, 97, HitWall
+South, 97, HitWall
+East, 97, Moved
+North, 98, HitWall
+South, 98, Moved
+South, 99, Moved
+South, 100, HitWall
+East, 100, Moved
+North, 101, HitWall
+South, 101, HitWall
+East, 101, Moved
+North, 102, HitWall
+South, 102, HitWall
+East, 102, Moved
+North, 103, HitWall
+South, 103, HitWall
+East, 103, Moved
+North, 104, Moved
+North, 105, Moved
+North, 106, Moved
+North, 107, Moved
+North, 108, Moved
+North, 109, Moved
+North, 110, HitWall
+East, 110, HitWall
+West, 110, Moved
+North, 111, HitWall
+South, 111, HitWall
+West, 111, Moved
+North, 112, HitWall
+South, 112, HitWall
+West, 112, Moved
+North, 113, HitWall
+South, 113, HitWall
+West, 113, Moved
+North, 114, HitWall
+South, 114, Moved
+South, 115, Moved
+South, 116, HitWall
+East, 116, Moved
+North, 117, HitWall
+South, 117, HitWall
+East, 117, Moved
+North, 118, HitWall
+South, 118, Moved
+South, 119, Moved
+South, 120, HitWall
+East, 120, HitWall
+West, 120, HitWall
+backtrack 119 South -> North
+East, 119, HitWall
+West, 119, HitWall
+backtrack 118 South -> North
+East, 118, HitWall
+backtrack 117 East -> West
+backtrack 116 East -> West
+West, 116, Moved
+North, 117, HitWall
+South, 117, HitWall
+West, 117, Moved
+North, 118, Moved
+North, 119, Moved
+North, 120, HitWall
+East, 120, HitWall
+West, 120, Moved
+North, 121, HitWall
+South, 121, HitWall
+West, 121, Moved
+North, 122, HitWall
+South, 122, Moved
+South, 123, Moved
+South, 124, Moved
+South, 125, Moved
+South, 126, HitWall
+East, 126, HitWall
+West, 126, HitWall
+backtrack 125 South -> North
+East, 125, HitWall
+West, 125, HitWall
+backtrack 124 South -> North
+East, 124, HitWall
+West, 124, Moved
+North, 125, HitWall
+South, 125, HitWall
+West, 125, Moved
+North, 126, HitWall
+South, 126, HitWall
+West, 126, Moved
+North, 127, HitWall
+South, 127, HitWall
+West, 127, Moved
+North, 128, Moved
+North, 129, Moved
+North, 130, HitWall
+East, 130, Moved
+North, 131, HitWall
+South, 131, HitWall
+East, 131, Moved
+North, 132, Moved
+North, 133, Moved
+North, 134, HitWall
+East, 134, HitWall
+West, 134, Moved
+North, 135, HitWall
+South, 135, HitWall
+West, 135, Moved
+North, 136, HitWall
+South, 136, HitWall
+West, 136, Moved
+North, 137, HitWall
+South, 137, HitWall
+West, 137, Moved
+North, 138, Moved
+North, 139, Moved
+North, 140, HitWall
+East, 140, HitWall
+West, 140, Moved
+North, 141, HitWall
+South, 141, HitWall
+West, 141, Moved
+North, 142, HitWall
+South, 142, Moved
+South, 143, Moved
+South, 144, HitWall
+East, 144, HitWall
+West, 144, Moved
+North, 145, HitWall
+South, 145, HitWall
+West, 145, Moved
+North, 146, Moved
+North, 147, Moved
+North, 148, HitWall
+East, 148, HitWall
+West, 148, Moved
+North, 149, HitWall
+South, 149, HitWall
+West, 149, Moved
+North, 150, Moved
+North, 151, Moved
+North, 152, HitWall
+East, 152, Moved
+North, 153, HitWall
+South, 153, HitWall
+East, 153, Moved
+North, 154, Moved
+North, 155, Moved
+North, 156, HitWall
+East, 156, Moved
+North, 157, HitWall
+South, 157, HitWall
+East, 157, Moved
+North, 158, Moved
+North, 159, Moved
+North, 160, HitWall
+East, 160, Moved
+North, 161, HitWall
+South, 161, HitWall
+East, 161, Moved
+North, 162, HitWall
+South, 162, Moved
+South, 163, Moved
+South, 164, HitWall
+East, 164, Moved
+North, 165, HitWall
+South, 165, HitWall
+East, 165, Moved
+North, 166, HitWall
+South, 166, HitWall
+East, 166, Moved
+North, 167, HitWall
+South, 167, HitWall
+East, 167, Moved
+North, 168, Moved
+North, 169, Moved
+North, 170, HitWall
+East, 170, Moved
+North, 171, HitWall
+South, 171, HitWall
+East, 171, Moved
+North, 172, HitWall
+South, 172, HitWall
+East, 172, Moved
+North, 173, HitWall
+South, 173, HitWall
+East, 173, Moved
+North, 174, HitWall
+South, 174, Moved
+South, 175, Moved
+South, 176, Moved
+South, 177, Moved
+South, 178, Moved
+South, 179, Moved
+South, 180, HitWall
+East, 180, HitWall
+West, 180, Moved
+North, 181, HitWall
+South, 181, HitWall
+West, 181, Moved
+North, 182, Moved
+North, 183, Moved
+North, 184, Moved
+North, 185, Moved
+North, 186, HitWall
+East, 186, HitWall
+West, 186, HitWall
+backtrack 185 North -> South
+East, 185, HitWall
+West, 185, HitWall
+backtrack 184 North -> South
+East, 184, HitWall
+West, 184, Moved
+North, 185, HitWall
+South, 185, HitWall
+West, 185, Moved
+North, 186, HitWall
+South, 186, HitWall
+West, 186, Moved
+North, 187, HitWall
+South, 187, HitWall
+West, 187, Moved
+North, 188, HitWall
+South, 188, Moved
+South, 189, Moved
+South, 190, HitWall
+East, 190, Moved
+North, 191, HitWall
+South, 191, HitWall
+East, 191, Moved
+North, 192, HitWall
+South, 192, HitWall
+East, 192, HitWall
+backtrack 191 East -> West
+backtrack 190 East -> West
+West, 190, HitWall
+backtrack 189 South -> North
+East, 189, HitWall
+West, 189, HitWall
+backtrack 188 South -> North
+West, 188, Moved
+North, 189, HitWall
+South, 189, HitWall
+West, 189, Moved
+North, 190, HitWall
+South, 190, HitWall
+West, 190, Moved
+North, 191, HitWall
+South, 191, HitWall
+West, 191, Moved
+North, 192, HitWall
+South, 192, HitWall
+West, 192, HitWall
+backtrack 191 West -> East
+backtrack 190 West -> East
+backtrack 189 West -> East
+backtrack 188 West -> East
+backtrack 187 West -> East
+backtrack 186 West -> East
+backtrack 185 West -> East
+backtrack 184 West -> East
+backtrack 183 North -> South
+East, 183, HitWall
+West, 183, HitWall
+backtrack 182 North -> South
+South, 182, Moved
+South, 183, Moved
+South, 184, HitWall
+East, 184, Moved
+North, 185, HitWall
+South, 185, HitWall
+East, 185, Moved
+North, 186, HitWall
+South, 186, HitWall
+East, 186, Moved
+North, 187, HitWall
+South, 187, HitWall
+East, 187, Moved
+North, 188, HitWall
+South, 188, HitWall
+East, 188, Moved
+North, 189, HitWall
+South, 189, HitWall
+East, 189, Moved
+North, 190, HitWall
+South, 190, HitWall
+East, 190, Moved
+North, 191, HitWall
+South, 191, HitWall
+East, 191, Moved
+North, 192, Moved
+North, 193, Moved
+North, 194, HitWall
+East, 194, HitWall
+West, 194, Moved
+North, 195, HitWall
+South, 195, HitWall
+West, 195, Moved
+North, 196, Moved
+North, 197, Moved
+North, 198, HitWall
+East, 198, HitWall
+West, 198, Moved
+North, 199, HitWall
+South, 199, HitWall
+West, 199, Moved
+North, 200, Moved
+North, 201, Moved
+North, 202, HitWall
+East, 202, Moved
+North, 203, HitWall
+South, 203, HitWall
+East, 203, Moved
+North, 204, HitWall
+South, 204, HitWall
+East, 204, Moved
+North, 205, HitWall
+South, 205, HitWall
+East, 205, Moved
+North, 206, HitWall
+South, 206, HitWall
+East, 206, Moved
+North, 207, HitWall
+South, 207, HitWall
+East, 207, Moved
+North, 208, HitWall
+South, 208, HitWall
+East, 208, Moved
+North, 209, HitWall
+South, 209, HitWall
+East, 209, Moved
+North, 210, HitWall
+South, 210, Moved
+South, 211, Moved
+South, 212, HitWall
+East, 212, Moved
+North, 213, HitWall
+South, 213, HitWall
+East, 213, Moved
+North, 214, HitWall
+South, 214, Moved
+South, 215, Moved
+South, 216, Moved
+South, 217, Moved
+South, 218, Moved
+South, 219, Moved
+South, 220, HitWall
+East, 220, HitWall
+West, 220, Moved
+North, 221, HitWall
+South, 221, HitWall
+West, 221, Moved
+North, 222, HitWall
+South, 222, HitWall
+West, 222, Moved
+North, 223, HitWall
+South, 223, HitWall
+West, 223, Moved
+North, 224, Moved
+North, 225, Moved
+North, 226, Moved
+North, 227, Moved
+North, 228, Moved
+North, 229, Moved
+North, 230, HitWall
+East, 230, HitWall
+West, 230, Moved
+North, 231, HitWall
+South, 231, HitWall
+West, 231, Moved
+North, 232, HitWall
+South, 232, HitWall
+West, 232, HitWall
+backtrack 231 West -> East
+backtrack 230 West -> East
+backtrack 229 North -> South
+East, 229, HitWall
+West, 229, HitWall
+backtrack 228 North -> South
+East, 228, Moved
+North, 229, HitWall
+South, 229, HitWall
+East, 229, Moved
+North, 230, HitWall
+South, 230, Moved
+South, 231, Moved
+South, 232, HitWall
+East, 232, HitWall
+West, 232, HitWall
+backtrack 231 South -> North
+East, 231, HitWall
+West, 231, HitWall
+backtrack 230 South -> North
+East, 230, HitWall
+backtrack 229 East -> West
+backtrack 228 East -> West
+West, 228, HitWall
+backtrack 227 North -> South
+East, 227, HitWall
+West, 227, HitWall
+backtrack 226 North -> South
+East, 226, HitWall
+West, 226, HitWall
+backtrack 225 North -> South
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 North -> South
+South, 224, Moved
+South, 225, Moved
+South, 226, Moved
+South, 227, Moved
+South, 228, HitWall
+East, 228, Moved
+North, 229, HitWall
+South, 229, HitWall
+East, 229, Moved
+North, 230, Moved
+North, 231, Moved
+North, 232, HitWall
+East, 232, Moved
+North, 233, HitWall
+South, 233, HitWall
+East, 233, Moved
+North, 234, HitWall
+South, 234, HitWall
+East, 234, Moved
+North, 235, HitWall
+South, 235, HitWall
+East, 235, Moved
+North, 236, Moved
+North, 237, Moved
+North, 238, HitWall
+East, 238, Moved
+North, 239, HitWall
+South, 239, HitWall
+East, 239, Moved
+North, 240, Moved
+North, 241, Moved
+North, 242, HitWall
+East, 242, Moved
+North, 243, HitWall
+South, 243, HitWall
+East, 243, Moved
+North, 244, Moved
+North, 245, Moved
+North, 246, HitWall
+East, 246, HitWall
+West, 246, Moved
+North, 247, HitWall
+South, 247, HitWall
+West, 247, Moved
+North, 248, HitWall
+South, 248, HitWall
+West, 248, Moved
+North, 249, HitWall
+South, 249, HitWall
+West, 249, Moved
+North, 250, Moved
+North, 251, Moved
+North, 252, HitWall
+East, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+East, 253, Moved
+North, 254, Moved
+North, 255, Moved
+North, 256, HitWall
+East, 256, Moved
+North, 257, HitWall
+South, 257, HitWall
+East, 257, Moved
+North, 258, Moved
+North, 259, Moved
+North, 260, HitWall
+East, 260, HitWall
+West, 260, Moved
+North, 261, HitWall
+South, 261, HitWall
+West, 261, Moved
+North, 262, HitWall
+South, 262, HitWall
+West, 262, Moved
+North, 263, HitWall
+South, 263, HitWall
+West, 263, Moved
+North, 264, HitWall
+South, 264, HitWall
+West, 264, Moved
+North, 265, HitWall
+South, 265, HitWall
+West, 265, Moved
+North, 266, HitWall
+South, 266, Moved
+South, 267, Moved
+South, 268, HitWall
+East, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+East, 269, Moved
+North, 270, HitWall
+South, 270, HitWall
+East, 270, HitWall
+backtrack 269 East -> West
+backtrack 268 East -> West
+West, 268, HitWall
+backtrack 267 South -> North
+East, 267, HitWall
+West, 267, HitWall
+backtrack 266 South -> North
+West, 266, Moved
+North, 267, HitWall
+South, 267, HitWall
+West, 267, Moved
+North, 268, HitWall
+South, 268, HitWall
+West, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+West, 269, Moved
+North, 270, HitWall
+South, 270, HitWall
+West, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+West, 271, Moved
+North, 272, HitWall
+South, 272, HitWall
+West, 272, Moved
+North, 273, HitWall
+South, 273, HitWall
+West, 273, Moved
+North, 274, HitWall
+South, 274, HitWall
+West, 274, Moved
+North, 275, HitWall
+South, 275, HitWall
+West, 275, Moved
+North, 276, HitWall
+South, 276, HitWall
+West, 276, HitWall
+backtrack 275 West -> East
+backtrack 274 West -> East
+backtrack 273 West -> East
+backtrack 272 West -> East
+backtrack 271 West -> East
+backtrack 270 West -> East
+backtrack 269 West -> East
+backtrack 268 West -> East
+backtrack 267 West -> East
+backtrack 266 West -> East
+backtrack 265 West -> East
+backtrack 264 West -> East
+backtrack 263 West -> East
+backtrack 262 West -> East
+backtrack 261 West -> East
+backtrack 260 West -> East
+backtrack 259 North -> South
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 North -> South
+South, 258, Moved
+South, 259, Moved
+South, 260, HitWall
+East, 260, HitWall
+West, 260, HitWall
+backtrack 259 South -> North
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 South -> North
+East, 258, HitWall
+backtrack 257 East -> West
+backtrack 256 East -> West
+West, 256, HitWall
+backtrack 255 North -> South
+East, 255, HitWall
+West, 255, HitWall
+backtrack 254 North -> South
+South, 254, HitWall
+East, 254, HitWall
+backtrack 253 East -> West
+backtrack 252 East -> West
+West, 252, HitWall
+backtrack 251 North -> South
+East, 251, HitWall
+West, 251, HitWall
+backtrack 250 North -> South
+South, 250, Moved
+South, 251, Moved
+South, 252, HitWall
+East, 252, HitWall
+West, 252, HitWall
+backtrack 251 South -> North
+East, 251, HitWall
+West, 251, HitWall
+backtrack 250 South -> North
+West, 250, HitWall
+backtrack 249 West -> East
+backtrack 248 West -> East
+backtrack 247 West -> East
+backtrack 246 West -> East
+backtrack 245 North -> South
+East, 245, HitWall
+West, 245, HitWall
+backtrack 244 North -> South
+South, 244, Moved
+South, 245, Moved
+South, 246, Moved
+South, 247, Moved
+South, 248, HitWall
+East, 248, HitWall
+West, 248, Moved
+North, 249, HitWall
+South, 249, HitWall
+West, 249, Moved
+North, 250, HitWall
+South, 250, Moved
+South, 251, Moved
+South, 252, HitWall
+East, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+East, 253, Moved
+North, 254, HitWall
+South, 254, Moved
+South, 255, Moved
+South, 256, Moved
+South, 257, Moved
+South, 258, HitWall
+East, 258, HitWall
+West, 258, Moved
+North, 259, HitWall
+South, 259, HitWall
+West, 259, Moved
+North, 260, HitWall
+South, 260, Moved
+South, 261, Moved
+South, 262, HitWall
+East, 262, Moved
+North, 263, HitWall
+South, 263, HitWall
+East, 263, Moved
+North, 264, HitWall
+South, 264, Moved
+South, 265, Moved
+South, 266, HitWall
+East, 266, HitWall
+West, 266, Moved
+North, 267, HitWall
+South, 267, HitWall
+West, 267, Moved
+North, 268, HitWall
+South, 268, HitWall
+West, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+West, 269, Moved
+North, 270, Moved
+North, 271, Moved
+North, 272, HitWall
+East, 272, HitWall
+West, 272, Moved
+North, 273, HitWall
+South, 273, HitWall
+West, 273, Moved
+North, 274, Moved
+North, 275, Moved
+North, 276, HitWall
+East, 276, Moved
+North, 277, HitWall
+South, 277, HitWall
+East, 277, Moved
+North, 278, Moved
+North, 279, Moved
+North, 280, Moved
+North, 281, Moved
+North, 282, HitWall
+East, 282, HitWall
+West, 282, Moved
+North, 283, HitWall
+South, 283, HitWall
+West, 283, Moved
+North, 284, HitWall
+South, 284, Moved
+South, 285, Moved
+South, 286, HitWall
+East, 286, HitWall
+West, 286, Moved
+North, 287, HitWall
+South, 287, HitWall
+West, 287, Moved
+North, 288, HitWall
+South, 288, Moved
+South, 289, Moved
+South, 290, Moved
+South, 291, Moved
+South, 292, HitWall
+East, 292, HitWall
+West, 292, Moved
+North, 293, HitWall
+South, 293, HitWall
+West, 293, Moved
+North, 294, HitWall
+South, 294, HitWall
+West, 294, Moved
+North, 295, HitWall
+South, 295, HitWall
+West, 295, Moved
+North, 296, HitWall
+South, 296, HitWall
+West, 296, Moved
+North, 297, HitWall
+South, 297, HitWall
+West, 297, Moved
+North, 298, Moved
+North, 299, Moved
+North, 300, HitWall
+East, 300, Moved
+North, 301, HitWall
+South, 301, HitWall
+East, 301, Moved
+North, 302, HitWall
+South, 302, HitWall
+East, 302, Moved
+North, 303, HitWall
+South, 303, HitWall
+East, 303, Moved
+North, 304, Moved
+North, 305, Moved
+North, 306, HitWall
+East, 306, HitWall
+West, 306, HitWall
+backtrack 305 North -> South
+East, 305, HitWall
+West, 305, HitWall
+backtrack 304 North -> South
+South, 304, HitWall
+East, 304, HitWall
+backtrack 303 East -> West
+backtrack 302 East -> West
+backtrack 301 East -> West
+backtrack 300 East -> West
+West, 300, HitWall
+backtrack 299 North -> South
+East, 299, HitWall
+West, 299, HitWall
+backtrack 298 North -> South
+South, 298, Moved
+South, 299, Moved
+South, 300, HitWall
+East, 300, Moved
+North, 301, HitWall
+South, 301, HitWall
+East, 301, Moved
+North, 302, HitWall
+South, 302, HitWall
+East, 302, Moved
+North, 303, HitWall
+South, 303, HitWall
+East, 303, Moved
+North, 304, HitWall
+South, 304, Moved
+South, 305, Moved
+South, 306, HitWall
+East, 306, HitWall
+West, 306, Moved
+North, 307, HitWall
+South, 307, HitWall
+West, 307, Moved
+North, 308, HitWall
+South, 308, HitWall
+West, 308, Moved
+North, 309, HitWall
+South, 309, HitWall
+West, 309, Moved
+North, 310, HitWall
+South, 310, HitWall
+West, 310, Moved
+North, 311, HitWall
+South, 311, HitWall
+West, 311, Moved
+North, 312, Moved
+North, 313, Moved
+North, 314, HitWall
+East, 314, HitWall
+West, 314, HitWall
+backtrack 313 North -> South
+East, 313, HitWall
+West, 313, HitWall
+backtrack 312 North -> South
+South, 312, Moved
+South, 313, Moved
+South, 314, Moved
+South, 315, Moved
+South, 316, HitWall
+East, 316, Moved
+North, 317, HitWall
+South, 317, HitWall
+East, 317, Moved
+North, 318, HitWall
+South, 318, Moved
+South, 319, Moved
+South, 320, HitWall
+East, 320, HitWall
+West, 320, Moved
+North, 321, HitWall
+South, 321, HitWall
+West, 321, Moved
+North, 322, HitWall
+South, 322, HitWall
+West, 322, Moved
+North, 323, HitWall
+South, 323, HitWall
+West, 323, Moved
+North, 324, Moved
+North, 325, Moved
+North, 326, Moved
+North, 327, Moved
+North, 328, Moved
+North, 329, Moved
+North, 330, HitWall
+East, 330, HitWall
+West, 330, HitWall
+backtrack 329 North -> South
+East, 329, HitWall
+West, 329, HitWall
+backtrack 328 North -> South
+East, 328, HitWall
+West, 328, HitWall
+backtrack 327 North -> South
+East, 327, HitWall
+West, 327, HitWall
+backtrack 326 North -> South
+East, 326, HitWall
+West, 326, HitWall
+backtrack 325 North -> South
+East, 325, HitWall
+West, 325, HitWall
+backtrack 324 North -> South
+South, 324, Moved
+South, 325, Moved
+South, 326, Moved
+South, 327, Moved
+South, 328, Moved
+South, 329, Moved
+South, 330, HitWall
+East, 330, Moved
+North, 331, HitWall
+South, 331, HitWall
+East, 331, Moved
+North, 332, HitWall
+South, 332, HitWall
+East, 332, Moved
+North, 333, HitWall
+South, 333, HitWall
+East, 333, Moved
+North, 334, HitWall
+South, 334, HitWall
+East, 334, Moved
+North, 335, HitWall
+South, 335, HitWall
+East, 335, Moved
+North, 336, Moved
+North, 337, Moved
+North, 338, HitWall
+East, 338, Moved
+North, 339, HitWall
+South, 339, HitWall
+East, 339, Moved
+North, 340, HitWall
+South, 340, Moved
+South, 341, Moved
+South, 342, HitWall
+East, 342, Moved
+North, 343, HitWall
+South, 343, HitWall
+East, 343, Moved
+North, 344, HitWall
+South, 344, Moved
+South, 345, Moved
+South, 346, HitWall
+East, 346, Moved
+North, 347, HitWall
+South, 347, HitWall
+East, 347, Moved
+North, 348, Moved
+North, 349, Moved
+North, 350, HitWall
+East, 350, Moved
+North, 351, HitWall
+South, 351, HitWall
+East, 351, Moved
+North, 352, Moved
+North, 353, Moved
+North, 354, HitWall
+East, 354, HitWall
+West, 354, Moved
+North, 355, HitWall
+South, 355, HitWall
+West, 355, Moved
+North, 356, Moved
+North, 357, Moved
+North, 358, HitWall
+East, 358, Moved
+North, 359, HitWall
+South, 359, HitWall
+East, 359, Moved
+North, 360, Moved
+North, 361, Moved
+North, 362, HitWall
+East, 362, HitWall
+West, 362, Moved
+North, 363, HitWall
+South, 363, HitWall
+West, 363, Moved
+North, 364, HitWall
+South, 364, HitWall
+West, 364, Moved
+North, 365, HitWall
+South, 365, HitWall
+West, 365, Moved
+North, 366, HitWall
+South, 366, HitWall
+West, 366, Moved
+North, 367, HitWall
+South, 367, HitWall
+West, 367, Moved
+North, 368, HitWall
+South, 368, HitWall
+West, 368, Moved
+North, 369, HitWall
+South, 369, HitWall
+West, 369, Moved
+North, 370, Moved
+North, 371, Moved
+North, 372, Moved
+North, 373, Moved
+North, 374, HitWall
+East, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+East, 375, Moved
+North, 376, HitWall
+South, 376, Moved
+South, 377, Moved
+South, 378, HitWall
+East, 378, Moved
+North, 379, HitWall
+South, 379, HitWall
+East, 379, Moved
+North, 380, Moved
+North, 381, Moved
+North, 382, HitWall
+East, 382, Moved
+North, 383, HitWall
+South, 383, HitWall
+East, 383, Moved
+North, 384, Moved
+North, 385, Moved
+North, 386, Moved
+North, 387, Moved
+North, 388, HitWall
+East, 388, HitWall
+West, 388, Moved
+North, 389, HitWall
+South, 389, HitWall
+West, 389, Moved
+North, 390, HitWall
+South, 390, Moved
+South, 391, Moved
+South, 392, HitWall
+East, 392, HitWall
+West, 392, HitWall
+backtrack 391 South -> North
+East, 391, HitWall
+West, 391, HitWall
+backtrack 390 South -> North
+West, 390, HitWall
+backtrack 389 West -> East
+backtrack 388 West -> East
+backtrack 387 North -> South
+East, 387, HitWall
+West, 387, HitWall
+backtrack 386 North -> South
+East, 386, Moved
+North, 387, HitWall
+South, 387, HitWall
+East, 387, Moved
+North, 388, HitWall
+South, 388, HitWall
+East, 388, Moved
+North, 389, HitWall
+South, 389, HitWall
+East, 389, Moved
+North, 390, HitWall
+South, 390, Moved
+South, 391, Moved
+South, 392, HitWall
+East, 392, Moved
+North, 393, HitWall
+South, 393, HitWall
+East, 393, Moved
+North, 394, Moved
+North, 395, Moved
+North, 396, HitWall
+East, 396, HitWall
+West, 396, HitWall
+backtrack 395 North -> South
+East, 395, HitWall
+West, 395, HitWall
+backtrack 394 North -> South
+South, 394, Moved
+South, 395, Moved
+South, 396, Moved
+South, 397, Moved
+South, 398, Moved
+South, 399, Moved
+South, 400, Moved
+South, 401, Moved
+South, 402, HitWall
+East, 402, HitWall
+West, 402, Moved
+North, 403, HitWall
+South, 403, HitWall
+West, 403, Moved
+North, 404, Moved
+North, 405, Moved
+North, 406, Moved
+North, 407, Moved
+North, 408, Moved
+North, 409, Moved
+North, 410, HitWall
+East, 410, HitWall
+West, 410, Moved
+North, 411, HitWall
+South, 411, HitWall
+West, 411, Moved
+North, 412, Moved
+North, 413, Moved
+North, 414, HitWall
+East, 414, HitWall
+West, 414, HitWall
+backtrack 413 North -> South
+East, 413, HitWall
+West, 413, HitWall
+backtrack 412 North -> South
+South, 412, HitWall
+West, 412, Moved
+North, 413, HitWall
+South, 413, HitWall
+West, 413, Moved
+North, 414, HitWall
+South, 414, HitWall
+West, 414, HitWall
+backtrack 413 West -> East
+backtrack 412 West -> East
+backtrack 411 West -> East
+backtrack 410 West -> East
+backtrack 409 North -> South
+East, 409, HitWall
+West, 409, HitWall
+backtrack 408 North -> South
+East, 408, HitWall
+West, 408, HitWall
+backtrack 407 North -> South
+East, 407, HitWall
+West, 407, HitWall
+backtrack 406 North -> South
+East, 406, HitWall
+West, 406, HitWall
+backtrack 405 North -> South
+East, 405, HitWall
+West, 405, HitWall
+backtrack 404 North -> South
+South, 404, Moved
+South, 405, Moved
+South, 406, HitWall
+East, 406, Moved
+North, 407, HitWall
+South, 407, HitWall
+East, 407, Moved
+North, 408, HitWall
+South, 408, Moved
+South, 409, Moved
+South, 410, HitWall
+East, 410, HitWall
+West, 410, Moved
+North, 411, HitWall
+South, 411, HitWall
+West, 411, Moved
+North, 412, HitWall
+South, 412, HitWall
+West, 412, Moved
+North, 413, HitWall
+South, 413, HitWall
+West, 413, Moved
+North, 414, HitWall
+South, 414, HitWall
+West, 414, HitWall
+backtrack 413 West -> East
+backtrack 412 West -> East
+backtrack 411 West -> East
+backtrack 410 West -> East
+backtrack 409 South -> North
+East, 409, HitWall
+West, 409, HitWall
+backtrack 408 South -> North
+East, 408, HitWall
+backtrack 407 East -> West
+backtrack 406 East -> West
+West, 406, HitWall
+backtrack 405 South -> North
+East, 405, HitWall
+West, 405, HitWall
+backtrack 404 South -> North
+West, 404, HitWall
+backtrack 403 West -> East
+backtrack 402 West -> East
+backtrack 401 South -> North
+East, 401, HitWall
+West, 401, HitWall
+backtrack 400 South -> North
+East, 400, HitWall
+West, 400, HitWall
+backtrack 399 South -> North
+East, 399, HitWall
+West, 399, HitWall
+backtrack 398 South -> North
+East, 398, HitWall
+West, 398, HitWall
+backtrack 397 South -> North
+East, 397, HitWall
+West, 397, HitWall
+backtrack 396 South -> North
+East, 396, HitWall
+West, 396, HitWall
+backtrack 395 South -> North
+East, 395, HitWall
+West, 395, HitWall
+backtrack 394 South -> North
+East, 394, HitWall
+backtrack 393 East -> West
+backtrack 392 East -> West
+West, 392, HitWall
+backtrack 391 South -> North
+East, 391, HitWall
+West, 391, HitWall
+backtrack 390 South -> North
+East, 390, HitWall
+backtrack 389 East -> West
+backtrack 388 East -> West
+backtrack 387 East -> West
+backtrack 386 East -> West
+West, 386, HitWall
+backtrack 385 North -> South
+East, 385, HitWall
+West, 385, HitWall
+backtrack 384 North -> South
+South, 384, HitWall
+East, 384, HitWall
+backtrack 383 East -> West
+backtrack 382 East -> West
+West, 382, HitWall
+backtrack 381 North -> South
+East, 381, HitWall
+West, 381, HitWall
+backtrack 380 North -> South
+South, 380, HitWall
+East, 380, HitWall
+backtrack 379 East -> West
+backtrack 378 East -> West
+West, 378, HitWall
+backtrack 377 South -> North
+East, 377, HitWall
+West, 377, HitWall
+backtrack 376 South -> North
+East, 376, HitWall
+backtrack 375 East -> West
+backtrack 374 East -> West
+West, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+West, 375, Moved
+North, 376, HitWall
+South, 376, HitWall
+West, 376, HitWall
+backtrack 375 West -> East
+backtrack 374 West -> East
+backtrack 373 North -> South
+East, 373, HitWall
+West, 373, HitWall
+backtrack 372 North -> South
+East, 372, HitWall
+West, 372, HitWall
+backtrack 371 North -> South
+East, 371, HitWall
+West, 371, HitWall
+backtrack 370 North -> South
+South, 370, Moved
+South, 371, Moved
+South, 372, HitWall
+East, 372, Moved
+North, 373, HitWall
+South, 373, HitWall
+East, 373, Moved
+North, 374, HitWall
+South, 374, HitWall
+East, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+East, 375, Moved
+North, 376, HitWall
+South, 376, Moved
+South, 377, Moved
+South, 378, HitWall
+East, 378, HitWall
+West, 378, HitWall
+backtrack 377 South -> North
+East, 377, HitWall
+West, 377, HitWall
+backtrack 376 South -> North
+East, 376, HitWall
+backtrack 375 East -> West
+backtrack 374 East -> West
+backtrack 373 East -> West
+backtrack 372 East -> West
+West, 372, Moved
+North, 373, HitWall
+South, 373, HitWall
+West, 373, Moved
+North, 374, HitWall
+South, 374, HitWall
+West, 374, Moved
+North, 375, HitWall
+South, 375, HitWall
+West, 375, Moved
+North, 376, HitWall
+South, 376, Moved
+South, 377, Moved
+South, 378, HitWall
+East, 378, Moved
+North, 379, HitWall
+South, 379, HitWall
+East, 379, Moved
+North, 380, HitWall
+South, 380, HitWall
+East, 380, HitWall
+backtrack 379 East -> West
+backtrack 378 East -> West
+West, 378, HitWall
+backtrack 377 South -> North
+East, 377, HitWall
+West, 377, HitWall
+backtrack 376 South -> North
+West, 376, HitWall
+backtrack 375 West -> East
+backtrack 374 West -> East
+backtrack 373 West -> East
+backtrack 372 West -> East
+backtrack 371 South -> North
+East, 371, HitWall
+West, 371, HitWall
+backtrack 370 South -> North
+West, 370, HitWall
+backtrack 369 West -> East
+backtrack 368 West -> East
+backtrack 367 West -> East
+backtrack 366 West -> East
+backtrack 365 West -> East
+backtrack 364 West -> East
+backtrack 363 West -> East
+backtrack 362 West -> East
+backtrack 361 North -> South
+East, 361, HitWall
+West, 361, HitWall
+backtrack 360 North -> South
+South, 360, HitWall
+East, 360, HitWall
+backtrack 359 East -> West
+backtrack 358 East -> West
+West, 358, HitWall
+backtrack 357 North -> South
+East, 357, HitWall
+West, 357, HitWall
+backtrack 356 North -> South
+South, 356, HitWall
+West, 356, HitWall
+backtrack 355 West -> East
+backtrack 354 West -> East
+backtrack 353 North -> South
+East, 353, HitWall
+West, 353, HitWall
+backtrack 352 North -> South
+South, 352, HitWall
+East, 352, HitWall
+backtrack 351 East -> West
+backtrack 350 East -> West
+West, 350, HitWall
+backtrack 349 North -> South
+East, 349, HitWall
+West, 349, HitWall
+backtrack 348 North -> South
+South, 348, HitWall
+East, 348, HitWall
+backtrack 347 East -> West
+backtrack 346 East -> West
+West, 346, Moved
+North, 347, HitWall
+South, 347, HitWall
+West, 347, Moved
+North, 348, HitWall
+South, 348, HitWall
+West, 348, Moved
+North, 349, HitWall
+South, 349, HitWall
+West, 349, Moved
+North, 350, HitWall
+South, 350, HitWall
+West, 350, Moved
+North, 351, HitWall
+South, 351, HitWall
+West, 351, Moved
+North, 352, HitWall
+South, 352, HitWall
+West, 352, Moved
+North, 353, HitWall
+South, 353, HitWall
+West, 353, Moved
+North, 354, HitWall
+South, 354, HitWall
+West, 354, Moved
+North, 355, HitWall
+South, 355, HitWall
+West, 355, Moved
+North, 356, HitWall
+South, 356, HitWall
+West, 356, Moved
+North, 357, HitWall
+South, 357, HitWall
+West, 357, Moved
+North, 358, Moved
+North, 359, Moved
+North, 360, Moved
+North, 361, Moved
+North, 362, Moved
+North, 363, Moved
+North, 364, Moved
+North, 365, Moved
+North, 366, HitWall
+East, 366, HitWall
+West, 366, HitWall
+backtrack 365 North -> South
+East, 365, HitWall
+West, 365, HitWall
+backtrack 364 North -> South
+East, 364, HitWall
+West, 364, Moved
+North, 365, HitWall
+South, 365, HitWall
+West, 365, Moved
+North, 366, HitWall
+South, 366, HitWall
+West, 366, HitWall
+backtrack 365 West -> East
+backtrack 364 West -> East
+backtrack 363 North -> South
+East, 363, HitWall
+West, 363, HitWall
+backtrack 362 North -> South
+East, 362, HitWall
+West, 362, HitWall
+backtrack 361 North -> South
+East, 361, HitWall
+West, 361, HitWall
+backtrack 360 North -> South
+East, 360, HitWall
+West, 360, HitWall
+backtrack 359 North -> South
+East, 359, HitWall
+West, 359, HitWall
+backtrack 358 North -> South
+South, 358, HitWall
+West, 358, Moved
+North, 359, HitWall
+South, 359, HitWall
+West, 359, Moved
+North, 360, HitWall
+South, 360, HitWall
+West, 360, HitWall
+backtrack 359 West -> East
+backtrack 358 West -> East
+backtrack 357 West -> East
+backtrack 356 West -> East
+backtrack 355 West -> East
+backtrack 354 West -> East
+backtrack 353 West -> East
+backtrack 352 West -> East
+backtrack 351 West -> East
+backtrack 350 West -> East
+backtrack 349 West -> East
+backtrack 348 West -> East
+backtrack 347 West -> East
+backtrack 346 West -> East
+backtrack 345 South -> North
+East, 345, HitWall
+West, 345, HitWall
+backtrack 344 South -> North
+East, 344, HitWall
+backtrack 343 East -> West
+backtrack 342 East -> West
+West, 342, HitWall
+backtrack 341 South -> North
+East, 341, HitWall
+West, 341, HitWall
+backtrack 340 South -> North
+East, 340, HitWall
+backtrack 339 East -> West
+backtrack 338 East -> West
+West, 338, HitWall
+backtrack 337 North -> South
+East, 337, HitWall
+West, 337, HitWall
+backtrack 336 North -> South
+South, 336, HitWall
+East, 336, HitWall
+backtrack 335 East -> West
+backtrack 334 East -> West
+backtrack 333 East -> West
+backtrack 332 East -> West
+backtrack 331 East -> West
+backtrack 330 East -> West
+West, 330, HitWall
+backtrack 329 South -> North
+East, 329, HitWall
+West, 329, HitWall
+backtrack 328 South -> North
+East, 328, HitWall
+West, 328, HitWall
+backtrack 327 South -> North
+East, 327, HitWall
+West, 327, HitWall
+backtrack 326 South -> North
+East, 326, HitWall
+West, 326, HitWall
+backtrack 325 South -> North
+East, 325, HitWall
+West, 325, HitWall
+backtrack 324 South -> North
+West, 324, HitWall
+backtrack 323 West -> East
+backtrack 322 West -> East
+backtrack 321 West -> East
+backtrack 320 West -> East
+backtrack 319 South -> North
+East, 319, HitWall
+West, 319, HitWall
+backtrack 318 South -> North
+East, 318, HitWall
+backtrack 317 East -> West
+backtrack 316 East -> West
+West, 316, HitWall
+backtrack 315 South -> North
+East, 315, HitWall
+West, 315, HitWall
+backtrack 314 South -> North
+East, 314, HitWall
+West, 314, HitWall
+backtrack 313 South -> North
+East, 313, HitWall
+West, 313, HitWall
+backtrack 312 South -> North
+West, 312, HitWall
+backtrack 311 West -> East
+backtrack 310 West -> East
+backtrack 309 West -> East
+backtrack 308 West -> East
+backtrack 307 West -> East
+backtrack 306 West -> East
+backtrack 305 South -> North
+East, 305, HitWall
+West, 305, HitWall
+backtrack 304 South -> North
+East, 304, HitWall
+backtrack 303 East -> West
+backtrack 302 East -> West
+backtrack 301 East -> West
+backtrack 300 East -> West
+West, 300, HitWall
+backtrack 299 South -> North
+East, 299, HitWall
+West, 299, HitWall
+backtrack 298 South -> North
+West, 298, HitWall
+backtrack 297 West -> East
+backtrack 296 West -> East
+backtrack 295 West -> East
+backtrack 294 West -> East
+backtrack 293 West -> East
+backtrack 292 West -> East
+backtrack 291 South -> North
+East, 291, HitWall
+West, 291, HitWall
+backtrack 290 South -> North
+East, 290, HitWall
+West, 290, HitWall
+backtrack 289 South -> North
+East, 289, HitWall
+West, 289, HitWall
+backtrack 288 South -> North
+West, 288, HitWall
+backtrack 287 West -> East
+backtrack 286 West -> East
+backtrack 285 South -> North
+East, 285, HitWall
+West, 285, HitWall
+backtrack 284 South -> North
+West, 284, HitWall
+backtrack 283 West -> East
+backtrack 282 West -> East
+backtrack 281 North -> South
+East, 281, HitWall
+West, 281, HitWall
+backtrack 280 North -> South
+East, 280, Moved
+North, 281, HitWall
+South, 281, HitWall
+East, 281, Moved
+North, 282, HitWall
+South, 282, HitWall
+East, 282, HitWall
+backtrack 281 East -> West
+backtrack 280 East -> West
+West, 280, HitWall
+backtrack 279 North -> South
+East, 279, HitWall
+West, 279, HitWall
+backtrack 278 North -> South
+South, 278, HitWall
+East, 278, HitWall
+backtrack 277 East -> West
+backtrack 276 East -> West
+West, 276, HitWall
+backtrack 275 North -> South
+East, 275, HitWall
+West, 275, HitWall
+backtrack 274 North -> South
+South, 274, HitWall
+West, 274, HitWall
+backtrack 273 West -> East
+backtrack 272 West -> East
+backtrack 271 North -> South
+East, 271, HitWall
+West, 271, HitWall
+backtrack 270 North -> South
+South, 270, HitWall
+West, 270, HitWall
+backtrack 269 West -> East
+backtrack 268 West -> East
+backtrack 267 West -> East
+backtrack 266 West -> East
+backtrack 265 South -> North
+East, 265, HitWall
+West, 265, HitWall
+backtrack 264 South -> North
+East, 264, HitWall
+backtrack 263 East -> West
+backtrack 262 East -> West
+West, 262, HitWall
+backtrack 261 South -> North
+East, 261, HitWall
+West, 261, HitWall
+backtrack 260 South -> North
+West, 260, HitWall
+backtrack 259 West -> East
+backtrack 258 West -> East
+backtrack 257 South -> North
+East, 257, HitWall
+West, 257, HitWall
+backtrack 256 South -> North
+East, 256, HitWall
+West, 256, HitWall
+backtrack 255 South -> North
+East, 255, HitWall
+West, 255, HitWall
+backtrack 254 South -> North
+East, 254, HitWall
+backtrack 253 East -> West
+backtrack 252 East -> West
+West, 252, HitWall
+backtrack 251 South -> North
+East, 251, HitWall
+West, 251, HitWall
+backtrack 250 South -> North
+West, 250, HitWall
+backtrack 249 West -> East
+backtrack 248 West -> East
+backtrack 247 South -> North
+East, 247, HitWall
+West, 247, HitWall
+backtrack 246 South -> North
+East, 246, HitWall
+West, 246, HitWall
+backtrack 245 South -> North
+East, 245, HitWall
+West, 245, HitWall
+backtrack 244 South -> North
+East, 244, HitWall
+backtrack 243 East -> West
+backtrack 242 East -> West
+West, 242, HitWall
+backtrack 241 North -> South
+East, 241, HitWall
+West, 241, HitWall
+backtrack 240 North -> South
+South, 240, HitWall
+East, 240, HitWall
+backtrack 239 East -> West
+backtrack 238 East -> West
+West, 238, HitWall
+backtrack 237 North -> South
+East, 237, HitWall
+West, 237, HitWall
+backtrack 236 North -> South
+South, 236, HitWall
+East, 236, HitWall
+backtrack 235 East -> West
+backtrack 234 East -> West
+backtrack 233 East -> West
+backtrack 232 East -> West
+West, 232, HitWall
+backtrack 231 North -> South
+East, 231, HitWall
+West, 231, HitWall
+backtrack 230 North -> South
+South, 230, HitWall
+East, 230, HitWall
+backtrack 229 East -> West
+backtrack 228 East -> West
+West, 228, HitWall
+backtrack 227 South -> North
+East, 227, HitWall
+West, 227, HitWall
+backtrack 226 South -> North
+East, 226, HitWall
+West, 226, HitWall
+backtrack 225 South -> North
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 South -> North
+West, 224, HitWall
+backtrack 223 West -> East
+backtrack 222 West -> East
+backtrack 221 West -> East
+backtrack 220 West -> East
+backtrack 219 South -> North
+East, 219, HitWall
+West, 219, HitWall
+backtrack 218 South -> North
+East, 218, HitWall
+West, 218, HitWall
+backtrack 217 South -> North
+East, 217, HitWall
+West, 217, HitWall
+backtrack 216 South -> North
+East, 216, HitWall
+West, 216, HitWall
+backtrack 215 South -> North
+East, 215, HitWall
+West, 215, HitWall
+backtrack 214 South -> North
+East, 214, HitWall
+backtrack 213 East -> West
+backtrack 212 East -> West
+West, 212, HitWall
+backtrack 211 South -> North
+East, 211, HitWall
+West, 211, HitWall
+backtrack 210 South -> North
+East, 210, HitWall
+backtrack 209 East -> West
+backtrack 208 East -> West
+backtrack 207 East -> West
+backtrack 206 East -> West
+backtrack 205 East -> West
+backtrack 204 East -> West
+backtrack 203 East -> West
+backtrack 202 East -> West
+West, 202, HitWall
+backtrack 201 North -> South
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 North -> South
+South, 200, Moved
+South, 201, Moved
+South, 202, HitWall
+East, 202, HitWall
+West, 202, HitWall
+backtrack 201 South -> North
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 South -> North
+West, 200, HitWall
+backtrack 199 West -> East
+backtrack 198 West -> East
+backtrack 197 North -> South
+East, 197, HitWall
+West, 197, HitWall
+backtrack 196 North -> South
+South, 196, HitWall
+West, 196, HitWall
+backtrack 195 West -> East
+backtrack 194 West -> East
+backtrack 193 North -> South
+East, 193, HitWall
+West, 193, HitWall
+backtrack 192 North -> South
+South, 192, HitWall
+East, 192, HitWall
+backtrack 191 East -> West
+backtrack 190 East -> West
+backtrack 189 East -> West
+backtrack 188 East -> West
+backtrack 187 East -> West
+backtrack 186 East -> West
+backtrack 185 East -> West
+backtrack 184 East -> West
+West, 184, HitWall
+backtrack 183 South -> North
+East, 183, HitWall
+West, 183, HitWall
+backtrack 182 South -> North
+West, 182, HitWall
+backtrack 181 West -> East
+backtrack 180 West -> East
+backtrack 179 South -> North
+East, 179, HitWall
+West, 179, HitWall
+backtrack 178 South -> North
+East, 178, HitWall
+West, 178, HitWall
+backtrack 177 South -> North
+East, 177, HitWall
+West, 177, HitWall
+backtrack 176 South -> North
+East, 176, HitWall
+West, 176, HitWall
+backtrack 175 South -> North
+East, 175, HitWall
+West, 175, HitWall
+backtrack 174 South -> North
+East, 174, HitWall
+backtrack 173 East -> West
+backtrack 172 East -> West
+backtrack 171 East -> West
+backtrack 170 East -> West
+West, 170, Moved
+North, 171, HitWall
+South, 171, HitWall
+West, 171, Moved
+North, 172, HitWall
+South, 172, HitWall
+West, 172, HitWall
+backtrack 171 West -> East
+backtrack 170 West -> East
+backtrack 169 North -> South
+East, 169, HitWall
+West, 169, HitWall
+backtrack 168 North -> South
+South, 168, HitWall
+East, 168, HitWall
+backtrack 167 East -> West
+backtrack 166 East -> West
+backtrack 165 East -> West
+backtrack 164 East -> West
+West, 164, HitWall
+backtrack 163 South -> North
+East, 163, HitWall
+West, 163, HitWall
+backtrack 162 South -> North
+East, 162, HitWall
+backtrack 161 East -> West
+backtrack 160 East -> West
+West, 160, Moved
+North, 161, HitWall
+South, 161, HitWall
+West, 161, Moved
+North, 162, HitWall
+South, 162, HitWall
+West, 162, Moved
+North, 163, HitWall
+South, 163, HitWall
+West, 163, Moved
+North, 164, HitWall
+South, 164, HitWall
+West, 164, Moved
+North, 165, HitWall
+South, 165, HitWall
+West, 165, Moved
+North, 166, HitWall
+South, 166, HitWall
+West, 166, Moved
+North, 167, HitWall
+South, 167, HitWall
+West, 167, Moved
+North, 168, HitWall
+South, 168, HitWall
+West, 168, Moved
+North, 169, HitWall
+South, 169, HitWall
+West, 169, Moved
+North, 170, HitWall
+South, 170, Moved
+South, 171, Moved
+South, 172, Moved
+South, 173, Moved
+South, 174, HitWall
+East, 174, Moved
+North, 175, HitWall
+South, 175, HitWall
+East, 175, Moved
+North, 176, Moved
+North, 177, Moved
+North, 178, HitWall
+East, 178, Moved
+North, 179, HitWall
+South, 179, HitWall
+East, 179, Moved
+North, 180, HitWall
+South, 180, Moved
+South, 181, Moved
+South, 182, Moved
+South, 183, Moved
+South, 184, Moved
+South, 185, Moved
+South, 186, Moved
+South, 187, Moved
+South, 188, HitWall
+East, 188, Moved
+North, 189, HitWall
+South, 189, HitWall
+East, 189, Moved
+North, 190, Moved
+North, 191, Moved
+North, 192, HitWall
+East, 192, HitWall
+West, 192, HitWall
+backtrack 191 North -> South
+East, 191, HitWall
+West, 191, HitWall
+backtrack 190 North -> South
+South, 190, Moved
+South, 191, Moved
+South, 192, HitWall
+East, 192, HitWall
+West, 192, Moved
+North, 193, HitWall
+South, 193, HitWall
+West, 193, Moved
+North, 194, HitWall
+South, 194, HitWall
+West, 194, Moved
+North, 195, HitWall
+South, 195, HitWall
+West, 195, Moved
+North, 196, HitWall
+South, 196, HitWall
+West, 196, Moved
+North, 197, HitWall
+South, 197, HitWall
+West, 197, Moved
+North, 198, Moved
+North, 199, Moved
+North, 200, Moved
+North, 201, Moved
+North, 202, Moved
+North, 203, Moved
+North, 204, HitWall
+East, 204, Moved
+North, 205, HitWall
+South, 205, HitWall
+East, 205, Moved
+North, 206, HitWall
+South, 206, Moved
+South, 207, Moved
+South, 208, Moved
+South, 209, Moved
+South, 210, HitWall
+East, 210, HitWall
+West, 210, HitWall
+backtrack 209 South -> North
+East, 209, HitWall
+West, 209, HitWall
+backtrack 208 South -> North
+East, 208, HitWall
+West, 208, HitWall
+backtrack 207 South -> North
+East, 207, HitWall
+West, 207, HitWall
+backtrack 206 South -> North
+East, 206, HitWall
+backtrack 205 East -> West
+backtrack 204 East -> West
+West, 204, HitWall
+backtrack 203 North -> South
+East, 203, HitWall
+West, 203, HitWall
+backtrack 202 North -> South
+East, 202, HitWall
+West, 202, HitWall
+backtrack 201 North -> South
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 North -> South
+East, 200, HitWall
+West, 200, HitWall
+backtrack 199 North -> South
+East, 199, HitWall
+West, 199, HitWall
+backtrack 198 North -> South
+South, 198, Moved
+South, 199, Moved
+South, 200, HitWall
+East, 200, Moved
+North, 201, HitWall
+South, 201, HitWall
+East, 201, Moved
+North, 202, HitWall
+South, 202, HitWall
+East, 202, Moved
+North, 203, HitWall
+South, 203, HitWall
+East, 203, Moved
+North, 204, HitWall
+South, 204, HitWall
+East, 204, Moved
+North, 205, HitWall
+South, 205, HitWall
+East, 205, Moved
+North, 206, HitWall
+South, 206, Moved
+South, 207, Moved
+South, 208, HitWall
+East, 208, Moved
+North, 209, HitWall
+South, 209, HitWall
+East, 209, Moved
+North, 210, HitWall
+South, 210, Moved
+South, 211, Moved
+South, 212, HitWall
+East, 212, HitWall
+West, 212, Moved
+North, 213, HitWall
+South, 213, HitWall
+West, 213, Moved
+North, 214, HitWall
+South, 214, Moved
+South, 215, Moved
+South, 216, Moved
+South, 217, Moved
+South, 218, HitWall
+East, 218, Moved
+North, 219, HitWall
+South, 219, HitWall
+East, 219, Moved
+North, 220, Moved
+North, 221, Moved
+North, 222, HitWall
+East, 222, HitWall
+West, 222, HitWall
+backtrack 221 North -> South
+East, 221, HitWall
+West, 221, HitWall
+backtrack 220 North -> South
+South, 220, HitWall
+East, 220, Moved
+North, 221, HitWall
+South, 221, HitWall
+East, 221, Moved
+North, 222, HitWall
+South, 222, Moved
+South, 223, Moved
+South, 224, HitWall
+East, 224, HitWall
+West, 224, Moved
+North, 225, HitWall
+South, 225, HitWall
+West, 225, Moved
+North, 226, HitWall
+South, 226, HitWall
+West, 226, Moved
+North, 227, HitWall
+South, 227, HitWall
+West, 227, Moved
+North, 228, HitWall
+South, 228, HitWall
+West, 228, Moved
+North, 229, HitWall
+South, 229, HitWall
+West, 229, Moved
+North, 230, Moved
+North, 231, Moved
+North, 232, HitWall
+East, 232, HitWall
+West, 232, Moved
+North, 233, HitWall
+South, 233, HitWall
+West, 233, Moved
+North, 234, HitWall
+South, 234, Moved
+South, 235, Moved
+South, 236, HitWall
+East, 236, HitWall
+West, 236, Moved
+North, 237, HitWall
+South, 237, HitWall
+West, 237, Moved
+North, 238, Moved
+North, 239, Moved
+North, 240, Moved
+North, 241, Moved
+North, 242, Moved
+North, 243, Moved
+North, 244, HitWall
+East, 244, Moved
+North, 245, HitWall
+South, 245, HitWall
+East, 245, Moved
+North, 246, HitWall
+South, 246, HitWall
+East, 246, Moved
+North, 247, HitWall
+South, 247, HitWall
+East, 247, Moved
+North, 248, Moved
+North, 249, Moved
+North, 250, HitWall
+East, 250, HitWall
+West, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+West, 251, Moved
+North, 252, HitWall
+South, 252, HitWall
+West, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+West, 253, Moved
+North, 254, HitWall
+South, 254, HitWall
+West, 254, HitWall
+backtrack 253 West -> East
+backtrack 252 West -> East
+backtrack 251 West -> East
+backtrack 250 West -> East
+backtrack 249 North -> South
+East, 249, HitWall
+West, 249, HitWall
+backtrack 248 North -> South
+South, 248, Moved
+South, 249, Moved
+South, 250, HitWall
+East, 250, HitWall
+West, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+West, 251, Moved
+North, 252, HitWall
+South, 252, HitWall
+West, 252, HitWall
+backtrack 251 West -> East
+backtrack 250 West -> East
+backtrack 249 South -> North
+East, 249, HitWall
+West, 249, HitWall
+backtrack 248 South -> North
+East, 248, HitWall
+backtrack 247 East -> West
+backtrack 246 East -> West
+backtrack 245 East -> West
+backtrack 244 East -> West
+West, 244, HitWall
+backtrack 243 North -> South
+East, 243, HitWall
+West, 243, HitWall
+backtrack 242 North -> South
+East, 242, HitWall
+West, 242, HitWall
+backtrack 241 North -> South
+East, 241, HitWall
+West, 241, HitWall
+backtrack 240 North -> South
+East, 240, HitWall
+West, 240, HitWall
+backtrack 239 North -> South
+East, 239, HitWall
+West, 239, HitWall
+backtrack 238 North -> South
+South, 238, Moved
+South, 239, Moved
+South, 240, HitWall
+East, 240, Moved
+North, 241, HitWall
+South, 241, HitWall
+East, 241, Moved
+North, 242, HitWall
+South, 242, Moved
+South, 243, Moved
+South, 244, HitWall
+East, 244, HitWall
+West, 244, Moved
+North, 245, HitWall
+South, 245, HitWall
+West, 245, Moved
+North, 246, HitWall
+South, 246, Moved
+South, 247, Moved
+South, 248, HitWall
+East, 248, Moved
+North, 249, HitWall
+South, 249, HitWall
+East, 249, Moved
+North, 250, HitWall
+South, 250, HitWall
+East, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+East, 251, Moved
+North, 252, HitWall
+South, 252, HitWall
+East, 252, Moved
+North, 253, HitWall
+South, 253, HitWall
+East, 253, Moved
+North, 254, Moved
+North, 255, Moved
+North, 256, HitWall
+East, 256, Moved
+North, 257, HitWall
+South, 257, HitWall
+East, 257, Moved
+North, 258, Moved
+North, 259, Moved
+North, 260, HitWall
+East, 260, Moved
+North, 261, HitWall
+South, 261, HitWall
+East, 261, Moved
+North, 262, HitWall
+South, 262, HitWall
+East, 262, HitWall
+backtrack 261 East -> West
+backtrack 260 East -> West
+West, 260, Moved
+North, 261, HitWall
+South, 261, HitWall
+West, 261, Moved
+North, 262, HitWall
+South, 262, HitWall
+West, 262, Moved
+North, 263, HitWall
+South, 263, HitWall
+West, 263, Moved
+North, 264, HitWall
+South, 264, Moved
+South, 265, Moved
+South, 266, HitWall
+East, 266, HitWall
+West, 266, HitWall
+backtrack 265 South -> North
+East, 265, HitWall
+West, 265, HitWall
+backtrack 264 South -> North
+West, 264, HitWall
+backtrack 263 West -> East
+backtrack 262 West -> East
+backtrack 261 West -> East
+backtrack 260 West -> East
+backtrack 259 North -> South
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 North -> South
+South, 258, Moved
+South, 259, Moved
+South, 260, Moved
+South, 261, Moved
+South, 262, Moved
+South, 263, Moved
+South, 264, HitWall
+East, 264, HitWall
+West, 264, Moved
+North, 265, HitWall
+South, 265, HitWall
+West, 265, Moved
+North, 266, HitWall
+South, 266, Moved
+South, 267, Moved
+South, 268, Moved
+South, 269, Moved
+South, 270, HitWall
+East, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+East, 271, Moved
+North, 272, HitWall
+South, 272, HitWall
+East, 272, Moved
+North, 273, HitWall
+South, 273, HitWall
+East, 273, Moved
+North, 274, Moved
+North, 275, Moved
+North, 276, HitWall
+East, 276, HitWall
+West, 276, Moved
+North, 277, HitWall
+South, 277, HitWall
+West, 277, Moved
+North, 278, HitWall
+South, 278, HitWall
+West, 278, HitWall
+backtrack 277 West -> East
+backtrack 276 West -> East
+backtrack 275 North -> South
+East, 275, HitWall
+West, 275, HitWall
+backtrack 274 North -> South
+South, 274, HitWall
+East, 274, HitWall
+backtrack 273 East -> West
+backtrack 272 East -> West
+backtrack 271 East -> West
+backtrack 270 East -> West
+West, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+West, 271, Moved
+North, 272, Moved
+North, 273, Moved
+North, 274, Moved
+North, 275, Moved
+North, 276, Moved
+North, 277, Moved
+North, 278, HitWall
+East, 278, Moved
+North, 279, HitWall
+South, 279, HitWall
+East, 279, Moved
+North, 280, HitWall
+South, 280, HitWall
+East, 280, HitWall
+backtrack 279 East -> West
+backtrack 278 East -> West
+West, 278, Moved
+North, 279, HitWall
+South, 279, HitWall
+West, 279, Moved
+North, 280, HitWall
+South, 280, HitWall
+West, 280, Moved
+North, 281, HitWall
+South, 281, HitWall
+West, 281, Moved
+North, 282, HitWall
+South, 282, Moved
+South, 283, Moved
+South, 284, HitWall
+East, 284, Moved
+North, 285, HitWall
+South, 285, HitWall
+East, 285, Moved
+North, 286, HitWall
+South, 286, Moved
+South, 287, Moved
+South, 288, HitWall
+East, 288, HitWall
+West, 288, Moved
+North, 289, HitWall
+South, 289, HitWall
+West, 289, Moved
+North, 290, HitWall
+South, 290, Moved
+South, 291, Moved
+South, 292, HitWall
+East, 292, Moved
+North, 293, HitWall
+South, 293, HitWall
+East, 293, FoundOxygen
+North, 0, HitWall
+South, 0, HitWall
+East, 0, HitWall
+West, 0, Moved
+North, 1, HitWall
+South, 1, HitWall
+West, 1, Moved
+North, 2, Moved
+North, 3, Moved
+North, 4, HitWall
+East, 4, Moved
+North, 5, HitWall
+South, 5, HitWall
+East, 5, Moved
+North, 6, Moved
+North, 7, Moved
+North, 8, HitWall
+East, 8, HitWall
+West, 8, Moved
+North, 9, HitWall
+South, 9, HitWall
+West, 9, Moved
+North, 10, Moved
+North, 11, Moved
+North, 12, HitWall
+East, 12, Moved
+North, 13, HitWall
+South, 13, HitWall
+East, 13, Moved
+North, 14, HitWall
+South, 14, HitWall
+East, 14, Moved
+North, 15, HitWall
+South, 15, HitWall
+East, 15, Moved
+North, 16, HitWall
+South, 16, Moved
+South, 17, Moved
+South, 18, Moved
+South, 19, Moved
+South, 20, Moved
+South, 21, Moved
+South, 22, HitWall
+East, 22, Moved
+North, 23, HitWall
+South, 23, HitWall
+East, 23, Moved
+North, 24, Moved
+North, 25, Moved
+North, 26, Moved
+North, 27, Moved
+North, 28, HitWall
+East, 28, Moved
+North, 29, HitWall
+South, 29, HitWall
+East, 29, Moved
+North, 30, Moved
+North, 31, Moved
+North, 32, Moved
+North, 33, Moved
+North, 34, Moved
+North, 35, Moved
+North, 36, Moved
+North, 37, Moved
+North, 38, HitWall
+East, 38, Moved
+North, 39, HitWall
+South, 39, HitWall
+East, 39, Moved
+North, 40, HitWall
+South, 40, HitWall
+East, 40, HitWall
+backtrack 39 East -> West
+backtrack 38 East -> West
+West, 38, Moved
+North, 39, HitWall
+South, 39, HitWall
+West, 39, Moved
+North, 40, HitWall
+South, 40, HitWall
+West, 40, Moved
+North, 41, HitWall
+South, 41, HitWall
+West, 41, Moved
+North, 42, HitWall
+South, 42, Moved
+South, 43, Moved
+South, 44, HitWall
+East, 44, HitWall
+West, 44, HitWall
+backtrack 43 South -> North
+East, 43, HitWall
+West, 43, HitWall
+backtrack 42 South -> North
+West, 42, HitWall
+backtrack 41 West -> East
+backtrack 40 West -> East
+backtrack 39 West -> East
+backtrack 38 West -> East
+backtrack 37 North -> South
+East, 37, HitWall
+West, 37, HitWall
+backtrack 36 North -> South
+East, 36, HitWall
+West, 36, Moved
+North, 37, HitWall
+South, 37, HitWall
+West, 37, Moved
+North, 38, HitWall
+South, 38, Moved
+South, 39, Moved
+South, 40, HitWall
+East, 40, HitWall
+West, 40, Moved
+North, 41, HitWall
+South, 41, HitWall
+West, 41, Moved
+North, 42, HitWall
+South, 42, HitWall
+West, 42, Moved
+North, 43, HitWall
+South, 43, HitWall
+West, 43, Moved
+North, 44, HitWall
+South, 44, HitWall
+West, 44, Moved
+North, 45, HitWall
+South, 45, HitWall
+West, 45, Moved
+North, 46, Moved
+North, 47, Moved
+North, 48, HitWall
+East, 48, Moved
+North, 49, HitWall
+South, 49, HitWall
+East, 49, Moved
+North, 50, Moved
+North, 51, Moved
+North, 52, HitWall
+East, 52, HitWall
+West, 52, Moved
+North, 53, HitWall
+South, 53, HitWall
+West, 53, Moved
+North, 54, Moved
+North, 55, Moved
+North, 56, Moved
+North, 57, Moved
+North, 58, Moved
+North, 59, Moved
+North, 60, Moved
+North, 61, Moved
+North, 62, HitWall
+East, 62, Moved
+North, 63, HitWall
+South, 63, HitWall
+East, 63, Moved
+North, 64, HitWall
+South, 64, HitWall
+East, 64, Moved
+North, 65, HitWall
+South, 65, HitWall
+East, 65, Moved
+North, 66, Moved
+North, 67, Moved
+North, 68, HitWall
+East, 68, HitWall
+West, 68, Moved
+North, 69, HitWall
+South, 69, HitWall
+West, 69, Moved
+North, 70, HitWall
+South, 70, HitWall
+West, 70, Moved
+North, 71, HitWall
+South, 71, HitWall
+West, 71, Moved
+North, 72, HitWall
+South, 72, HitWall
+West, 72, HitWall
+backtrack 71 West -> East
+backtrack 70 West -> East
+backtrack 69 West -> East
+backtrack 68 West -> East
+backtrack 67 North -> South
+East, 67, HitWall
+West, 67, HitWall
+backtrack 66 North -> South
+South, 66, Moved
+South, 67, Moved
+South, 68, HitWall
+East, 68, HitWall
+West, 68, Moved
+North, 69, HitWall
+South, 69, HitWall
+West, 69, Moved
+North, 70, HitWall
+South, 70, HitWall
+West, 70, HitWall
+backtrack 69 West -> East
+backtrack 68 West -> East
+backtrack 67 South -> North
+East, 67, HitWall
+West, 67, HitWall
+backtrack 66 South -> North
+East, 66, HitWall
+backtrack 65 East -> West
+backtrack 64 East -> West
+backtrack 63 East -> West
+backtrack 62 East -> West
+West, 62, HitWall
+backtrack 61 North -> South
+East, 61, HitWall
+West, 61, HitWall
+backtrack 60 North -> South
+East, 60, HitWall
+West, 60, HitWall
+backtrack 59 North -> South
+East, 59, HitWall
+West, 59, HitWall
+backtrack 58 North -> South
+East, 58, HitWall
+West, 58, HitWall
+backtrack 57 North -> South
+East, 57, HitWall
+West, 57, HitWall
+backtrack 56 North -> South
+East, 56, Moved
+North, 57, HitWall
+South, 57, HitWall
+East, 57, Moved
+North, 58, Moved
+North, 59, Moved
+North, 60, HitWall
+East, 60, Moved
+North, 61, HitWall
+South, 61, HitWall
+East, 61, Moved
+North, 62, HitWall
+South, 62, Moved
+South, 63, Moved
+South, 64, HitWall
+East, 64, Moved
+North, 65, HitWall
+South, 65, HitWall
+East, 65, Moved
+North, 66, HitWall
+South, 66, HitWall
+East, 66, Moved
+North, 67, HitWall
+South, 67, HitWall
+East, 67, Moved
+North, 68, HitWall
+South, 68, HitWall
+East, 68, Moved
+North, 69, HitWall
+South, 69, HitWall
+East, 69, Moved
+North, 70, Moved
+North, 71, Moved
+North, 72, HitWall
+East, 72, HitWall
+West, 72, Moved
+North, 73, HitWall
+South, 73, HitWall
+West, 73, Moved
+North, 74, Moved
+North, 75, Moved
+North, 76, HitWall
+East, 76, HitWall
+West, 76, HitWall
+backtrack 75 North -> South
+East, 75, HitWall
+West, 75, HitWall
+backtrack 74 North -> South
+South, 74, HitWall
+West, 74, Moved
+North, 75, HitWall
+South, 75, HitWall
+West, 75, Moved
+North, 76, Moved
+North, 77, Moved
+North, 78, Moved
+North, 79, Moved
+North, 80, HitWall
+East, 80, Moved
+North, 81, HitWall
+South, 81, HitWall
+East, 81, Moved
+North, 82, Moved
+North, 83, Moved
+North, 84, HitWall
+East, 84, Moved
+North, 85, HitWall
+South, 85, HitWall
+East, 85, Moved
+North, 86, HitWall
+South, 86, HitWall
+East, 86, Moved
+North, 87, HitWall
+South, 87, HitWall
+East, 87, Moved
+North, 88, Moved
+North, 89, Moved
+North, 90, HitWall
+East, 90, HitWall
+West, 90, Moved
+North, 91, HitWall
+South, 91, HitWall
+West, 91, Moved
+North, 92, HitWall
+South, 92, HitWall
+West, 92, Moved
+North, 93, HitWall
+South, 93, HitWall
+West, 93, Moved
+North, 94, Moved
+North, 95, Moved
+North, 96, HitWall
+East, 96, Moved
+North, 97, HitWall
+South, 97, HitWall
+East, 97, Moved
+North, 98, Moved
+North, 99, Moved
+North, 100, HitWall
+East, 100, Moved
+North, 101, HitWall
+South, 101, HitWall
+East, 101, Moved
+North, 102, HitWall
+South, 102, Moved
+South, 103, Moved
+South, 104, HitWall
+East, 104, HitWall
+West, 104, HitWall
+backtrack 103 South -> North
+East, 103, HitWall
+West, 103, HitWall
+backtrack 102 South -> North
+East, 102, HitWall
+backtrack 101 East -> West
+backtrack 100 East -> West
+West, 100, Moved
+North, 101, HitWall
+South, 101, HitWall
+West, 101, Moved
+North, 102, HitWall
+South, 102, HitWall
+West, 102, HitWall
+backtrack 101 West -> East
+backtrack 100 West -> East
+backtrack 99 North -> South
+East, 99, HitWall
+West, 99, HitWall
+backtrack 98 North -> South
+South, 98, HitWall
+East, 98, HitWall
+backtrack 97 East -> West
+backtrack 96 East -> West
+West, 96, HitWall
+backtrack 95 North -> South
+East, 95, HitWall
+West, 95, HitWall
+backtrack 94 North -> South
+South, 94, HitWall
+West, 94, HitWall
+backtrack 93 West -> East
+backtrack 92 West -> East
+backtrack 91 West -> East
+backtrack 90 West -> East
+backtrack 89 North -> South
+East, 89, HitWall
+West, 89, HitWall
+backtrack 88 North -> South
+South, 88, HitWall
+East, 88, HitWall
+backtrack 87 East -> West
+backtrack 86 East -> West
+backtrack 85 East -> West
+backtrack 84 East -> West
+West, 84, Moved
+North, 85, HitWall
+South, 85, HitWall
+West, 85, Moved
+North, 86, Moved
+North, 87, Moved
+North, 88, HitWall
+East, 88, HitWall
+West, 88, Moved
+North, 89, HitWall
+South, 89, HitWall
+West, 89, Moved
+North, 90, HitWall
+South, 90, HitWall
+West, 90, Moved
+North, 91, HitWall
+South, 91, HitWall
+West, 91, Moved
+North, 92, HitWall
+South, 92, HitWall
+West, 92, Moved
+North, 93, HitWall
+South, 93, HitWall
+West, 93, Moved
+North, 94, Moved
+North, 95, Moved
+North, 96, Moved
+North, 97, Moved
+North, 98, Moved
+North, 99, Moved
+North, 100, Moved
+North, 101, Moved
+North, 102, HitWall
+East, 102, Moved
+North, 103, HitWall
+South, 103, HitWall
+East, 103, Moved
+North, 104, HitWall
+South, 104, Moved
+South, 105, Moved
+South, 106, Moved
+South, 107, Moved
+South, 108, HitWall
+East, 108, HitWall
+West, 108, HitWall
+backtrack 107 South -> North
+East, 107, HitWall
+West, 107, HitWall
+backtrack 106 South -> North
+East, 106, HitWall
+West, 106, HitWall
+backtrack 105 South -> North
+East, 105, HitWall
+West, 105, HitWall
+backtrack 104 South -> North
+East, 104, HitWall
+backtrack 103 East -> West
+backtrack 102 East -> West
+West, 102, HitWall
+backtrack 101 North -> South
+East, 101, HitWall
+West, 101, HitWall
+backtrack 100 North -> South
+East, 100, HitWall
+West, 100, HitWall
+backtrack 99 North -> South
+East, 99, HitWall
+West, 99, HitWall
+backtrack 98 North -> South
+East, 98, HitWall
+West, 98, HitWall
+backtrack 97 North -> South
+East, 97, HitWall
+West, 97, HitWall
+backtrack 96 North -> South
+East, 96, Moved
+North, 97, HitWall
+South, 97, HitWall
+East, 97, Moved
+North, 98, HitWall
+South, 98, HitWall
+East, 98, Moved
+North, 99, HitWall
+South, 99, HitWall
+East, 99, Moved
+North, 100, HitWall
+South, 100, HitWall
+East, 100, Moved
+North, 101, HitWall
+South, 101, HitWall
+East, 101, Moved
+North, 102, Moved
+North, 103, Moved
+North, 104, Moved
+North, 105, Moved
+North, 106, HitWall
+East, 106, HitWall
+West, 106, HitWall
+backtrack 105 North -> South
+East, 105, HitWall
+West, 105, HitWall
+backtrack 104 North -> South
+East, 104, HitWall
+West, 104, Moved
+North, 105, HitWall
+South, 105, HitWall
+West, 105, Moved
+North, 106, Moved
+North, 107, Moved
+North, 108, Moved
+North, 109, Moved
+North, 110, Moved
+North, 111, Moved
+North, 112, Moved
+North, 113, Moved
+North, 114, HitWall
+East, 114, Moved
+North, 115, HitWall
+South, 115, HitWall
+East, 115, Moved
+North, 116, HitWall
+South, 116, HitWall
+East, 116, HitWall
+backtrack 115 East -> West
+backtrack 114 East -> West
+West, 114, Moved
+North, 115, HitWall
+South, 115, HitWall
+West, 115, Moved
+North, 116, HitWall
+South, 116, Moved
+South, 117, Moved
+South, 118, HitWall
+East, 118, HitWall
+West, 118, Moved
+North, 119, HitWall
+South, 119, HitWall
+West, 119, Moved
+North, 120, Moved
+North, 121, Moved
+North, 122, Moved
+North, 123, Moved
+North, 124, HitWall
+East, 124, Moved
+North, 125, HitWall
+South, 125, HitWall
+East, 125, Moved
+North, 126, HitWall
+South, 126, HitWall
+East, 126, Moved
+North, 127, HitWall
+South, 127, HitWall
+East, 127, Moved
+North, 128, HitWall
+South, 128, HitWall
+East, 128, Moved
+North, 129, HitWall
+South, 129, HitWall
+East, 129, Moved
+North, 130, HitWall
+South, 130, HitWall
+East, 130, Moved
+North, 131, HitWall
+South, 131, HitWall
+East, 131, Moved
+North, 132, HitWall
+South, 132, HitWall
+East, 132, Moved
+North, 133, HitWall
+South, 133, HitWall
+East, 133, Moved
+North, 134, HitWall
+South, 134, Moved
+South, 135, Moved
+South, 136, HitWall
+East, 136, HitWall
+West, 136, Moved
+North, 137, HitWall
+South, 137, HitWall
+West, 137, Moved
+North, 138, HitWall
+South, 138, Moved
+South, 139, Moved
+South, 140, HitWall
+East, 140, HitWall
+West, 140, Moved
+North, 141, HitWall
+South, 141, HitWall
+West, 141, Moved
+North, 142, HitWall
+South, 142, Moved
+South, 143, Moved
+South, 144, HitWall
+East, 144, Moved
+North, 145, HitWall
+South, 145, HitWall
+East, 145, Moved
+North, 146, HitWall
+South, 146, Moved
+South, 147, Moved
+South, 148, HitWall
+East, 148, Moved
+North, 149, HitWall
+South, 149, HitWall
+East, 149, Moved
+North, 150, Moved
+North, 151, Moved
+North, 152, HitWall
+East, 152, Moved
+North, 153, HitWall
+South, 153, HitWall
+East, 153, Moved
+North, 154, HitWall
+South, 154, Moved
+South, 155, Moved
+South, 156, HitWall
+East, 156, Moved
+North, 157, HitWall
+South, 157, HitWall
+East, 157, Moved
+North, 158, HitWall
+South, 158, HitWall
+East, 158, Moved
+North, 159, HitWall
+South, 159, HitWall
+East, 159, Moved
+North, 160, HitWall
+South, 160, Moved
+South, 161, Moved
+South, 162, HitWall
+East, 162, HitWall
+West, 162, Moved
+North, 163, HitWall
+South, 163, HitWall
+West, 163, Moved
+North, 164, HitWall
+South, 164, Moved
+South, 165, Moved
+South, 166, HitWall
+East, 166, Moved
+North, 167, HitWall
+South, 167, HitWall
+East, 167, Moved
+North, 168, HitWall
+South, 168, HitWall
+East, 168, Moved
+North, 169, HitWall
+South, 169, HitWall
+East, 169, Moved
+North, 170, Moved
+North, 171, Moved
+North, 172, HitWall
+East, 172, Moved
+North, 173, HitWall
+South, 173, HitWall
+East, 173, Moved
+North, 174, HitWall
+South, 174, Moved
+South, 175, Moved
+South, 176, HitWall
+East, 176, Moved
+North, 177, HitWall
+South, 177, HitWall
+East, 177, Moved
+North, 178, Moved
+North, 179, Moved
+North, 180, HitWall
+East, 180, Moved
+North, 181, HitWall
+South, 181, HitWall
+East, 181, Moved
+North, 182, HitWall
+South, 182, HitWall
+East, 182, Moved
+North, 183, HitWall
+South, 183, HitWall
+East, 183, Moved
+North, 184, HitWall
+South, 184, Moved
+South, 185, Moved
+South, 186, Moved
+South, 187, Moved
+South, 188, Moved
+South, 189, Moved
+South, 190, HitWall
+East, 190, HitWall
+West, 190, Moved
+North, 191, HitWall
+South, 191, HitWall
+West, 191, Moved
+North, 192, HitWall
+South, 192, HitWall
+West, 192, Moved
+North, 193, HitWall
+South, 193, HitWall
+West, 193, Moved
+North, 194, Moved
+North, 195, Moved
+North, 196, HitWall
+East, 196, HitWall
+West, 196, Moved
+North, 197, HitWall
+South, 197, HitWall
+West, 197, Moved
+North, 198, HitWall
+South, 198, Moved
+South, 199, Moved
+South, 200, Moved
+South, 201, Moved
+South, 202, HitWall
+East, 202, Moved
+North, 203, HitWall
+South, 203, HitWall
+East, 203, Moved
+North, 204, HitWall
+South, 204, Moved
+South, 205, Moved
+South, 206, HitWall
+East, 206, HitWall
+West, 206, Moved
+North, 207, HitWall
+South, 207, HitWall
+West, 207, Moved
+North, 208, HitWall
+South, 208, Moved
+South, 209, Moved
+South, 210, HitWall
+East, 210, HitWall
+West, 210, Moved
+North, 211, HitWall
+South, 211, HitWall
+West, 211, Moved
+North, 212, HitWall
+South, 212, Moved
+South, 213, Moved
+South, 214, Moved
+South, 215, Moved
+South, 216, Moved
+South, 217, Moved
+South, 218, HitWall
+East, 218, HitWall
+West, 218, Moved
+North, 219, HitWall
+South, 219, HitWall
+West, 219, Moved
+North, 220, HitWall
+South, 220, Moved
+South, 221, Moved
+South, 222, HitWall
+East, 222, HitWall
+West, 222, Moved
+North, 223, HitWall
+South, 223, HitWall
+West, 223, Moved
+North, 224, HitWall
+South, 224, Moved
+South, 225, Moved
+South, 226, Moved
+South, 227, Moved
+South, 228, HitWall
+East, 228, Moved
+North, 229, HitWall
+South, 229, HitWall
+East, 229, Moved
+North, 230, HitWall
+South, 230, Moved
+South, 231, Moved
+South, 232, HitWall
+East, 232, HitWall
+West, 232, Moved
+North, 233, HitWall
+South, 233, HitWall
+West, 233, Moved
+North, 234, HitWall
+South, 234, Moved
+South, 235, Moved
+South, 236, HitWall
+East, 236, HitWall
+West, 236, Moved
+North, 237, HitWall
+South, 237, HitWall
+West, 237, Moved
+North, 238, Moved
+North, 239, Moved
+North, 240, Moved
+North, 241, Moved
+North, 242, HitWall
+East, 242, HitWall
+West, 242, Moved
+North, 243, HitWall
+South, 243, HitWall
+West, 243, Moved
+North, 244, Moved
+North, 245, Moved
+North, 246, HitWall
+East, 246, Moved
+North, 247, HitWall
+South, 247, HitWall
+East, 247, Moved
+North, 248, Moved
+North, 249, Moved
+North, 250, HitWall
+East, 250, HitWall
+West, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+West, 251, Moved
+North, 252, Moved
+North, 253, Moved
+North, 254, HitWall
+East, 254, Moved
+North, 255, HitWall
+South, 255, HitWall
+East, 255, Moved
+North, 256, Moved
+North, 257, Moved
+North, 258, Moved
+North, 259, Moved
+North, 260, Moved
+North, 261, Moved
+North, 262, HitWall
+East, 262, Moved
+North, 263, HitWall
+South, 263, HitWall
+East, 263, Moved
+North, 264, HitWall
+South, 264, HitWall
+East, 264, Moved
+North, 265, HitWall
+South, 265, HitWall
+East, 265, Moved
+North, 266, Moved
+North, 267, Moved
+North, 268, Moved
+North, 269, Moved
+North, 270, HitWall
+East, 270, HitWall
+West, 270, HitWall
+backtrack 269 North -> South
+East, 269, HitWall
+West, 269, HitWall
+backtrack 268 North -> South
+East, 268, HitWall
+West, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+West, 269, Moved
+North, 270, HitWall
+South, 270, HitWall
+West, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+West, 271, Moved
+North, 272, HitWall
+South, 272, HitWall
+West, 272, Moved
+North, 273, HitWall
+South, 273, HitWall
+West, 273, Moved
+North, 274, Moved
+North, 275, Moved
+North, 276, HitWall
+East, 276, Moved
+North, 277, HitWall
+South, 277, HitWall
+East, 277, Moved
+North, 278, HitWall
+South, 278, HitWall
+East, 278, Moved
+North, 279, HitWall
+South, 279, HitWall
+East, 279, Moved
+North, 280, Moved
+North, 281, Moved
+North, 282, Moved
+North, 283, Moved
+North, 284, HitWall
+East, 284, Moved
+North, 285, HitWall
+South, 285, HitWall
+East, 285, Moved
+North, 286, HitWall
+South, 286, Moved
+South, 287, Moved
+South, 288, HitWall
+East, 288, Moved
+North, 289, HitWall
+South, 289, HitWall
+East, 289, Moved
+North, 290, HitWall
+South, 290, Moved
+South, 291, Moved
+South, 292, Moved
+South, 293, Moved
+South, 294, HitWall
+East, 294, HitWall
+West, 294, HitWall
+backtrack 293 South -> North
+East, 293, HitWall
+West, 293, HitWall
+backtrack 292 South -> North
+East, 292, HitWall
+West, 292, HitWall
+backtrack 291 South -> North
+East, 291, HitWall
+West, 291, HitWall
+backtrack 290 South -> North
+East, 290, HitWall
+backtrack 289 East -> West
+backtrack 288 East -> West
+West, 288, HitWall
+backtrack 287 South -> North
+East, 287, HitWall
+West, 287, HitWall
+backtrack 286 South -> North
+East, 286, HitWall
+backtrack 285 East -> West
+backtrack 284 East -> West
+West, 284, HitWall
+backtrack 283 North -> South
+East, 283, HitWall
+West, 283, HitWall
+backtrack 282 North -> South
+East, 282, HitWall
+West, 282, HitWall
+backtrack 281 North -> South
+East, 281, HitWall
+West, 281, HitWall
+backtrack 280 North -> South
+South, 280, HitWall
+East, 280, HitWall
+backtrack 279 East -> West
+backtrack 278 East -> West
+backtrack 277 East -> West
+backtrack 276 East -> West
+West, 276, HitWall
+backtrack 275 North -> South
+East, 275, HitWall
+West, 275, HitWall
+backtrack 274 North -> South
+South, 274, HitWall
+West, 274, HitWall
+backtrack 273 West -> East
+backtrack 272 West -> East
+backtrack 271 West -> East
+backtrack 270 West -> East
+backtrack 269 West -> East
+backtrack 268 West -> East
+backtrack 267 North -> South
+East, 267, HitWall
+West, 267, HitWall
+backtrack 266 North -> South
+South, 266, HitWall
+East, 266, HitWall
+backtrack 265 East -> West
+backtrack 264 East -> West
+backtrack 263 East -> West
+backtrack 262 East -> West
+West, 262, HitWall
+backtrack 261 North -> South
+East, 261, HitWall
+West, 261, HitWall
+backtrack 260 North -> South
+East, 260, HitWall
+West, 260, HitWall
+backtrack 259 North -> South
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 North -> South
+East, 258, HitWall
+West, 258, HitWall
+backtrack 257 North -> South
+East, 257, HitWall
+West, 257, HitWall
+backtrack 256 North -> South
+South, 256, HitWall
+East, 256, HitWall
+backtrack 255 East -> West
+backtrack 254 East -> West
+West, 254, HitWall
+backtrack 253 North -> South
+East, 253, HitWall
+West, 253, HitWall
+backtrack 252 North -> South
+South, 252, HitWall
+West, 252, HitWall
+backtrack 251 West -> East
+backtrack 250 West -> East
+backtrack 249 North -> South
+East, 249, HitWall
+West, 249, HitWall
+backtrack 248 North -> South
+South, 248, HitWall
+East, 248, HitWall
+backtrack 247 East -> West
+backtrack 246 East -> West
+West, 246, HitWall
+backtrack 245 North -> South
+East, 245, HitWall
+West, 245, HitWall
+backtrack 244 North -> South
+South, 244, HitWall
+West, 244, HitWall
+backtrack 243 West -> East
+backtrack 242 West -> East
+backtrack 241 North -> South
+East, 241, HitWall
+West, 241, HitWall
+backtrack 240 North -> South
+East, 240, HitWall
+West, 240, HitWall
+backtrack 239 North -> South
+East, 239, HitWall
+West, 239, HitWall
+backtrack 238 North -> South
+South, 238, HitWall
+West, 238, HitWall
+backtrack 237 West -> East
+backtrack 236 West -> East
+backtrack 235 South -> North
+East, 235, HitWall
+West, 235, HitWall
+backtrack 234 South -> North
+West, 234, HitWall
+backtrack 233 West -> East
+backtrack 232 West -> East
+backtrack 231 South -> North
+East, 231, HitWall
+West, 231, HitWall
+backtrack 230 South -> North
+East, 230, HitWall
+backtrack 229 East -> West
+backtrack 228 East -> West
+West, 228, HitWall
+backtrack 227 South -> North
+East, 227, HitWall
+West, 227, HitWall
+backtrack 226 South -> North
+East, 226, HitWall
+West, 226, HitWall
+backtrack 225 South -> North
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 South -> North
+West, 224, HitWall
+backtrack 223 West -> East
+backtrack 222 West -> East
+backtrack 221 South -> North
+East, 221, HitWall
+West, 221, HitWall
+backtrack 220 South -> North
+West, 220, HitWall
+backtrack 219 West -> East
+backtrack 218 West -> East
+backtrack 217 South -> North
+East, 217, HitWall
+West, 217, HitWall
+backtrack 216 South -> North
+East, 216, HitWall
+West, 216, HitWall
+backtrack 215 South -> North
+East, 215, HitWall
+West, 215, HitWall
+backtrack 214 South -> North
+East, 214, HitWall
+West, 214, Moved
+North, 215, HitWall
+South, 215, HitWall
+West, 215, Moved
+North, 216, HitWall
+South, 216, HitWall
+West, 216, Moved
+North, 217, HitWall
+South, 217, HitWall
+West, 217, Moved
+North, 218, HitWall
+South, 218, Moved
+South, 219, Moved
+South, 220, Moved
+South, 221, Moved
+South, 222, HitWall
+East, 222, HitWall
+West, 222, HitWall
+backtrack 221 South -> North
+East, 221, HitWall
+West, 221, HitWall
+backtrack 220 South -> North
+East, 220, Moved
+North, 221, HitWall
+South, 221, HitWall
+East, 221, Moved
+North, 222, HitWall
+South, 222, HitWall
+East, 222, HitWall
+backtrack 221 East -> West
+backtrack 220 East -> West
+West, 220, HitWall
+backtrack 219 South -> North
+East, 219, HitWall
+West, 219, HitWall
+backtrack 218 South -> North
+West, 218, HitWall
+backtrack 217 West -> East
+backtrack 216 West -> East
+backtrack 215 West -> East
+backtrack 214 West -> East
+backtrack 213 South -> North
+East, 213, HitWall
+West, 213, HitWall
+backtrack 212 South -> North
+West, 212, HitWall
+backtrack 211 West -> East
+backtrack 210 West -> East
+backtrack 209 South -> North
+East, 209, HitWall
+West, 209, HitWall
+backtrack 208 South -> North
+West, 208, HitWall
+backtrack 207 West -> East
+backtrack 206 West -> East
+backtrack 205 South -> North
+East, 205, HitWall
+West, 205, HitWall
+backtrack 204 South -> North
+East, 204, HitWall
+backtrack 203 East -> West
+backtrack 202 East -> West
+West, 202, HitWall
+backtrack 201 South -> North
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 South -> North
+East, 200, HitWall
+West, 200, HitWall
+backtrack 199 South -> North
+East, 199, HitWall
+West, 199, HitWall
+backtrack 198 South -> North
+West, 198, HitWall
+backtrack 197 West -> East
+backtrack 196 West -> East
+backtrack 195 North -> South
+East, 195, HitWall
+West, 195, HitWall
+backtrack 194 North -> South
+South, 194, HitWall
+West, 194, HitWall
+backtrack 193 West -> East
+backtrack 192 West -> East
+backtrack 191 West -> East
+backtrack 190 West -> East
+backtrack 189 South -> North
+East, 189, HitWall
+West, 189, HitWall
+backtrack 188 South -> North
+East, 188, HitWall
+West, 188, HitWall
+backtrack 187 South -> North
+East, 187, HitWall
+West, 187, HitWall
+backtrack 186 South -> North
+East, 186, HitWall
+West, 186, HitWall
+backtrack 185 South -> North
+East, 185, HitWall
+West, 185, HitWall
+backtrack 184 South -> North
+East, 184, HitWall
+backtrack 183 East -> West
+backtrack 182 East -> West
+backtrack 181 East -> West
+backtrack 180 East -> West
+West, 180, HitWall
+backtrack 179 North -> South
+East, 179, HitWall
+West, 179, HitWall
+backtrack 178 North -> South
+South, 178, HitWall
+East, 178, Moved
+North, 179, HitWall
+South, 179, HitWall
+East, 179, Moved
+North, 180, HitWall
+South, 180, Moved
+South, 181, Moved
+South, 182, HitWall
+East, 182, HitWall
+West, 182, HitWall
+backtrack 181 South -> North
+East, 181, HitWall
+West, 181, HitWall
+backtrack 180 South -> North
+East, 180, HitWall
+backtrack 179 East -> West
+backtrack 178 East -> West
+backtrack 177 East -> West
+backtrack 176 East -> West
+West, 176, HitWall
+backtrack 175 South -> North
+East, 175, HitWall
+West, 175, HitWall
+backtrack 174 South -> North
+East, 174, HitWall
+backtrack 173 East -> West
+backtrack 172 East -> West
+West, 172, HitWall
+backtrack 171 North -> South
+East, 171, HitWall
+West, 171, HitWall
+backtrack 170 North -> South
+South, 170, Moved
+South, 171, Moved
+South, 172, HitWall
+East, 172, HitWall
+West, 172, HitWall
+backtrack 171 South -> North
+East, 171, HitWall
+West, 171, HitWall
+backtrack 170 South -> North
+East, 170, HitWall
+backtrack 169 East -> West
+backtrack 168 East -> West
+backtrack 167 East -> West
+backtrack 166 East -> West
+West, 166, HitWall
+backtrack 165 South -> North
+East, 165, HitWall
+West, 165, HitWall
+backtrack 164 South -> North
+West, 164, HitWall
+backtrack 163 West -> East
+backtrack 162 West -> East
+backtrack 161 South -> North
+East, 161, HitWall
+West, 161, HitWall
+backtrack 160 South -> North
+East, 160, HitWall
+backtrack 159 East -> West
+backtrack 158 East -> West
+backtrack 157 East -> West
+backtrack 156 East -> West
+West, 156, HitWall
+backtrack 155 South -> North
+East, 155, HitWall
+West, 155, HitWall
+backtrack 154 South -> North
+East, 154, HitWall
+backtrack 153 East -> West
+backtrack 152 East -> West
+West, 152, HitWall
+backtrack 151 North -> South
+East, 151, HitWall
+West, 151, HitWall
+backtrack 150 North -> South
+South, 150, HitWall
+East, 150, HitWall
+backtrack 149 East -> West
+backtrack 148 East -> West
+West, 148, HitWall
+backtrack 147 South -> North
+East, 147, HitWall
+West, 147, HitWall
+backtrack 146 South -> North
+East, 146, HitWall
+backtrack 145 East -> West
+backtrack 144 East -> West
+West, 144, HitWall
+backtrack 143 South -> North
+East, 143, HitWall
+West, 143, HitWall
+backtrack 142 South -> North
+West, 142, HitWall
+backtrack 141 West -> East
+backtrack 140 West -> East
+backtrack 139 South -> North
+East, 139, HitWall
+West, 139, HitWall
+backtrack 138 South -> North
+West, 138, HitWall
+backtrack 137 West -> East
+backtrack 136 West -> East
+backtrack 135 South -> North
+East, 135, HitWall
+West, 135, HitWall
+backtrack 134 South -> North
+East, 134, Moved
+North, 135, HitWall
+South, 135, HitWall
+East, 135, Moved
+North, 136, HitWall
+South, 136, Moved
+South, 137, Moved
+South, 138, HitWall
+East, 138, Moved
+North, 139, HitWall
+South, 139, HitWall
+East, 139, Moved
+North, 140, HitWall
+South, 140, HitWall
+East, 140, Moved
+North, 141, HitWall
+South, 141, HitWall
+East, 141, Moved
+North, 142, Moved
+North, 143, Moved
+North, 144, HitWall
+East, 144, Moved
+North, 145, HitWall
+South, 145, HitWall
+East, 145, Moved
+North, 146, HitWall
+South, 146, HitWall
+East, 146, Moved
+North, 147, HitWall
+South, 147, HitWall
+East, 147, Moved
+North, 148, HitWall
+South, 148, Moved
+South, 149, Moved
+South, 150, Moved
+South, 151, Moved
+South, 152, Moved
+South, 153, Moved
+South, 154, HitWall
+East, 154, HitWall
+West, 154, Moved
+North, 155, HitWall
+South, 155, HitWall
+West, 155, Moved
+North, 156, Moved
+North, 157, Moved
+North, 158, Moved
+North, 159, Moved
+North, 160, HitWall
+East, 160, HitWall
+West, 160, HitWall
+backtrack 159 North -> South
+East, 159, HitWall
+West, 159, HitWall
+backtrack 158 North -> South
+East, 158, HitWall
+West, 158, Moved
+North, 159, HitWall
+South, 159, HitWall
+West, 159, Moved
+North, 160, HitWall
+South, 160, HitWall
+West, 160, Moved
+North, 161, HitWall
+South, 161, HitWall
+West, 161, Moved
+North, 162, HitWall
+South, 162, Moved
+South, 163, Moved
+South, 164, HitWall
+East, 164, Moved
+North, 165, HitWall
+South, 165, HitWall
+East, 165, Moved
+North, 166, HitWall
+South, 166, HitWall
+East, 166, HitWall
+backtrack 165 East -> West
+backtrack 164 East -> West
+West, 164, HitWall
+backtrack 163 South -> North
+East, 163, HitWall
+West, 163, HitWall
+backtrack 162 South -> North
+West, 162, Moved
+North, 163, HitWall
+South, 163, HitWall
+West, 163, Moved
+North, 164, HitWall
+South, 164, HitWall
+West, 164, Moved
+North, 165, HitWall
+South, 165, HitWall
+West, 165, Moved
+North, 166, HitWall
+South, 166, HitWall
+West, 166, HitWall
+backtrack 165 West -> East
+backtrack 164 West -> East
+backtrack 163 West -> East
+backtrack 162 West -> East
+backtrack 161 West -> East
+backtrack 160 West -> East
+backtrack 159 West -> East
+backtrack 158 West -> East
+backtrack 157 North -> South
+East, 157, HitWall
+West, 157, HitWall
+backtrack 156 North -> South
+South, 156, Moved
+South, 157, Moved
+South, 158, HitWall
+East, 158, Moved
+North, 159, HitWall
+South, 159, HitWall
+East, 159, Moved
+North, 160, HitWall
+South, 160, HitWall
+East, 160, Moved
+North, 161, HitWall
+South, 161, HitWall
+East, 161, Moved
+North, 162, HitWall
+South, 162, HitWall
+East, 162, Moved
+North, 163, HitWall
+South, 163, HitWall
+East, 163, Moved
+North, 164, HitWall
+South, 164, HitWall
+East, 164, Moved
+North, 165, HitWall
+South, 165, HitWall
+East, 165, Moved
+North, 166, Moved
+North, 167, Moved
+North, 168, HitWall
+East, 168, HitWall
+West, 168, Moved
+North, 169, HitWall
+South, 169, HitWall
+West, 169, Moved
+North, 170, Moved
+North, 171, Moved
+North, 172, HitWall
+East, 172, HitWall
+West, 172, Moved
+North, 173, HitWall
+South, 173, HitWall
+West, 173, Moved
+North, 174, Moved
+North, 175, Moved
+North, 176, HitWall
+East, 176, Moved
+North, 177, HitWall
+South, 177, HitWall
+East, 177, Moved
+North, 178, HitWall
+South, 178, HitWall
+East, 178, Moved
+North, 179, HitWall
+South, 179, HitWall
+East, 179, Moved
+North, 180, HitWall
+South, 180, HitWall
+East, 180, Moved
+North, 181, HitWall
+South, 181, HitWall
+East, 181, Moved
+North, 182, HitWall
+South, 182, HitWall
+East, 182, Moved
+North, 183, HitWall
+South, 183, HitWall
+East, 183, Moved
+North, 184, HitWall
+South, 184, Moved
+South, 185, Moved
+South, 186, HitWall
+East, 186, Moved
+North, 187, HitWall
+South, 187, HitWall
+East, 187, Moved
+North, 188, HitWall
+South, 188, Moved
+South, 189, Moved
+South, 190, Moved
+South, 191, Moved
+South, 192, Moved
+South, 193, Moved
+South, 194, HitWall
+East, 194, HitWall
+West, 194, Moved
+North, 195, HitWall
+South, 195, HitWall
+West, 195, Moved
+North, 196, HitWall
+South, 196, HitWall
+West, 196, Moved
+North, 197, HitWall
+South, 197, HitWall
+West, 197, Moved
+North, 198, Moved
+North, 199, Moved
+North, 200, Moved
+North, 201, Moved
+North, 202, Moved
+North, 203, Moved
+North, 204, HitWall
+East, 204, HitWall
+West, 204, Moved
+North, 205, HitWall
+South, 205, HitWall
+West, 205, Moved
+North, 206, HitWall
+South, 206, HitWall
+West, 206, HitWall
+backtrack 205 West -> East
+backtrack 204 West -> East
+backtrack 203 North -> South
+East, 203, HitWall
+West, 203, HitWall
+backtrack 202 North -> South
+East, 202, Moved
+North, 203, HitWall
+South, 203, HitWall
+East, 203, Moved
+North, 204, HitWall
+South, 204, Moved
+South, 205, Moved
+South, 206, HitWall
+East, 206, HitWall
+West, 206, HitWall
+backtrack 205 South -> North
+East, 205, HitWall
+West, 205, HitWall
+backtrack 204 South -> North
+East, 204, HitWall
+backtrack 203 East -> West
+backtrack 202 East -> West
+West, 202, HitWall
+backtrack 201 North -> South
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 North -> South
+East, 200, HitWall
+West, 200, HitWall
+backtrack 199 North -> South
+East, 199, HitWall
+West, 199, HitWall
+backtrack 198 North -> South
+South, 198, Moved
+South, 199, Moved
+South, 200, Moved
+South, 201, Moved
+South, 202, HitWall
+East, 202, Moved
+North, 203, HitWall
+South, 203, HitWall
+East, 203, Moved
+North, 204, Moved
+North, 205, Moved
+North, 206, HitWall
+East, 206, Moved
+North, 207, HitWall
+South, 207, HitWall
+East, 207, Moved
+North, 208, HitWall
+South, 208, HitWall
+East, 208, Moved
+North, 209, HitWall
+South, 209, HitWall
+East, 209, Moved
+North, 210, Moved
+North, 211, Moved
+North, 212, HitWall
+East, 212, Moved
+North, 213, HitWall
+South, 213, HitWall
+East, 213, Moved
+North, 214, Moved
+North, 215, Moved
+North, 216, HitWall
+East, 216, Moved
+North, 217, HitWall
+South, 217, HitWall
+East, 217, Moved
+North, 218, Moved
+North, 219, Moved
+North, 220, HitWall
+East, 220, HitWall
+West, 220, Moved
+North, 221, HitWall
+South, 221, HitWall
+West, 221, Moved
+North, 222, HitWall
+South, 222, HitWall
+West, 222, Moved
+North, 223, HitWall
+South, 223, HitWall
+West, 223, Moved
+North, 224, Moved
+North, 225, Moved
+North, 226, HitWall
+East, 226, Moved
+North, 227, HitWall
+South, 227, HitWall
+East, 227, Moved
+North, 228, Moved
+North, 229, Moved
+North, 230, HitWall
+East, 230, Moved
+North, 231, HitWall
+South, 231, HitWall
+East, 231, Moved
+North, 232, Moved
+North, 233, Moved
+North, 234, HitWall
+East, 234, HitWall
+West, 234, Moved
+North, 235, HitWall
+South, 235, HitWall
+West, 235, Moved
+North, 236, HitWall
+South, 236, HitWall
+West, 236, Moved
+North, 237, HitWall
+South, 237, HitWall
+West, 237, Moved
+North, 238, HitWall
+South, 238, HitWall
+West, 238, Moved
+North, 239, HitWall
+South, 239, HitWall
+West, 239, Moved
+North, 240, HitWall
+South, 240, Moved
+South, 241, Moved
+South, 242, HitWall
+East, 242, Moved
+North, 243, HitWall
+South, 243, HitWall
+East, 243, Moved
+North, 244, HitWall
+South, 244, HitWall
+East, 244, HitWall
+backtrack 243 East -> West
+backtrack 242 East -> West
+West, 242, HitWall
+backtrack 241 South -> North
+East, 241, HitWall
+West, 241, HitWall
+backtrack 240 South -> North
+West, 240, Moved
+North, 241, HitWall
+South, 241, HitWall
+West, 241, Moved
+North, 242, HitWall
+South, 242, HitWall
+West, 242, Moved
+North, 243, HitWall
+South, 243, HitWall
+West, 243, Moved
+North, 244, HitWall
+South, 244, HitWall
+West, 244, Moved
+North, 245, HitWall
+South, 245, HitWall
+West, 245, Moved
+North, 246, HitWall
+South, 246, HitWall
+West, 246, Moved
+North, 247, HitWall
+South, 247, HitWall
+West, 247, Moved
+North, 248, HitWall
+South, 248, HitWall
+West, 248, Moved
+North, 249, HitWall
+South, 249, HitWall
+West, 249, Moved
+North, 250, HitWall
+South, 250, HitWall
+West, 250, HitWall
+backtrack 249 West -> East
+backtrack 248 West -> East
+backtrack 247 West -> East
+backtrack 246 West -> East
+backtrack 245 West -> East
+backtrack 244 West -> East
+backtrack 243 West -> East
+backtrack 242 West -> East
+backtrack 241 West -> East
+backtrack 240 West -> East
+backtrack 239 West -> East
+backtrack 238 West -> East
+backtrack 237 West -> East
+backtrack 236 West -> East
+backtrack 235 West -> East
+backtrack 234 West -> East
+backtrack 233 North -> South
+East, 233, HitWall
+West, 233, HitWall
+backtrack 232 North -> South
+South, 232, Moved
+South, 233, Moved
+South, 234, HitWall
+East, 234, HitWall
+West, 234, HitWall
+backtrack 233 South -> North
+East, 233, HitWall
+West, 233, HitWall
+backtrack 232 South -> North
+East, 232, HitWall
+backtrack 231 East -> West
+backtrack 230 East -> West
+West, 230, HitWall
+backtrack 229 North -> South
+East, 229, HitWall
+West, 229, HitWall
+backtrack 228 North -> South
+South, 228, HitWall
+East, 228, HitWall
+backtrack 227 East -> West
+backtrack 226 East -> West
+West, 226, HitWall
+backtrack 225 North -> South
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 North -> South
+South, 224, Moved
+South, 225, Moved
+South, 226, HitWall
+East, 226, HitWall
+West, 226, HitWall
+backtrack 225 South -> North
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 South -> North
+West, 224, HitWall
+backtrack 223 West -> East
+backtrack 222 West -> East
+backtrack 221 West -> East
+backtrack 220 West -> East
+backtrack 219 North -> South
+East, 219, HitWall
+West, 219, HitWall
+backtrack 218 North -> South
+South, 218, Moved
+South, 219, Moved
+South, 220, Moved
+South, 221, Moved
+South, 222, HitWall
+East, 222, HitWall
+West, 222, Moved
+North, 223, HitWall
+South, 223, HitWall
+West, 223, Moved
+North, 224, HitWall
+South, 224, Moved
+South, 225, Moved
+South, 226, HitWall
+East, 226, Moved
+North, 227, HitWall
+South, 227, HitWall
+East, 227, Moved
+North, 228, HitWall
+South, 228, Moved
+South, 229, Moved
+South, 230, Moved
+South, 231, Moved
+South, 232, HitWall
+East, 232, HitWall
+West, 232, Moved
+North, 233, HitWall
+South, 233, HitWall
+West, 233, Moved
+North, 234, HitWall
+South, 234, Moved
+South, 235, Moved
+South, 236, HitWall
+East, 236, Moved
+North, 237, HitWall
+South, 237, HitWall
+East, 237, Moved
+North, 238, HitWall
+South, 238, Moved
+South, 239, Moved
+South, 240, HitWall
+East, 240, HitWall
+West, 240, Moved
+North, 241, HitWall
+South, 241, HitWall
+West, 241, Moved
+North, 242, HitWall
+South, 242, HitWall
+West, 242, Moved
+North, 243, HitWall
+South, 243, HitWall
+West, 243, Moved
+North, 244, Moved
+North, 245, Moved
+North, 246, HitWall
+East, 246, HitWall
+West, 246, Moved
+North, 247, HitWall
+South, 247, HitWall
+West, 247, Moved
+North, 248, Moved
+North, 249, Moved
+North, 250, HitWall
+East, 250, Moved
+North, 251, HitWall
+South, 251, HitWall
+East, 251, Moved
+North, 252, Moved
+North, 253, Moved
+North, 254, Moved
+North, 255, Moved
+North, 256, HitWall
+East, 256, HitWall
+West, 256, Moved
+North, 257, HitWall
+South, 257, HitWall
+West, 257, Moved
+North, 258, HitWall
+South, 258, Moved
+South, 259, Moved
+South, 260, HitWall
+East, 260, HitWall
+West, 260, Moved
+North, 261, HitWall
+South, 261, HitWall
+West, 261, Moved
+North, 262, HitWall
+South, 262, Moved
+South, 263, Moved
+South, 264, Moved
+South, 265, Moved
+South, 266, HitWall
+East, 266, HitWall
+West, 266, Moved
+North, 267, HitWall
+South, 267, HitWall
+West, 267, Moved
+North, 268, HitWall
+South, 268, HitWall
+West, 268, Moved
+North, 269, HitWall
+South, 269, HitWall
+West, 269, Moved
+North, 270, HitWall
+South, 270, HitWall
+West, 270, Moved
+North, 271, HitWall
+South, 271, HitWall
+West, 271, Moved
+North, 272, Moved
+North, 273, Moved
+North, 274, HitWall
+East, 274, Moved
+North, 275, HitWall
+South, 275, HitWall
+East, 275, Moved
+North, 276, HitWall
+South, 276, HitWall
+East, 276, Moved
+North, 277, HitWall
+South, 277, HitWall
+East, 277, Moved
+North, 278, Moved
+North, 279, Moved
+North, 280, HitWall
+East, 280, HitWall
+West, 280, HitWall
+backtrack 279 North -> South
+East, 279, HitWall
+West, 279, HitWall
+backtrack 278 North -> South
+South, 278, HitWall
+East, 278, HitWall
+backtrack 277 East -> West
+backtrack 276 East -> West
+backtrack 275 East -> West
+backtrack 274 East -> West
+West, 274, HitWall
+backtrack 273 North -> South
+East, 273, HitWall
+West, 273, HitWall
+backtrack 272 North -> South
+South, 272, Moved
+South, 273, Moved
+South, 274, HitWall
+East, 274, Moved
+North, 275, HitWall
+South, 275, HitWall
+East, 275, Moved
+North, 276, HitWall
+South, 276, HitWall
+East, 276, Moved
+North, 277, HitWall
+South, 277, HitWall
+East, 277, Moved
+North, 278, HitWall
+South, 278, Moved
+South, 279, Moved
+South, 280, HitWall
+East, 280, HitWall
+West, 280, Moved
+North, 281, HitWall
+South, 281, HitWall
+West, 281, Moved
+North, 282, HitWall
+South, 282, HitWall
+West, 282, Moved
+North, 283, HitWall
+South, 283, HitWall
+West, 283, Moved
+North, 284, HitWall
+South, 284, HitWall
+West, 284, Moved
+North, 285, HitWall
+South, 285, HitWall
+West, 285, Moved
+North, 286, Moved
+North, 287, Moved
+North, 288, HitWall
+East, 288, HitWall
+West, 288, HitWall
+backtrack 287 North -> South
+East, 287, HitWall
+West, 287, HitWall
+backtrack 286 North -> South
+South, 286, Moved
+South, 287, Moved
+South, 288, Moved
+South, 289, Moved
+South, 290, HitWall
+East, 290, Moved
+North, 291, HitWall
+South, 291, HitWall
+East, 291, Moved
+North, 292, HitWall
+South, 292, Moved
+South, 293, Moved
+South, 294, HitWall
+East, 294, HitWall
+West, 294, Moved
+North, 295, HitWall
+South, 295, HitWall
+West, 295, Moved
+North, 296, HitWall
+South, 296, HitWall
+West, 296, Moved
+North, 297, HitWall
+South, 297, HitWall
+West, 297, Moved
+North, 298, Moved
+North, 299, Moved
+North, 300, Moved
+North, 301, Moved
+North, 302, Moved
+North, 303, Moved
+North, 304, HitWall
+East, 304, HitWall
+West, 304, HitWall
+backtrack 303 North -> South
+East, 303, HitWall
+West, 303, HitWall
+backtrack 302 North -> South
+East, 302, HitWall
+West, 302, HitWall
+backtrack 301 North -> South
+East, 301, HitWall
+West, 301, HitWall
+backtrack 300 North -> South
+East, 300, HitWall
+West, 300, HitWall
+backtrack 299 North -> South
+East, 299, HitWall
+West, 299, HitWall
+backtrack 298 North -> South
+South, 298, Moved
+South, 299, Moved
+South, 300, Moved
+South, 301, Moved
+South, 302, Moved
+South, 303, Moved
+South, 304, HitWall
+East, 304, Moved
+North, 305, HitWall
+South, 305, HitWall
+East, 305, Moved
+North, 306, HitWall
+South, 306, HitWall
+East, 306, Moved
+North, 307, HitWall
+South, 307, HitWall
+East, 307, Moved
+North, 308, HitWall
+South, 308, HitWall
+East, 308, Moved
+North, 309, HitWall
+South, 309, HitWall
+East, 309, Moved
+North, 310, Moved
+North, 311, Moved
+North, 312, HitWall
+East, 312, Moved
+North, 313, HitWall
+South, 313, HitWall
+East, 313, Moved
+North, 314, HitWall
+South, 314, Moved
+South, 315, Moved
+South, 316, HitWall
+East, 316, Moved
+North, 317, HitWall
+South, 317, HitWall
+East, 317, Moved
+North, 318, HitWall
+South, 318, Moved
+South, 319, Moved
+South, 320, HitWall
+East, 320, Moved
+North, 321, HitWall
+South, 321, HitWall
+East, 321, Moved
+North, 322, Moved
+North, 323, Moved
+North, 324, HitWall
+East, 324, Moved
+North, 325, HitWall
+South, 325, HitWall
+East, 325, Moved
+North, 326, Moved
+North, 327, Moved
+North, 328, HitWall
+East, 328, HitWall
+West, 328, Moved
+North, 329, HitWall
+South, 329, HitWall
+West, 329, Moved
+North, 330, Moved
+North, 331, Moved
+North, 332, HitWall
+East, 332, Moved
+North, 333, HitWall
+South, 333, HitWall
+East, 333, Moved
+North, 334, Moved
+North, 335, Moved
+North, 336, HitWall
+East, 336, HitWall
+West, 336, Moved
+North, 337, HitWall
+South, 337, HitWall
+West, 337, Moved
+North, 338, HitWall
+South, 338, HitWall
+West, 338, Moved
+North, 339, HitWall
+South, 339, HitWall
+West, 339, Moved
+North, 340, HitWall
+South, 340, HitWall
+West, 340, Moved
+North, 341, HitWall
+South, 341, HitWall
+West, 341, Moved
+North, 342, HitWall
+South, 342, HitWall
+West, 342, Moved
+North, 343, HitWall
+South, 343, HitWall
+West, 343, Moved
+North, 344, Moved
+North, 345, Moved
+North, 346, Moved
+North, 347, Moved
+North, 348, HitWall
+East, 348, Moved
+North, 349, HitWall
+South, 349, HitWall
+East, 349, Moved
+North, 350, HitWall
+South, 350, Moved
+South, 351, Moved
+South, 352, HitWall
+East, 352, Moved
+North, 353, HitWall
+South, 353, HitWall
+East, 353, Moved
+North, 354, Moved
+North, 355, Moved
+North, 356, HitWall
+East, 356, Moved
+North, 357, HitWall
+South, 357, HitWall
+East, 357, Moved
+North, 358, Moved
+North, 359, Moved
+North, 360, Moved
+North, 361, Moved
+North, 362, HitWall
+East, 362, HitWall
+West, 362, Moved
+North, 363, HitWall
+South, 363, HitWall
+West, 363, Moved
+North, 364, HitWall
+South, 364, Moved
+South, 365, Moved
+South, 366, HitWall
+East, 366, HitWall
+West, 366, HitWall
+backtrack 365 South -> North
+East, 365, HitWall
+West, 365, HitWall
+backtrack 364 South -> North
+West, 364, HitWall
+backtrack 363 West -> East
+backtrack 362 West -> East
+backtrack 361 North -> South
+East, 361, HitWall
+West, 361, HitWall
+backtrack 360 North -> South
+East, 360, Moved
+North, 361, HitWall
+South, 361, HitWall
+East, 361, Moved
+North, 362, HitWall
+South, 362, HitWall
+East, 362, Moved
+North, 363, HitWall
+South, 363, HitWall
+East, 363, Moved
+North, 364, HitWall
+South, 364, Moved
+South, 365, Moved
+South, 366, HitWall
+East, 366, Moved
+North, 367, HitWall
+South, 367, HitWall
+East, 367, Moved
+North, 368, Moved
+North, 369, Moved
+North, 370, HitWall
+East, 370, HitWall
+West, 370, HitWall
+backtrack 369 North -> South
+East, 369, HitWall
+West, 369, HitWall
+backtrack 368 North -> South
+South, 368, Moved
+South, 369, Moved
+South, 370, Moved
+South, 371, Moved
+South, 372, Moved
+South, 373, Moved
+South, 374, Moved
+South, 375, Moved
+South, 376, HitWall
+East, 376, HitWall
+West, 376, Moved
+North, 377, HitWall
+South, 377, HitWall
+West, 377, Moved
+North, 378, Moved
+North, 379, Moved
+North, 380, Moved
+North, 381, Moved
+North, 382, Moved
+North, 383, Moved
+North, 384, HitWall
+East, 384, HitWall
+West, 384, Moved
+North, 385, HitWall
+South, 385, HitWall
+West, 385, Moved
+North, 386, Moved
+North, 387, Moved
+North, 388, HitWall
+East, 388, HitWall
+West, 388, HitWall
+backtrack 387 North -> South
+East, 387, HitWall
+West, 387, HitWall
+backtrack 386 North -> South
+South, 386, HitWall
+West, 386, Moved
+North, 387, HitWall
+South, 387, HitWall
+West, 387, Moved
+North, 388, HitWall
+South, 388, HitWall
+West, 388, HitWall
+backtrack 387 West -> East
+backtrack 386 West -> East
+backtrack 385 West -> East
+backtrack 384 West -> East
+backtrack 383 North -> South
+East, 383, HitWall
+West, 383, HitWall
+backtrack 382 North -> South
+East, 382, HitWall
+West, 382, HitWall
+backtrack 381 North -> South
+East, 381, HitWall
+West, 381, HitWall
+backtrack 380 North -> South
+East, 380, HitWall
+West, 380, HitWall
+backtrack 379 North -> South
+East, 379, HitWall
+West, 379, HitWall
+backtrack 378 North -> South
+South, 378, Moved
+South, 379, Moved
+South, 380, HitWall
+East, 380, Moved
+North, 381, HitWall
+South, 381, HitWall
+East, 381, Moved
+North, 382, HitWall
+South, 382, Moved
+South, 383, Moved
+South, 384, HitWall
+East, 384, HitWall
+West, 384, Moved
+North, 385, HitWall
+South, 385, HitWall
+West, 385, Moved
+North, 386, HitWall
+South, 386, HitWall
+West, 386, Moved
+North, 387, HitWall
+South, 387, HitWall
+West, 387, Moved
+North, 388, HitWall
+South, 388, HitWall
+West, 388, HitWall
+backtrack 387 West -> East
+backtrack 386 West -> East
+backtrack 385 West -> East
+backtrack 384 West -> East
+backtrack 383 South -> North
+East, 383, HitWall
+West, 383, HitWall
+backtrack 382 South -> North
+East, 382, HitWall
+backtrack 381 East -> West
+backtrack 380 East -> West
+West, 380, HitWall
+backtrack 379 South -> North
+East, 379, HitWall
+West, 379, HitWall
+backtrack 378 South -> North
+West, 378, HitWall
+backtrack 377 West -> East
+backtrack 376 West -> East
+backtrack 375 South -> North
+East, 375, HitWall
+West, 375, HitWall
+backtrack 374 South -> North
+East, 374, HitWall
+West, 374, HitWall
+backtrack 373 South -> North
+East, 373, HitWall
+West, 373, HitWall
+backtrack 372 South -> North
+East, 372, HitWall
+West, 372, HitWall
+backtrack 371 South -> North
+East, 371, HitWall
+West, 371, HitWall
+backtrack 370 South -> North
+East, 370, HitWall
+West, 370, HitWall
+backtrack 369 South -> North
+East, 369, HitWall
+West, 369, HitWall
+backtrack 368 South -> North
+East, 368, HitWall
+backtrack 367 East -> West
+backtrack 366 East -> West
+West, 366, HitWall
+backtrack 365 South -> North
+East, 365, HitWall
+West, 365, HitWall
+backtrack 364 South -> North
+East, 364, HitWall
+backtrack 363 East -> West
+backtrack 362 East -> West
+backtrack 361 East -> West
+backtrack 360 East -> West
+West, 360, HitWall
+backtrack 359 North -> South
+East, 359, HitWall
+West, 359, HitWall
+backtrack 358 North -> South
+South, 358, HitWall
+East, 358, HitWall
+backtrack 357 East -> West
+backtrack 356 East -> West
+West, 356, HitWall
+backtrack 355 North -> South
+East, 355, HitWall
+West, 355, HitWall
+backtrack 354 North -> South
+South, 354, HitWall
+East, 354, HitWall
+backtrack 353 East -> West
+backtrack 352 East -> West
+West, 352, HitWall
+backtrack 351 South -> North
+East, 351, HitWall
+West, 351, HitWall
+backtrack 350 South -> North
+East, 350, HitWall
+backtrack 349 East -> West
+backtrack 348 East -> West
+West, 348, Moved
+North, 349, HitWall
+South, 349, HitWall
+West, 349, Moved
+North, 350, HitWall
+South, 350, HitWall
+West, 350, HitWall
+backtrack 349 West -> East
+backtrack 348 West -> East
+backtrack 347 North -> South
+East, 347, HitWall
+West, 347, HitWall
+backtrack 346 North -> South
+East, 346, HitWall
+West, 346, HitWall
+backtrack 345 North -> South
+East, 345, HitWall
+West, 345, HitWall
+backtrack 344 North -> South
+South, 344, Moved
+South, 345, Moved
+South, 346, HitWall
+East, 346, Moved
+North, 347, HitWall
+South, 347, HitWall
+East, 347, Moved
+North, 348, HitWall
+South, 348, HitWall
+East, 348, Moved
+North, 349, HitWall
+South, 349, HitWall
+East, 349, Moved
+North, 350, HitWall
+South, 350, Moved
+South, 351, Moved
+South, 352, HitWall
+East, 352, HitWall
+West, 352, HitWall
+backtrack 351 South -> North
+East, 351, HitWall
+West, 351, HitWall
+backtrack 350 South -> North
+East, 350, HitWall
+backtrack 349 East -> West
+backtrack 348 East -> West
+backtrack 347 East -> West
+backtrack 346 East -> West
+West, 346, Moved
+North, 347, HitWall
+South, 347, HitWall
+West, 347, Moved
+North, 348, HitWall
+South, 348, HitWall
+West, 348, Moved
+North, 349, HitWall
+South, 349, HitWall
+West, 349, Moved
+North, 350, HitWall
+South, 350, Moved
+South, 351, Moved
+South, 352, HitWall
+East, 352, Moved
+North, 353, HitWall
+South, 353, HitWall
+East, 353, Moved
+North, 354, HitWall
+South, 354, HitWall
+East, 354, HitWall
+backtrack 353 East -> West
+backtrack 352 East -> West
+West, 352, HitWall
+backtrack 351 South -> North
+East, 351, HitWall
+West, 351, HitWall
+backtrack 350 South -> North
+West, 350, HitWall
+backtrack 349 West -> East
+backtrack 348 West -> East
+backtrack 347 West -> East
+backtrack 346 West -> East
+backtrack 345 South -> North
+East, 345, HitWall
+West, 345, HitWall
+backtrack 344 South -> North
+West, 344, HitWall
+backtrack 343 West -> East
+backtrack 342 West -> East
+backtrack 341 West -> East
+backtrack 340 West -> East
+backtrack 339 West -> East
+backtrack 338 West -> East
+backtrack 337 West -> East
+backtrack 336 West -> East
+backtrack 335 North -> South
+East, 335, HitWall
+West, 335, HitWall
+backtrack 334 North -> South
+South, 334, HitWall
+East, 334, HitWall
+backtrack 333 East -> West
+backtrack 332 East -> West
+West, 332, HitWall
+backtrack 331 North -> South
+East, 331, HitWall
+West, 331, HitWall
+backtrack 330 North -> South
+South, 330, HitWall
+West, 330, HitWall
+backtrack 329 West -> East
+backtrack 328 West -> East
+backtrack 327 North -> South
+East, 327, HitWall
+West, 327, HitWall
+backtrack 326 North -> South
+South, 326, HitWall
+East, 326, HitWall
+backtrack 325 East -> West
+backtrack 324 East -> West
+West, 324, HitWall
+backtrack 323 North -> South
+East, 323, HitWall
+West, 323, HitWall
+backtrack 322 North -> South
+South, 322, HitWall
+East, 322, HitWall
+backtrack 321 East -> West
+backtrack 320 East -> West
+West, 320, Moved
+North, 321, HitWall
+South, 321, HitWall
+West, 321, Moved
+North, 322, HitWall
+South, 322, HitWall
+West, 322, Moved
+North, 323, HitWall
+South, 323, HitWall
+West, 323, Moved
+North, 324, HitWall
+South, 324, HitWall
+West, 324, Moved
+North, 325, HitWall
+South, 325, HitWall
+West, 325, Moved
+North, 326, HitWall
+South, 326, HitWall
+West, 326, Moved
+North, 327, HitWall
+South, 327, HitWall
+West, 327, Moved
+North, 328, HitWall
+South, 328, HitWall
+West, 328, Moved
+North, 329, HitWall
+South, 329, HitWall
+West, 329, Moved
+North, 330, HitWall
+South, 330, HitWall
+West, 330, Moved
+North, 331, HitWall
+South, 331, HitWall
+West, 331, Moved
+North, 332, Moved
+North, 333, Moved
+North, 334, Moved
+North, 335, Moved
+North, 336, Moved
+North, 337, Moved
+North, 338, Moved
+North, 339, Moved
+North, 340, HitWall
+East, 340, HitWall
+West, 340, HitWall
+backtrack 339 North -> South
+East, 339, HitWall
+West, 339, HitWall
+backtrack 338 North -> South
+East, 338, HitWall
+West, 338, Moved
+North, 339, HitWall
+South, 339, HitWall
+West, 339, Moved
+North, 340, HitWall
+South, 340, HitWall
+West, 340, HitWall
+backtrack 339 West -> East
+backtrack 338 West -> East
+backtrack 337 North -> South
+East, 337, HitWall
+West, 337, HitWall
+backtrack 336 North -> South
+East, 336, HitWall
+West, 336, HitWall
+backtrack 335 North -> South
+East, 335, HitWall
+West, 335, HitWall
+backtrack 334 North -> South
+East, 334, HitWall
+West, 334, HitWall
+backtrack 333 North -> South
+East, 333, HitWall
+West, 333, HitWall
+backtrack 332 North -> South
+South, 332, HitWall
+West, 332, Moved
+North, 333, HitWall
+South, 333, HitWall
+West, 333, Moved
+North, 334, HitWall
+South, 334, HitWall
+West, 334, HitWall
+backtrack 333 West -> East
+backtrack 332 West -> East
+backtrack 331 West -> East
+backtrack 330 West -> East
+backtrack 329 West -> East
+backtrack 328 West -> East
+backtrack 327 West -> East
+backtrack 326 West -> East
+backtrack 325 West -> East
+backtrack 324 West -> East
+backtrack 323 West -> East
+backtrack 322 West -> East
+backtrack 321 West -> East
+backtrack 320 West -> East
+backtrack 319 South -> North
+East, 319, HitWall
+West, 319, HitWall
+backtrack 318 South -> North
+East, 318, HitWall
+backtrack 317 East -> West
+backtrack 316 East -> West
+West, 316, HitWall
+backtrack 315 South -> North
+East, 315, HitWall
+West, 315, HitWall
+backtrack 314 South -> North
+East, 314, HitWall
+backtrack 313 East -> West
+backtrack 312 East -> West
+West, 312, HitWall
+backtrack 311 North -> South
+East, 311, HitWall
+West, 311, HitWall
+backtrack 310 North -> South
+South, 310, HitWall
+East, 310, HitWall
+backtrack 309 East -> West
+backtrack 308 East -> West
+backtrack 307 East -> West
+backtrack 306 East -> West
+backtrack 305 East -> West
+backtrack 304 East -> West
+West, 304, HitWall
+backtrack 303 South -> North
+East, 303, HitWall
+West, 303, HitWall
+backtrack 302 South -> North
+East, 302, HitWall
+West, 302, HitWall
+backtrack 301 South -> North
+East, 301, HitWall
+West, 301, HitWall
+backtrack 300 South -> North
+East, 300, HitWall
+West, 300, HitWall
+backtrack 299 South -> North
+East, 299, HitWall
+West, 299, HitWall
+backtrack 298 South -> North
+West, 298, HitWall
+backtrack 297 West -> East
+backtrack 296 West -> East
+backtrack 295 West -> East
+backtrack 294 West -> East
+backtrack 293 South -> North
+East, 293, HitWall
+West, 293, HitWall
+backtrack 292 South -> North
+East, 292, HitWall
+backtrack 291 East -> West
+backtrack 290 East -> West
+West, 290, HitWall
+backtrack 289 South -> North
+East, 289, HitWall
+West, 289, HitWall
+backtrack 288 South -> North
+East, 288, HitWall
+West, 288, HitWall
+backtrack 287 South -> North
+East, 287, HitWall
+West, 287, HitWall
+backtrack 286 South -> North
+West, 286, HitWall
+backtrack 285 West -> East
+backtrack 284 West -> East
+backtrack 283 West -> East
+backtrack 282 West -> East
+backtrack 281 West -> East
+backtrack 280 West -> East
+backtrack 279 South -> North
+East, 279, HitWall
+West, 279, HitWall
+backtrack 278 South -> North
+East, 278, HitWall
+backtrack 277 East -> West
+backtrack 276 East -> West
+backtrack 275 East -> West
+backtrack 274 East -> West
+West, 274, HitWall
+backtrack 273 South -> North
+East, 273, HitWall
+West, 273, HitWall
+backtrack 272 South -> North
+West, 272, HitWall
+backtrack 271 West -> East
+backtrack 270 West -> East
+backtrack 269 West -> East
+backtrack 268 West -> East
+backtrack 267 West -> East
+backtrack 266 West -> East
+backtrack 265 South -> North
+East, 265, HitWall
+West, 265, HitWall
+backtrack 264 South -> North
+East, 264, HitWall
+West, 264, HitWall
+backtrack 263 South -> North
+East, 263, HitWall
+West, 263, HitWall
+backtrack 262 South -> North
+West, 262, HitWall
+backtrack 261 West -> East
+backtrack 260 West -> East
+backtrack 259 South -> North
+East, 259, HitWall
+West, 259, HitWall
+backtrack 258 South -> North
+West, 258, HitWall
+backtrack 257 West -> East
+backtrack 256 West -> East
+backtrack 255 North -> South
+East, 255, HitWall
+West, 255, HitWall
+backtrack 254 North -> South
+East, 254, Moved
+North, 255, HitWall
+South, 255, HitWall
+East, 255, Moved
+North, 256, HitWall
+South, 256, HitWall
+East, 256, HitWall
+backtrack 255 East -> West
+backtrack 254 East -> West
+West, 254, HitWall
+backtrack 253 North -> South
+East, 253, HitWall
+West, 253, HitWall
+backtrack 252 North -> South
+South, 252, HitWall
+East, 252, HitWall
+backtrack 251 East -> West
+backtrack 250 East -> West
+West, 250, HitWall
+backtrack 249 North -> South
+East, 249, HitWall
+West, 249, HitWall
+backtrack 248 North -> South
+South, 248, HitWall
+West, 248, HitWall
+backtrack 247 West -> East
+backtrack 246 West -> East
+backtrack 245 North -> South
+East, 245, HitWall
+West, 245, HitWall
+backtrack 244 North -> South
+South, 244, HitWall
+West, 244, HitWall
+backtrack 243 West -> East
+backtrack 242 West -> East
+backtrack 241 West -> East
+backtrack 240 West -> East
+backtrack 239 South -> North
+East, 239, HitWall
+West, 239, HitWall
+backtrack 238 South -> North
+East, 238, HitWall
+backtrack 237 East -> West
+backtrack 236 East -> West
+West, 236, HitWall
+backtrack 235 South -> North
+East, 235, HitWall
+West, 235, HitWall
+backtrack 234 South -> North
+West, 234, HitWall
+backtrack 233 West -> East
+backtrack 232 West -> East
+backtrack 231 South -> North
+East, 231, HitWall
+West, 231, HitWall
+backtrack 230 South -> North
+East, 230, HitWall
+West, 230, HitWall
+backtrack 229 South -> North
+East, 229, HitWall
+West, 229, HitWall
+backtrack 228 South -> North
+East, 228, HitWall
+backtrack 227 East -> West
+backtrack 226 East -> West
+West, 226, HitWall
+backtrack 225 South -> North
+East, 225, HitWall
+West, 225, HitWall
+backtrack 224 South -> North
+West, 224, HitWall
+backtrack 223 West -> East
+backtrack 222 West -> East
+backtrack 221 South -> North
+East, 221, HitWall
+West, 221, HitWall
+backtrack 220 South -> North
+East, 220, HitWall
+West, 220, HitWall
+backtrack 219 South -> North
+East, 219, HitWall
+West, 219, HitWall
+backtrack 218 South -> North
+East, 218, HitWall
+backtrack 217 East -> West
+backtrack 216 East -> West
+West, 216, HitWall
+backtrack 215 North -> South
+East, 215, HitWall
+West, 215, HitWall
+backtrack 214 North -> South
+South, 214, HitWall
+East, 214, HitWall
+backtrack 213 East -> West
+backtrack 212 East -> West
+West, 212, HitWall
+backtrack 211 North -> South
+East, 211, HitWall
+West, 211, HitWall
+backtrack 210 North -> South
+South, 210, HitWall
+East, 210, HitWall
+backtrack 209 East -> West
+backtrack 208 East -> West
+backtrack 207 East -> West
+backtrack 206 East -> West
+West, 206, HitWall
+backtrack 205 North -> South
+East, 205, HitWall
+West, 205, HitWall
+backtrack 204 North -> South
+South, 204, HitWall
+East, 204, HitWall
+backtrack 203 East -> West
+backtrack 202 East -> West
+West, 202, HitWall
+backtrack 201 South -> North
+East, 201, HitWall
+West, 201, HitWall
+backtrack 200 South -> North
+East, 200, HitWall
+West, 200, HitWall
+backtrack 199 South -> North
+East, 199, HitWall
+West, 199, HitWall
+backtrack 198 South -> North
+West, 198, HitWall
+backtrack 197 West -> East
+backtrack 196 West -> East
+backtrack 195 West -> East
+backtrack 194 West -> East
+backtrack 193 South -> North
+East, 193, HitWall
+West, 193, HitWall
+backtrack 192 South -> North
+East, 192, HitWall
+West, 192, HitWall
+backtrack 191 South -> North
+East, 191, HitWall
+West, 191, HitWall
+backtrack 190 South -> North
+East, 190, HitWall
+West, 190, HitWall
+backtrack 189 South -> North
+East, 189, HitWall
+West, 189, HitWall
+backtrack 188 South -> North
+East, 188, HitWall
+backtrack 187 East -> West
+backtrack 186 East -> West
+West, 186, HitWall
+backtrack 185 South -> North
+East, 185, HitWall
+West, 185, HitWall
+backtrack 184 South -> North
+East, 184, HitWall
+backtrack 183 East -> West
+backtrack 182 East -> West
+backtrack 181 East -> West
+backtrack 180 East -> West
+backtrack 179 East -> West
+backtrack 178 East -> West
+backtrack 177 East -> West
+backtrack 176 East -> West
+West, 176, HitWall
+backtrack 175 North -> South
+East, 175, HitWall
+West, 175, HitWall
+backtrack 174 North -> South
+South, 174, Moved
+South, 175, Moved
+South, 176, HitWall
+East, 176, HitWall
+West, 176, HitWall
+backtrack 175 South -> North
+East, 175, HitWall
+West, 175, HitWall
+backtrack 174 South -> North
+West, 174, HitWall
+backtrack 173 West -> East
+backtrack 172 West -> East
+backtrack 171 North -> South
+East, 171, HitWall
+West, 171, HitWall
+backtrack 170 North -> South
+South, 170, HitWall
+West, 170, HitWall
+backtrack 169 West -> East
+backtrack 168 West -> East
+backtrack 167 North -> South
+East, 167, HitWall
+West, 167, HitWall
+backtrack 166 North -> South
+South, 166, HitWall
+East, 166, HitWall
+backtrack 165 East -> West
+backtrack 164 East -> West
+backtrack 163 East -> West
+backtrack 162 East -> West
+backtrack 161 East -> West
+backtrack 160 East -> West
+backtrack 159 East -> West
+backtrack 158 East -> West
+West, 158, HitWall
+backtrack 157 South -> North
+East, 157, HitWall
+West, 157, HitWall
+backtrack 156 South -> North
+West, 156, HitWall
+backtrack 155 West -> East
+backtrack 154 West -> East
+backtrack 153 South -> North
+East, 153, HitWall
+West, 153, HitWall
+backtrack 152 South -> North
+East, 152, HitWall
+West, 152, HitWall
+backtrack 151 South -> North
+East, 151, HitWall
+West, 151, HitWall
+backtrack 150 South -> North
+East, 150, HitWall
+West, 150, HitWall
+backtrack 149 South -> North
+East, 149, HitWall
+West, 149, HitWall
+backtrack 148 South -> North
+East, 148, HitWall
+backtrack 147 East -> West
+backtrack 146 East -> West
+backtrack 145 East -> West
+backtrack 144 East -> West
+West, 144, Moved
+North, 145, HitWall
+South, 145, HitWall
+West, 145, Moved
+North, 146, HitWall
+South, 146, HitWall
+West, 146, HitWall
+backtrack 145 West -> East
+backtrack 144 West -> East
+backtrack 143 North -> South
+East, 143, HitWall
+West, 143, HitWall
+backtrack 142 North -> South
+South, 142, HitWall
+East, 142, HitWall
+backtrack 141 East -> West
+backtrack 140 East -> West
+backtrack 139 East -> West
+backtrack 138 East -> West
+West, 138, HitWall
+backtrack 137 South -> North
+East, 137, HitWall
+West, 137, HitWall
+backtrack 136 South -> North
+East, 136, HitWall
+backtrack 135 East -> West
+backtrack 134 East -> West
+backtrack 133 East -> West
+backtrack 132 East -> West
+backtrack 131 East -> West
+backtrack 130 East -> West
+backtrack 129 East -> West
+backtrack 128 East -> West
+backtrack 127 East -> West
+backtrack 126 East -> West
+backtrack 125 East -> West
+backtrack 124 East -> West
+West, 124, HitWall
+backtrack 123 North -> South
+East, 123, HitWall
+West, 123, HitWall
+backtrack 122 North -> South
+East, 122, HitWall
+West, 122, HitWall
+backtrack 121 North -> South
+East, 121, HitWall
+West, 121, HitWall
+backtrack 120 North -> South
+South, 120, HitWall
+West, 120, HitWall
+backtrack 119 West -> East
+backtrack 118 West -> East
+backtrack 117 South -> North
+East, 117, HitWall
+West, 117, HitWall
+backtrack 116 South -> North
+West, 116, HitWall
+backtrack 115 West -> East
+backtrack 114 West -> East
+backtrack 113 North -> South
+East, 113, HitWall
+West, 113, HitWall
+backtrack 112 North -> South
+East, 112, HitWall
+West, 112, HitWall
+backtrack 111 North -> South
+East, 111, HitWall
+West, 111, HitWall
+backtrack 110 North -> South
+East, 110, HitWall
+West, 110, HitWall
+backtrack 109 North -> South
+East, 109, HitWall
+West, 109, HitWall
+backtrack 108 North -> South
+East, 108, HitWall
+West, 108, HitWall
+backtrack 107 North -> South
+East, 107, HitWall
+West, 107, HitWall
+backtrack 106 North -> South
+South, 106, HitWall
+West, 106, HitWall
+backtrack 105 West -> East
+backtrack 104 West -> East
+backtrack 103 North -> South
+East, 103, HitWall
+West, 103, HitWall
+backtrack 102 North -> South
+South, 102, HitWall
+East, 102, HitWall
+backtrack 101 East -> West
+backtrack 100 East -> West
+backtrack 99 East -> West
+backtrack 98 East -> West
+backtrack 97 East -> West
+backtrack 96 East -> West
+West, 96, HitWall
+backtrack 95 North -> South
+East, 95, HitWall
+West, 95, HitWall
+backtrack 94 North -> South
+South, 94, HitWall
+West, 94, HitWall
+backtrack 93 West -> East
+backtrack 92 West -> East
+backtrack 91 West -> East
+backtrack 90 West -> East
+backtrack 89 West -> East
+backtrack 88 West -> East
+backtrack 87 North -> South
+East, 87, HitWall
+West, 87, HitWall
+backtrack 86 North -> South
+South, 86, HitWall
+West, 86, HitWall
+backtrack 85 West -> East
+backtrack 84 West -> East
+backtrack 83 North -> South
+East, 83, HitWall
+West, 83, HitWall
+backtrack 82 North -> South
+South, 82, HitWall
+East, 82, HitWall
+backtrack 81 East -> West
+backtrack 80 East -> West
+West, 80, HitWall
+backtrack 79 North -> South
+East, 79, HitWall
+West, 79, HitWall
+backtrack 78 North -> South
+East, 78, HitWall
+West, 78, HitWall
+backtrack 77 North -> South
+East, 77, HitWall
+West, 77, HitWall
+backtrack 76 North -> South
+South, 76, HitWall
+West, 76, HitWall
+backtrack 75 West -> East
+backtrack 74 West -> East
+backtrack 73 West -> East
+backtrack 72 West -> East
+backtrack 71 North -> South
+East, 71, HitWall
+West, 71, HitWall
+backtrack 70 North -> South
+South, 70, HitWall
+East, 70, HitWall
+backtrack 69 East -> West
+backtrack 68 East -> West
+backtrack 67 East -> West
+backtrack 66 East -> West
+backtrack 65 East -> West
+backtrack 64 East -> West
+West, 64, HitWall
+backtrack 63 South -> North
+East, 63, HitWall
+West, 63, HitWall
+backtrack 62 South -> North
+East, 62, HitWall
+backtrack 61 East -> West
+backtrack 60 East -> West
+West, 60, HitWall
+backtrack 59 North -> South
+East, 59, HitWall
+West, 59, HitWall
+backtrack 58 North -> South
+South, 58, HitWall
+East, 58, HitWall
+backtrack 57 East -> West
+backtrack 56 East -> West
+West, 56, HitWall
+backtrack 55 North -> South
+East, 55, HitWall
+West, 55, HitWall
+backtrack 54 North -> South
+South, 54, HitWall
+West, 54, HitWall
+backtrack 53 West -> East
+backtrack 52 West -> East
+backtrack 51 North -> South
+East, 51, HitWall
+West, 51, HitWall
+backtrack 50 North -> South
+South, 50, HitWall
+East, 50, HitWall
+backtrack 49 East -> West
+backtrack 48 East -> West
+West, 48, HitWall
+backtrack 47 North -> South
+East, 47, HitWall
+West, 47, HitWall
+backtrack 46 North -> South
+South, 46, HitWall
+West, 46, HitWall
+backtrack 45 West -> East
+backtrack 44 West -> East
+backtrack 43 West -> East
+backtrack 42 West -> East
+backtrack 41 West -> East
+backtrack 40 West -> East
+backtrack 39 South -> North
+East, 39, HitWall
+West, 39, HitWall
+backtrack 38 South -> North
+West, 38, HitWall
+backtrack 37 West -> East
+backtrack 36 West -> East
+backtrack 35 North -> South
+East, 35, HitWall
+West, 35, HitWall
+backtrack 34 North -> South
+East, 34, HitWall
+West, 34, HitWall
+backtrack 33 North -> South
+East, 33, HitWall
+West, 33, HitWall
+backtrack 32 North -> South
+East, 32, HitWall
+West, 32, HitWall
+backtrack 31 North -> South
+East, 31, HitWall
+West, 31, HitWall
+backtrack 30 North -> South
+South, 30, HitWall
+East, 30, HitWall
+backtrack 29 East -> West
+backtrack 28 East -> West
+West, 28, HitWall
+backtrack 27 North -> South
+East, 27, HitWall
+West, 27, HitWall
+backtrack 26 North -> South
+East, 26, HitWall
+West, 26, HitWall
+backtrack 25 North -> South
+East, 25, HitWall
+West, 25, HitWall
+backtrack 24 North -> South
+South, 24, HitWall
+East, 24, Moved
+North, 25, HitWall
+South, 25, HitWall
+East, 25, Moved
+North, 26, HitWall
+South, 26, HitWall
+East, 26, Moved
+North, 27, HitWall
+South, 27, HitWall
+East, 27, Moved
+North, 28, Moved
+North, 29, Moved
+North, 30, HitWall
+East, 30, HitWall
+West, 30, Moved
+North, 31, HitWall
+South, 31, HitWall
+West, 31, Moved
+North, 32, HitWall
+South, 32, HitWall
+West, 32, HitWall
+backtrack 31 West -> East
+backtrack 30 West -> East
+backtrack 29 North -> South
+East, 29, HitWall
+West, 29, HitWall
+backtrack 28 North -> South
+South, 28, HitWall
+East, 28, HitWall
+backtrack 27 East -> West
+backtrack 26 East -> West
+backtrack 25 East -> West
+backtrack 24 East -> West
+backtrack 23 East -> West
+backtrack 22 East -> West
+West, 22, HitWall
+backtrack 21 South -> North
+East, 21, HitWall
+West, 21, HitWall
+backtrack 20 South -> North
+East, 20, HitWall
+West, 20, HitWall
+backtrack 19 South -> North
+East, 19, HitWall
+West, 19, HitWall
+backtrack 18 South -> North
+East, 18, HitWall
+West, 18, HitWall
+backtrack 17 South -> North
+East, 17, HitWall
+West, 17, HitWall
+backtrack 16 South -> North
+East, 16, Moved
+North, 17, HitWall
+South, 17, HitWall
+East, 17, Moved
+North, 18, HitWall
+South, 18, HitWall
+East, 18, HitWall
+backtrack 17 East -> West
+backtrack 16 East -> West
+backtrack 15 East -> West
+backtrack 14 East -> West
+backtrack 13 East -> West
+backtrack 12 East -> West
+West, 12, HitWall
+backtrack 11 North -> South
+East, 11, HitWall
+West, 11, HitWall
+backtrack 10 North -> South
+South, 10, HitWall
+West, 10, HitWall
+backtrack 9 West -> East
+backtrack 8 West -> East
+backtrack 7 North -> South
+East, 7, HitWall
+West, 7, HitWall
+backtrack 6 North -> South
+South, 6, HitWall
+East, 6, HitWall
+backtrack 5 East -> West
+backtrack 4 East -> West
+West, 4, HitWall
+backtrack 3 North -> South
+East, 3, HitWall
+West, 3, HitWall
+backtrack 2 North -> South
+South, 2, HitWall
+West, 2, HitWall
+backtrack 1 West -> East
+backtrack 0 West -> East
+part 2: 388

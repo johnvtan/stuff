@@ -90,6 +90,7 @@ impl Droid {
 
         for cmd in to_explore {
             let status = self.try_move(cmd);
+            println!("{cmd:?}, {path_len}, {status:?}");
 
             // Path length doesn't increase if we hit a wall. Also, no need to undo command if we
             // hit a wall since the droid didn't move.
@@ -113,6 +114,8 @@ impl Droid {
 
             // Undo last command if necessary
             if should_undo {
+                let undo = cmd.undo();
+                println!("backtrack {path_len} {cmd:?} -> {undo:?}");
                 // ensure that we actually moved.
                 assert_ne!(self.try_move(cmd.undo()), Status::HitWall);
             }
