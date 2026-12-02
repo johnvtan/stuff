@@ -1,2 +1,5 @@
 add_executable(day01 day01.cc)
 target_link_libraries(day01 PRIVATE jvt_lib)
+
+add_executable(day02 day02.cc)
+target_link_libraries(day02 PRIVATE jvt_lib)

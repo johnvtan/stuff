@@ -15,6 +15,12 @@ private:
   std::string data_;
 };
 
-using LineIterator = std::ranges::istream_view<Line>;
+class LineIterator : public std::ranges::istream_view<Line> {
+  using Base = std::ranges::istream_view<Line>;
+
+public:
+  using Base::Base;
+  std::string first() { return (*begin()).get(); }
+};
 
 } // namespace jvt::iter
