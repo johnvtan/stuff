@@ -3,23 +3,21 @@
 #include <atomic>
 #include <cassert>
 #include <cstddef>
+#include <jvt/internal/macros.h>
+#include <new>
 #include <optional>
 #include <utility>
-#include <new>
-#include <jvt/internal/macros.h>
 
 namespace jvt {
 
 // A lock free SPSC ring buffer.
 template <typename T, size_t N> class RingBuffer {
 public:
-  template <typename U>
-  bool try_push(U &&val) { 
-    return try_emplace(std::forward<U>(val)); 
+  template <typename U> bool try_push(U &&val) {
+    return try_emplace(std::forward<U>(val));
   }
 
-  template <typename... Args>
-  bool try_emplace(Args &&...args) {
+  template <typename... Args> bool try_emplace(Args &&...args) {
     // relaxed because only the producer thread modifies write_, so there's
     // no need to use any stronger memory ordering.
     const size_t write_counter = write_.load(std::memory_order::relaxed);
@@ -54,7 +52,7 @@ public:
     }
 
     const size_t read_index = read_counter % N;
-    T* item = GetItemAt(read_index);
+    T *item = GetItemAt(read_index);
     std::optional<T> ret(std::in_place, std::move(*item));
     item->~T();
 
@@ -74,9 +72,7 @@ public:
            write_.load(std::memory_order::relaxed);
   }
 
-  constexpr size_t capacity() const {
-    return N;
-  }
+  constexpr size_t capacity() const { return N; }
 
 private:
   static bool Full(size_t read_counter, size_t write_counter) {
@@ -87,7 +83,7 @@ private:
     // note: this should still work even after wrapping around
     // and unsigned integer wraparound is well-defined.
     // TODO: this requires enforcing a power of 2 N
-    // the alternative is uing N+1 
+    // the alternative is uing N+1
     assert(write_counter - read_counter <= N);
     return write_counter - read_counter;
   }

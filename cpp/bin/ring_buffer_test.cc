@@ -45,24 +45,24 @@ int main(void) {
     static constexpr size_t kNumItems = 100000000;
     size_t yield_count = 0;
     auto producer = std::thread([&]() {
-        for (size_t i = 0; i < kNumItems; ++i) {
-          while (!rb.try_push(i)) {
-            ++yield_count;
-            std::this_thread::yield();
-          }
+      for (size_t i = 0; i < kNumItems; ++i) {
+        while (!rb.try_push(i)) {
+          ++yield_count;
+          std::this_thread::yield();
         }
+      }
     });
 
     size_t pop_count = 0;
     auto consumer = std::thread([&]() {
-        for (size_t i = 0; i < kNumItems; ++i) {
-          std::optional<int> val = {};
-          while (!val.has_value()) {
-            ++pop_count;
-            val = rb.try_pop();
-          }
-          assert(val == i);
+      for (size_t i = 0; i < kNumItems; ++i) {
+        std::optional<int> val = {};
+        while (!val.has_value()) {
+          ++pop_count;
+          val = rb.try_pop();
         }
+        assert(val == i);
+      }
     });
 
     producer.join();
@@ -70,10 +70,10 @@ int main(void) {
     const auto end = std::chrono::high_resolution_clock::now();
     std::cout << "int thread test done\n";
     std::cout << "Elapsed: "
-            << std::chrono::duration_cast<std::chrono::milliseconds>(end -
-                                                                     start)
-                   .count()
-            << " ms\n";
+              << std::chrono::duration_cast<std::chrono::milliseconds>(end -
+                                                                       start)
+                     .count()
+              << " ms\n";
     std::cout << "producer yield count: " << yield_count << std::endl;
     std::cout << "consumer retry count " << pop_count - kNumItems << std::endl;
   }
