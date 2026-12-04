@@ -1,5 +1,6 @@
 #include <ranges>
 #include <string>
+#include <vector>
 
 namespace jvt::iter {
 
@@ -21,6 +22,11 @@ class LineIterator : public std::ranges::istream_view<Line> {
 public:
   using Base::Base;
   std::string first() { return (*begin()).get(); }
+  std::vector<std::string> collect() {
+    return *this | std::views::transform([](jvt::iter::Line &line) {
+      return line.get();
+    }) | std::ranges::to<std::vector>();
+  }
 };
 
 } // namespace jvt::iter
