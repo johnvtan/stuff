@@ -12,3 +12,6 @@ target_link_libraries(day04 PRIVATE jvt_lib)
 
 add_executable(day05 day05.cc)
 target_link_libraries(day05 PRIVATE jvt_lib)
+
+add_executable(day06 day06.cc)
+target_link_libraries(day06 PRIVATE jvt_lib)
